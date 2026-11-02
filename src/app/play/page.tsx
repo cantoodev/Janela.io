@@ -21,10 +21,13 @@ import {
 import {
   AuthenticatedHeader,
 } from "@/components/navigation/AuthenticatedHeader";
+import playersData from "@/data/players.json";
 import {
   getDailyChallengeView,
-  getDailyGuessPlayers,
 } from "@/lib/game/daily-server";
+import {
+  playersSchema,
+} from "@/lib/game/schema";
 import {
   createClient,
 } from "@/lib/supabase/server";
@@ -32,8 +35,10 @@ import {
 export const instant =
   false;
 
-const guessPlayers =
-  getDailyGuessPlayers();
+const players =
+  playersSchema.parse(
+    playersData,
+  );
 
 function GameFallback() {
   return (
@@ -76,24 +81,39 @@ export default async function PlayPage() {
     );
   }
 
+  const [
+    profileResult,
+    todayRankingResult,
+  ] =
+    await Promise.all([
+      supabase
+        .from(
+          "profiles",
+        )
+        .select(
+          "username, display_name, avatar_path",
+        )
+        .eq(
+          "id",
+          userId,
+        )
+        .maybeSingle(),
+      supabase.rpc(
+        "get_my_daily_rank",
+        {
+          p_period:
+            "today",
+        },
+      ),
+    ]);
+
   const {
     data:
       profile,
     error:
       profileError,
   } =
-    await supabase
-      .from(
-        "profiles",
-      )
-      .select(
-        "username, display_name, avatar_path",
-      )
-      .eq(
-        "id",
-        userId,
-      )
-      .maybeSingle();
+    profileResult;
 
   if (
     profileError !==
@@ -151,9 +171,27 @@ export default async function PlayPage() {
         .publicUrl;
   }
 
+  const {
+    data:
+      todayRanking,
+    error:
+      todayRankingError,
+  } =
+    todayRankingResult;
+
+  const dailyCompleted =
+    todayRankingError ===
+      null &&
+    Array.isArray(
+      todayRanking,
+    ) &&
+    todayRanking.length >
+      0;
+
   const showDailyAvailableDialog =
-    initialGame.status ===
-    "playing";
+    todayRankingError ===
+      null &&
+    !dailyCompleted;
 
   return (
     <div className="pointer-events-none fixed inset-0 z-20 overflow-hidden">
@@ -185,7 +223,7 @@ export default async function PlayPage() {
             >
               <Board
                 players={
-                  guessPlayers
+                  players
                 }
                 initialGame={
                   initialGame

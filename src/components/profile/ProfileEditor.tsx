@@ -524,10 +524,6 @@ export function ProfileEditor({
                   email
                 }
               </p>
-
-              <p className="mt-2 text-xs text-muted-foreground">
-                A alteração de e-mail ficará em uma etapa separada para preservar o fluxo de confirmação do Supabase Auth.
-              </p>
             </div>
 
             {avatarUrl !==
