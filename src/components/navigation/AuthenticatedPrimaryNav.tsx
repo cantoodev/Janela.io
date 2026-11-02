@@ -35,10 +35,10 @@ function getLinkClassName(
   if (
     active
   ) {
-    return "rounded-lg bg-muted px-3 py-2 text-sm font-semibold text-foreground";
+    return "rounded-lg bg-muted px-3 py-2 text-sm font-semibold text-foreground shadow-xs transition-[transform,background-color,color,box-shadow] duration-150 ease-out motion-reduce:transform-none motion-reduce:transition-none";
   }
 
-  return "rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted/60 hover:text-foreground";
+  return "rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-[transform,background-color,color] duration-150 ease-out hover:-translate-y-px hover:bg-muted/60 hover:text-foreground active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none";
 }
 
 export function AuthenticatedPrimaryNav() {
@@ -58,7 +58,7 @@ export function AuthenticatedPrimaryNav() {
   return (
     <nav
       aria-label="Navegação principal"
-      className="hidden items-center gap-1 md:flex"
+      className="hidden items-center gap-1 animate-in fade-in duration-200 motion-reduce:animate-none md:flex"
     >
       <Link
         href="/explore"

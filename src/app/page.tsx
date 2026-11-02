@@ -116,10 +116,10 @@ function GameModeCardContent({
 }) {
   return (
     <>
-      <div className="absolute -right-8 -top-8 size-24 rounded-full bg-emerald-500/10 blur-2xl" />
+      <div className="absolute -right-8 -top-8 size-24 rounded-full bg-emerald-500/10 blur-2xl transition-transform duration-300 ease-out group-hover:scale-110 motion-reduce:transform-none motion-reduce:transition-none" />
 
       <div className="relative flex items-center gap-3 sm:items-start sm:justify-between">
-        <span className="grid size-9 shrink-0 place-items-center rounded-xl border bg-background/80 font-mono text-xs font-bold text-muted-foreground shadow-sm sm:order-2">
+        <span className="grid size-9 shrink-0 place-items-center rounded-xl border bg-background/80 font-mono text-xs font-bold text-muted-foreground shadow-sm transition-[transform,border-color,color,box-shadow] duration-200 ease-out group-hover:-translate-y-0.5 group-hover:border-emerald-500/25 group-hover:text-foreground group-hover:shadow-md motion-reduce:transform-none motion-reduce:transition-none sm:order-2">
           {
             mode.icon
           }
@@ -147,7 +147,7 @@ function GameModeCardContent({
           </p>
         </div>
 
-        <span className="ml-auto shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 sm:hidden">
+        <span className="ml-auto shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none sm:hidden">
           <ArrowIcon />
         </span>
       </div>
@@ -155,7 +155,7 @@ function GameModeCardContent({
       <div className="relative mt-3 hidden items-center gap-2 text-xs font-semibold sm:flex">
         Jogar
 
-        <span className="transition-transform group-hover:translate-x-1">
+        <span className="transition-transform duration-200 ease-out group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none">
           <ArrowIcon />
         </span>
       </div>
@@ -304,10 +304,10 @@ export default async function Home() {
         <LandingMapBackground />
 
         <div className="relative z-10 mx-auto flex h-svh w-full max-w-[1440px] flex-col px-4 sm:px-6 lg:px-10">
-          <header className="relative flex h-16 shrink-0 items-center justify-between sm:h-[72px]">
+          <header className="relative flex h-16 shrink-0 items-center justify-between animate-in fade-in slide-in-from-top-1 duration-300 motion-reduce:animate-none sm:h-[72px]">
             <Link
               href="/"
-              className="flex items-center gap-3 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+              className="flex items-center gap-3 rounded-xl transition-transform duration-200 ease-out hover:scale-[1.015] active:scale-[0.99] motion-reduce:transform-none motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
               <BrandLogo
                 className="h-9 w-32 sm:h-10 sm:w-36"
@@ -342,14 +342,14 @@ export default async function Home() {
 
                   <HomeAuthButton
                     mode="login"
-                    className="hidden rounded-xl px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-muted/60 hover:text-foreground sm:inline-flex"
+                    className="hidden rounded-xl px-3 py-2 text-sm font-semibold text-muted-foreground transition-[transform,background-color,color] duration-150 ease-out hover:-translate-y-px hover:bg-muted/60 hover:text-foreground active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:inline-flex"
                   >
                     Entrar
                   </HomeAuthButton>
 
                   <HomeAuthButton
                     mode="register"
-                    className="inline-flex min-h-10 items-center rounded-xl bg-foreground px-3.5 text-xs font-bold text-background shadow-lg shadow-foreground/5 transition-transform hover:-translate-y-0.5 sm:px-4 sm:text-sm"
+                    className="inline-flex min-h-10 items-center rounded-xl bg-foreground px-3.5 text-xs font-bold text-background shadow-lg shadow-foreground/5 transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-xl active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:px-4 sm:text-sm"
                   >
                     Criar conta
                   </HomeAuthButton>
@@ -369,7 +369,7 @@ export default async function Home() {
 
                   <Link
                     href="/onboarding"
-                    className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-foreground px-3.5 text-xs font-bold text-background shadow-lg shadow-foreground/5 transition-transform hover:-translate-y-0.5 sm:px-4 sm:text-sm"
+                    className="group inline-flex min-h-10 items-center gap-2 rounded-xl bg-foreground px-3.5 text-xs font-bold text-background shadow-lg shadow-foreground/5 transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-xl active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:px-4 sm:text-sm"
                   >
                     Completar perfil
                     <ArrowIcon />
@@ -379,7 +379,7 @@ export default async function Home() {
                 <>
                   <Link
                     href="/profile"
-                    className="min-w-0 rounded-xl px-2 py-1.5 text-right transition-colors hover:bg-muted/60"
+                    className="min-w-0 rounded-xl px-2 py-1.5 text-right transition-[transform,background-color] duration-150 ease-out hover:-translate-y-px hover:bg-muted/60 active:translate-y-0 motion-reduce:transform-none motion-reduce:transition-none"
                   >
                     <p className="max-w-28 truncate text-xs font-bold sm:max-w-40">
                       Olá,{" "}
@@ -417,7 +417,7 @@ export default async function Home() {
                         ? "/play/quick"
                         : "/play"
                     }
-                    className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-foreground px-3.5 text-xs font-bold text-background shadow-lg shadow-foreground/5 transition-transform hover:-translate-y-0.5 sm:px-4 sm:text-sm"
+                    className="group inline-flex min-h-10 items-center gap-2 rounded-xl bg-foreground px-3.5 text-xs font-bold text-background shadow-lg shadow-foreground/5 transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-xl active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:px-4 sm:text-sm"
                   >
                     {accountState.dailyCompleted
                       ? "Jogar rápido"
@@ -441,16 +441,16 @@ export default async function Home() {
 
           <section className="flex min-h-0 flex-1 flex-col justify-center py-2 sm:py-4">
             <div className="mx-auto flex w-full max-w-5xl flex-col items-center text-center">
-              <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-background/65 px-3 py-1.5 text-[11px] font-semibold text-emerald-700 shadow-sm backdrop-blur-md dark:text-emerald-300 sm:mb-4 sm:text-xs">
+              <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-background/65 px-3 py-1.5 text-[11px] font-semibold text-emerald-700 shadow-sm backdrop-blur-md animate-in fade-in slide-in-from-bottom-1 duration-300 motion-reduce:animate-none dark:text-emerald-300 sm:mb-4 sm:text-xs">
                 <span className="relative flex size-2">
-                  <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60" />
+                  <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60 motion-reduce:animate-none" />
                   <span className="relative inline-flex size-2 rounded-full bg-emerald-500" />
                 </span>
 
                 Futebol, memória e geografia
               </div>
 
-              <h1 className="max-w-4xl text-balance text-[clamp(2.35rem,6.2vw,5.6rem)] font-black leading-[0.91] tracking-[-0.06em]">
+              <h1 className="max-w-4xl text-balance text-[clamp(2.35rem,6.2vw,5.6rem)] font-black leading-[0.91] tracking-[-0.06em] animate-in fade-in slide-in-from-bottom-2 duration-500 motion-reduce:animate-none">
                 Reconheça o craque
 
                 <span className="block text-muted-foreground">
@@ -458,25 +458,25 @@ export default async function Home() {
                 </span>
               </h1>
 
-              <p className="mt-3 max-w-2xl text-pretty text-sm leading-6 text-muted-foreground sm:mt-4 sm:text-base sm:leading-7 lg:text-lg">
+              <p className="mt-3 max-w-2xl text-pretty text-sm leading-6 text-muted-foreground animate-in fade-in slide-in-from-bottom-2 duration-500 delay-75 motion-reduce:animate-none sm:mt-4 sm:text-base sm:leading-7 lg:text-lg">
                 Você recebe a trajetória entre clubes no mapa.
                 Descubra quem é o jogador antes que as pistas entreguem tudo.
               </p>
 
-              <div className="mt-4 flex w-full max-w-[560px] gap-2 sm:mt-5 sm:w-auto">
+              <div className="mt-4 flex w-full max-w-[560px] gap-2 animate-in fade-in slide-in-from-bottom-2 duration-500 delay-100 motion-reduce:animate-none sm:mt-5 sm:w-auto">
                 {isVisitor ? (
                   <HomeAuthButton
                     mode="login"
                     nextPath={
                       primaryHref
                     }
-                    className="group inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-emerald-500 px-4 text-xs font-bold text-white shadow-[0_14px_40px_-14px_rgba(16,185,129,0.7)] transition-all hover:-translate-y-0.5 hover:bg-emerald-600 sm:flex-none sm:px-6 sm:text-sm"
+                    className="group inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-emerald-500 px-4 text-xs font-bold text-white shadow-[0_14px_40px_-14px_rgba(16,185,129,0.7)] transition-[transform,background-color,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:bg-emerald-600 hover:shadow-[0_18px_44px_-14px_rgba(16,185,129,0.78)] active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:flex-none sm:px-6 sm:text-sm"
                   >
                     {
                       primaryLabel
                     }
 
-                    <span className="hidden transition-transform group-hover:translate-x-0.5 sm:inline">
+                    <span className="hidden transition-transform duration-150 ease-out group-hover:translate-x-0.5 motion-reduce:transform-none motion-reduce:transition-none sm:inline">
                       <ArrowIcon />
                     </span>
                   </HomeAuthButton>
@@ -485,13 +485,13 @@ export default async function Home() {
                     href={
                       primaryHref
                     }
-                    className="group inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-emerald-500 px-4 text-xs font-bold text-white shadow-[0_14px_40px_-14px_rgba(16,185,129,0.7)] transition-all hover:-translate-y-0.5 hover:bg-emerald-600 sm:flex-none sm:px-6 sm:text-sm"
+                    className="group inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl bg-emerald-500 px-4 text-xs font-bold text-white shadow-[0_14px_40px_-14px_rgba(16,185,129,0.7)] transition-[transform,background-color,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:bg-emerald-600 hover:shadow-[0_18px_44px_-14px_rgba(16,185,129,0.78)] active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:flex-none sm:px-6 sm:text-sm"
                   >
                     {
                       primaryLabel
                     }
 
-                    <span className="hidden transition-transform group-hover:translate-x-0.5 sm:inline">
+                    <span className="hidden transition-transform duration-150 ease-out group-hover:translate-x-0.5 motion-reduce:transform-none motion-reduce:transition-none sm:inline">
                       <ArrowIcon />
                     </span>
                   </Link>
@@ -503,7 +503,7 @@ export default async function Home() {
                     nextPath={
                       secondaryHref
                     }
-                    className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl border bg-background/65 px-4 text-xs font-semibold shadow-sm backdrop-blur-md transition-colors hover:bg-muted/75 sm:flex-none sm:px-6 sm:text-sm"
+                    className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl border bg-background/65 px-4 text-xs font-semibold shadow-sm backdrop-blur-md transition-[transform,background-color,border-color,box-shadow] duration-150 ease-out hover:-translate-y-px hover:border-emerald-500/20 hover:bg-muted/75 hover:shadow-md active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:flex-none sm:px-6 sm:text-sm"
                   >
                     {
                       secondaryLabel
@@ -514,7 +514,7 @@ export default async function Home() {
                     href={
                       secondaryHref
                     }
-                    className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl border bg-background/65 px-4 text-xs font-semibold shadow-sm backdrop-blur-md transition-colors hover:bg-muted/75 sm:flex-none sm:px-6 sm:text-sm"
+                    className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl border bg-background/65 px-4 text-xs font-semibold shadow-sm backdrop-blur-md transition-[transform,background-color,border-color,box-shadow] duration-150 ease-out hover:-translate-y-px hover:border-emerald-500/20 hover:bg-muted/75 hover:shadow-md active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none sm:flex-none sm:px-6 sm:text-sm"
                   >
                     {
                       secondaryLabel
@@ -523,7 +523,7 @@ export default async function Home() {
                 )}
               </div>
 
-              <div className="mt-3 flex max-w-2xl flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[10px] font-medium text-muted-foreground sm:mt-4 sm:gap-x-5 sm:text-xs lg:text-sm">
+              <div className="mt-3 flex max-w-2xl flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[10px] font-medium text-muted-foreground animate-in fade-in duration-500 delay-150 motion-reduce:animate-none sm:mt-4 sm:gap-x-5 sm:text-xs lg:text-sm">
                 {MINI_STATS.map(
                   (
                     stat,
@@ -552,7 +552,7 @@ export default async function Home() {
               </div>
             </div>
 
-            <div className="mx-auto mt-5 grid w-full max-w-5xl gap-2 sm:mt-6 sm:grid-cols-3 sm:gap-3">
+            <div className="mx-auto mt-5 grid w-full max-w-5xl gap-2 animate-in fade-in slide-in-from-bottom-2 duration-500 delay-150 motion-reduce:animate-none sm:mt-6 sm:grid-cols-3 sm:gap-3">
               {GAME_MODES.map(
                 (
                   mode,
@@ -566,7 +566,7 @@ export default async function Home() {
                       nextPath={
                         mode.href
                       }
-                      className="group relative w-full overflow-hidden rounded-2xl border bg-background/58 px-4 py-3 text-left shadow-sm backdrop-blur-xl transition-all hover:-translate-y-0.5 hover:border-emerald-500/25 hover:bg-background/78 hover:shadow-lg sm:p-4"
+                      className="group relative w-full overflow-hidden rounded-2xl border bg-background/58 px-4 py-3 text-left shadow-sm backdrop-blur-xl transition-[transform,background-color,border-color,box-shadow] duration-200 ease-out hover:-translate-y-1 hover:border-emerald-500/25 hover:bg-background/78 hover:shadow-lg active:translate-y-0 active:scale-[0.99] motion-reduce:transform-none motion-reduce:transition-none sm:p-4"
                     >
                       <GameModeCardContent
                         mode={
@@ -582,7 +582,7 @@ export default async function Home() {
                       href={
                         mode.href
                       }
-                      className="group relative overflow-hidden rounded-2xl border bg-background/58 px-4 py-3 text-left shadow-sm backdrop-blur-xl transition-all hover:-translate-y-0.5 hover:border-emerald-500/25 hover:bg-background/78 hover:shadow-lg sm:p-4"
+                      className="group relative overflow-hidden rounded-2xl border bg-background/58 px-4 py-3 text-left shadow-sm backdrop-blur-xl transition-[transform,background-color,border-color,box-shadow] duration-200 ease-out hover:-translate-y-1 hover:border-emerald-500/25 hover:bg-background/78 hover:shadow-lg active:translate-y-0 active:scale-[0.99] motion-reduce:transform-none motion-reduce:transition-none sm:p-4"
                     >
                       <GameModeCardContent
                         mode={
@@ -595,7 +595,7 @@ export default async function Home() {
             </div>
           </section>
 
-          <footer className="relative flex h-10 shrink-0 items-center justify-center border-t border-border/50 text-center text-[10px] text-muted-foreground sm:h-12 sm:justify-between sm:text-xs">
+          <footer className="relative flex h-10 shrink-0 items-center justify-center border-t border-border/50 text-center text-[10px] text-muted-foreground animate-in fade-in duration-500 motion-reduce:animate-none sm:h-12 sm:justify-between sm:text-xs">
             <p>
               {APP_NAME} — descubra jogadores pela trajetória.
             </p>
