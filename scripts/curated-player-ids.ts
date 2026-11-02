@@ -1,0 +1,373 @@
+export type CuratedPlayer = {
+  wikidataId: string;
+  name: string;
+  aliases: string[];
+  nationality: string;
+  position: string;
+  excludedClubIds: string[];
+};
+
+export const CURATED_PLAYERS: CuratedPlayer[] = [
+  {
+    wikidataId: "Q142794",
+    name: "Neymar",
+    aliases: [
+      "Neymar Jr",
+      "Neymar Junior",
+      "Neymar da Silva Santos Júnior",
+    ],
+    nationality: "Brasil",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q615",
+    name: "Lionel Messi",
+    aliases: [
+      "Messi",
+      "Leo Messi",
+      "Lionel Andrés Messi",
+    ],
+    nationality: "Argentina",
+    position: "Atacante",
+    excludedClubIds: [
+      "Q2346842",
+      "Q10467",
+    ],
+  },
+  {
+    wikidataId: "Q11571",
+    name: "Cristiano Ronaldo",
+    aliases: [
+      "Cristiano",
+      "CR7",
+      "Cristiano Ronaldo dos Santos Aveiro",
+    ],
+    nationality: "Portugal",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q39444",
+    name: "Ronaldinho Gaúcho",
+    aliases: [
+      "Ronaldinho",
+      "R10",
+      "Ronaldo de Assis Moreira",
+    ],
+    nationality: "Brasil",
+    position: "Meia",
+    excludedClubIds: [
+      "Q1349814",
+    ],
+  },
+  {
+    wikidataId: "Q531814",
+    name: "Kaká",
+    aliases: [
+      "Kaka",
+      "Ricardo Kaká",
+      "Ricardo Izecson dos Santos Leite",
+    ],
+    nationality: "Brasil",
+    position: "Meia",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q483837",
+    name: "Luka Modrić",
+    aliases: [
+      "Luka Modric",
+      "Modric",
+      "Modrić",
+    ],
+    nationality: "Croácia",
+    position: "Meia",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q26517",
+    name: "Luis Suárez",
+    aliases: [
+      "Luis Suarez",
+      "Suárez",
+      "Suarez",
+      "Luis Alberto Suárez Díaz",
+    ],
+    nationality: "Uruguai",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q1912",
+    name: "Karim Benzema",
+    aliases: [
+      "Benzema",
+      "Karim Mostafa Benzema",
+    ],
+    nationality: "França",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q45901",
+    name: "Thierry Henry",
+    aliases: [
+      "Henry",
+      "Thierry Daniel Henry",
+    ],
+    nationality: "França",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q266613",
+    name: "Wayne Rooney",
+    aliases: [
+      "Rooney",
+      "Wayne Mark Rooney",
+    ],
+    nationality: "Inglaterra",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q1354960",
+    name: "Mohamed Salah",
+    aliases: [
+      "Salah",
+      "Mo Salah",
+      "Mohamed Salah Hamed Mahrous Ghaly",
+    ],
+    nationality: "Egito",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q1835",
+    name: "Zinedine Zidane",
+    aliases: [
+      "Zidane",
+      "Zizou",
+      "Zinedine Yazid Zidane",
+    ],
+    nationality: "França",
+    position: "Meia",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q10520",
+    name: "David Beckham",
+    aliases: [
+      "Beckham",
+      "Becks",
+      "David Robert Joseph Beckham",
+    ],
+    nationality: "Inglaterra",
+    position: "Meia",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q46896",
+    name: "Zlatan Ibrahimović",
+    aliases: [
+      "Zlatan",
+      "Ibrahimovic",
+      "Zlatan Ibrahimovic",
+    ],
+    nationality: "Suécia",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q21621995",
+    name: "Kylian Mbappé",
+    aliases: [
+      "Mbappé",
+      "Mbappe",
+      "Kylian Mbappe",
+      "Kylian Mbappé Lottin",
+    ],
+    nationality: "França",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q28967995",
+    name: "Erling Haaland",
+    aliases: [
+      "Haaland",
+      "Erling Braut Haaland",
+      "Erling Braut Håland",
+    ],
+    nationality: "Noruega",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q455462",
+    name: "Antoine Griezmann",
+    aliases: [
+      "Griezmann",
+      "Antoine Griezmann",
+    ],
+    nationality: "França",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q68060",
+    name: "Gianluigi Buffon",
+    aliases: [
+      "Buffon",
+      "Gigi Buffon",
+      "Gianluigi Buffon",
+    ],
+    nationality: "Itália",
+    position: "Goleiro",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q251683",
+    name: "Ángel Di María",
+    aliases: [
+      "Angel Di Maria",
+      "Di María",
+      "Di Maria",
+      "Fideo",
+      "Ángel Fabián Di María",
+    ],
+    nationality: "Argentina",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q184586",
+    name: "Gareth Bale",
+    aliases: [
+      "Bale",
+      "Gareth Frank Bale",
+    ],
+    nationality: "País de Gales",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+    {
+    wikidataId: "Q483309",
+    name: "Sergio Ramos",
+    aliases: [
+      "Ramos",
+      "Sergio Ramos García",
+    ],
+    nationality: "Espanha",
+    position: "Zagueiro",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q357984",
+    name: "Kevin De Bruyne",
+    aliases: [
+      "De Bruyne",
+      "KDB",
+      "Kevin DeBruyne",
+    ],
+    nationality: "Bélgica",
+    position: "Meia",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q214204",
+    name: "Eden Hazard",
+    aliases: [
+      "Hazard",
+      "Eden Michael Hazard",
+    ],
+    nationality: "Bélgica",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q119562",
+    name: "Sergio Agüero",
+    aliases: [
+      "Sergio Aguero",
+      "Agüero",
+      "Aguero",
+      "Kun Agüero",
+      "Kun Aguero",
+    ],
+    nationality: "Argentina",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q48892",
+    name: "Didier Drogba",
+    aliases: [
+      "Drogba",
+      "Didier Yves Drogba",
+    ],
+    nationality: "Costa do Marfim",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q1255625",
+    name: "Samuel Eto'o",
+    aliases: [
+      "Samuel Eto’o",
+      "Eto'o",
+      "Eto’o",
+      "Samuel Eto'o Fils",
+    ],
+    nationality: "Camarões",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q17507",
+    name: "Gerard Piqué",
+    aliases: [
+      "Gerard Pique",
+      "Piqué",
+      "Pique",
+      "Gerard Piqué Bernabeu",
+    ],
+    nationality: "Espanha",
+    position: "Zagueiro",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q73360",
+    name: "Thibaut Courtois",
+    aliases: [
+      "Courtois",
+      "Thibaut Nicolas Marc Courtois",
+    ],
+    nationality: "Bélgica",
+    position: "Goleiro",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q43913",
+    name: "Arjen Robben",
+    aliases: [
+      "Robben",
+    ],
+    nationality: "Países Baixos",
+    position: "Atacante",
+    excludedClubIds: [],
+  },
+  {
+    wikidataId: "Q38136",
+    name: "Marcelo Vieira",
+    aliases: [
+      "Marcelo",
+      "Marcelo Vieira da Silva Júnior",
+      "Marcelo Vieira da Silva Junior",
+    ],
+    nationality: "Brasil",
+    position: "Lateral",
+    excludedClubIds: [],
+  },
+];

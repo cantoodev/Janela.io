@@ -1,0 +1,1780 @@
+{
+  "generatedAt": "2026-10-31T03:46:51.959Z",
+  "targetCount": 300,
+  "previousCount": 30,
+  "finalCount": 300,
+  "added": [
+    {
+      "id": "pele",
+      "name": "Pelé",
+      "wikidataId": "Q12897",
+      "careerStops": 4
+    },
+    {
+      "id": "diego-maradona",
+      "name": "Diego Maradona",
+      "wikidataId": "Q17515",
+      "careerStops": 7
+    },
+    {
+      "id": "johan-cruijff",
+      "name": "Johan Cruijff",
+      "wikidataId": "Q17163",
+      "careerStops": 9
+    },
+    {
+      "id": "ronaldo-nazario",
+      "name": "Ronaldo Nazário",
+      "wikidataId": "Q529207",
+      "careerStops": 8
+    },
+    {
+      "id": "franz-beckenbauer",
+      "name": "Franz Beckenbauer",
+      "wikidataId": "Q4457",
+      "careerStops": 4
+    },
+    {
+      "id": "alex-ferguson",
+      "name": "Alex Ferguson",
+      "wikidataId": "Q44980",
+      "careerStops": 5
+    },
+    {
+      "id": "jose-mourinho",
+      "name": "José Mourinho",
+      "wikidataId": "Q79983",
+      "careerStops": 3
+    },
+    {
+      "id": "mesut-ozil",
+      "name": "Mesut Özil",
+      "wikidataId": "Q83488",
+      "careerStops": 6
+    },
+    {
+      "id": "andres-iniesta",
+      "name": "Andrés Iniesta",
+      "wikidataId": "Q43729",
+      "careerStops": 5
+    },
+    {
+      "id": "robert-lewandowski",
+      "name": "Robert Lewandowski",
+      "wikidataId": "Q151269",
+      "careerStops": 7
+    },
+    {
+      "id": "michel-platini",
+      "name": "Michel Platini",
+      "wikidataId": "Q4261",
+      "careerStops": 4
+    },
+    {
+      "id": "frank-lampard",
+      "name": "Frank Lampard",
+      "wikidataId": "Q41533",
+      "careerStops": 6
+    },
+    {
+      "id": "iker-casillas",
+      "name": "Iker Casillas",
+      "wikidataId": "Q11584",
+      "careerStops": 4
+    },
+    {
+      "id": "miroslav-klose",
+      "name": "Miroslav Klose",
+      "wikidataId": "Q80471",
+      "careerStops": 6
+    },
+    {
+      "id": "robin-van-persie",
+      "name": "Robin van Persie",
+      "wikidataId": "Q2339",
+      "careerStops": 6
+    },
+    {
+      "id": "harry-kane",
+      "name": "Harry Kane",
+      "wikidataId": "Q969725",
+      "careerStops": 7
+    },
+    {
+      "id": "steven-gerrard",
+      "name": "Steven Gerrard",
+      "wikidataId": "Q459830",
+      "careerStops": 3
+    },
+    {
+      "id": "xavi",
+      "name": "Xavi",
+      "wikidataId": "Q17500",
+      "careerStops": 4
+    },
+    {
+      "id": "eusebio",
+      "name": "Eusébio",
+      "wikidataId": "Q162043",
+      "careerStops": 7
+    },
+    {
+      "id": "josep-guardiola",
+      "name": "Josep Guardiola",
+      "wikidataId": "Q164038",
+      "careerStops": 8
+    },
+    {
+      "id": "thomas-muller",
+      "name": "Thomas Müller",
+      "wikidataId": "Q43666",
+      "careerStops": 3
+    },
+    {
+      "id": "george-weah",
+      "name": "George Weah",
+      "wikidataId": "Q173139",
+      "careerStops": 10
+    },
+    {
+      "id": "paul-pogba",
+      "name": "Paul Pogba",
+      "wikidataId": "Q129027",
+      "careerStops": 6
+    },
+    {
+      "id": "sadio-mane",
+      "name": "Sadio Mané",
+      "wikidataId": "Q209942",
+      "careerStops": 6
+    },
+    {
+      "id": "mario-balotelli",
+      "name": "Mario Balotelli",
+      "wikidataId": "Q129700",
+      "careerStops": 14
+    },
+    {
+      "id": "fernando-torres",
+      "name": "Fernando Torres",
+      "wikidataId": "Q42731",
+      "careerStops": 9
+    },
+    {
+      "id": "roberto-baggio",
+      "name": "Roberto Baggio",
+      "wikidataId": "Q67964",
+      "careerStops": 7
+    },
+    {
+      "id": "james-rodriguez",
+      "name": "James Rodríguez",
+      "wikidataId": "Q368441",
+      "careerStops": 15
+    },
+    {
+      "id": "alfredo-di-stefano",
+      "name": "Alfredo Di Stéfano",
+      "wikidataId": "Q164546",
+      "careerStops": 6
+    },
+    {
+      "id": "lukas-podolski",
+      "name": "Lukas Podolski",
+      "wikidataId": "Q134976",
+      "careerStops": 10
+    },
+    {
+      "id": "olivier-giroud",
+      "name": "Olivier Giroud",
+      "wikidataId": "Q1911",
+      "careerStops": 11
+    },
+    {
+      "id": "franck-ribery",
+      "name": "Franck Ribéry",
+      "wikidataId": "Q1918",
+      "careerStops": 10
+    },
+    {
+      "id": "carlo-ancelotti",
+      "name": "Carlo Ancelotti",
+      "wikidataId": "Q174614",
+      "careerStops": 4
+    },
+    {
+      "id": "gary-lineker",
+      "name": "Gary Lineker",
+      "wikidataId": "Q47778",
+      "careerStops": 7
+    },
+    {
+      "id": "romelu-lukaku",
+      "name": "Romelu Lukaku",
+      "wikidataId": "Q313316",
+      "careerStops": 13
+    },
+    {
+      "id": "marco-van-basten",
+      "name": "Marco van Basten",
+      "wikidataId": "Q483629",
+      "careerStops": 3
+    },
+    {
+      "id": "andriy-shevchenko",
+      "name": "Andriy Shevchenko",
+      "wikidataId": "Q41244",
+      "careerStops": 6
+    },
+    {
+      "id": "george-best",
+      "name": "George Best",
+      "wikidataId": "Q164521",
+      "careerStops": 14
+    },
+    {
+      "id": "jurgen-klopp",
+      "name": "Jürgen Klopp",
+      "wikidataId": "Q83106",
+      "careerStops": 5
+    },
+    {
+      "id": "marcus-rashford",
+      "name": "Marcus Rashford",
+      "wikidataId": "Q22951255",
+      "careerStops": 4
+    },
+    {
+      "id": "alessandro-del-piero",
+      "name": "Alessandro Del Piero",
+      "wikidataId": "Q624",
+      "careerStops": 4
+    },
+    {
+      "id": "philipp-lahm",
+      "name": "Philipp Lahm",
+      "wikidataId": "Q43682",
+      "careerStops": 3
+    },
+    {
+      "id": "xabi-alonso",
+      "name": "Xabi Alonso",
+      "wikidataId": "Q208104",
+      "careerStops": 7
+    },
+    {
+      "id": "diego-forlan",
+      "name": "Diego Forlán",
+      "wikidataId": "Q261534",
+      "careerStops": 11
+    },
+    {
+      "id": "ousmane-dembele",
+      "name": "Ousmane Dembélé",
+      "wikidataId": "Q20851003",
+      "careerStops": 5
+    },
+    {
+      "id": "andrea-pirlo",
+      "name": "Andrea Pirlo",
+      "wikidataId": "Q43926",
+      "careerStops": 7
+    },
+    {
+      "id": "cesc-fabregas",
+      "name": "Cesc Fàbregas",
+      "wikidataId": "Q17499",
+      "careerStops": 8
+    },
+    {
+      "id": "edinson-cavani",
+      "name": "Edinson Cavani",
+      "wikidataId": "Q167790",
+      "careerStops": 7
+    },
+    {
+      "id": "toni-kroos",
+      "name": "Toni Kroos",
+      "wikidataId": "Q131234",
+      "careerStops": 3
+    },
+    {
+      "id": "david-villa",
+      "name": "David Villa",
+      "wikidataId": "Q83006",
+      "careerStops": 9
+    },
+    {
+      "id": "hugo-lloris",
+      "name": "Hugo Lloris",
+      "wikidataId": "Q1907",
+      "careerStops": 5
+    },
+    {
+      "id": "daniel-alves",
+      "name": "Daniel Alves",
+      "wikidataId": "Q172720",
+      "careerStops": 9
+    },
+    {
+      "id": "fabio-cannavaro",
+      "name": "Fabio Cannavaro",
+      "wikidataId": "Q102027",
+      "careerStops": 7
+    },
+    {
+      "id": "roberto-carlos",
+      "name": "Roberto Carlos",
+      "wikidataId": "Q429039",
+      "careerStops": 9
+    },
+    {
+      "id": "joao-grimaldo",
+      "name": "Joao Grimaldo",
+      "wikidataId": "Q108153171",
+      "careerStops": 4
+    },
+    {
+      "id": "raul-gonzalez",
+      "name": "Raúl González",
+      "wikidataId": "Q11576",
+      "careerStops": 6
+    },
+    {
+      "id": "michael-ballack",
+      "name": "Michael Ballack",
+      "wikidataId": "Q11948",
+      "careerStops": 7
+    },
+    {
+      "id": "bobby-charlton",
+      "name": "Bobby Charlton",
+      "wikidataId": "Q171583",
+      "careerStops": 6
+    },
+    {
+      "id": "oliver-kahn",
+      "name": "Oliver Kahn",
+      "wikidataId": "Q131261",
+      "careerStops": 3
+    },
+    {
+      "id": "vinicius-junior",
+      "name": "Vinícius Júnior",
+      "wikidataId": "Q28973866",
+      "careerStops": 4
+    },
+    {
+      "id": "joachim-low",
+      "name": "Joachim Löw",
+      "wikidataId": "Q4462",
+      "careerStops": 8
+    },
+    {
+      "id": "sergio-busquets",
+      "name": "Sergio Busquets",
+      "wikidataId": "Q49704",
+      "careerStops": 6
+    },
+    {
+      "id": "david-de-gea",
+      "name": "David de Gea",
+      "wikidataId": "Q150268",
+      "careerStops": 4
+    },
+    {
+      "id": "ivan-rakitic",
+      "name": "Ivan Rakitić",
+      "wikidataId": "Q115453",
+      "careerStops": 8
+    },
+    {
+      "id": "michael-owen",
+      "name": "Michael Owen",
+      "wikidataId": "Q128829",
+      "careerStops": 6
+    },
+    {
+      "id": "paulo-dybala",
+      "name": "Paulo Dybala",
+      "wikidataId": "Q166317",
+      "careerStops": 5
+    },
+    {
+      "id": "eric-cantona",
+      "name": "Éric Cantona",
+      "wikidataId": "Q170328",
+      "careerStops": 8
+    },
+    {
+      "id": "romario",
+      "name": "Romário",
+      "wikidataId": "Q178649",
+      "careerStops": 16
+    },
+    {
+      "id": "jordi-alba",
+      "name": "Jordi Alba",
+      "wikidataId": "Q187159",
+      "careerStops": 6
+    },
+    {
+      "id": "john-terry",
+      "name": "John Terry",
+      "wikidataId": "Q83456",
+      "careerStops": 4
+    },
+    {
+      "id": "luis-figo",
+      "name": "Luís Figo",
+      "wikidataId": "Q483145",
+      "careerStops": 4
+    },
+    {
+      "id": "casemiro",
+      "name": "Casemiro",
+      "wikidataId": "Q616664",
+      "careerStops": 8
+    },
+    {
+      "id": "jude-bellingham",
+      "name": "Jude Bellingham",
+      "wikidataId": "Q66241169",
+      "careerStops": 4
+    },
+    {
+      "id": "carles-puyol",
+      "name": "Carles Puyol",
+      "wikidataId": "Q17158",
+      "careerStops": 4
+    },
+    {
+      "id": "jerome-boateng",
+      "name": "Jérôme Boateng",
+      "wikidataId": "Q151260",
+      "careerStops": 7
+    },
+    {
+      "id": "garrincha",
+      "name": "Garrincha",
+      "wikidataId": "Q180642",
+      "careerStops": 8
+    },
+    {
+      "id": "rivaldo",
+      "name": "Rivaldo",
+      "wikidataId": "Q483577",
+      "careerStops": 17
+    },
+    {
+      "id": "nemanja-vidic",
+      "name": "Nemanja Vidić",
+      "wikidataId": "Q163564",
+      "careerStops": 5
+    },
+    {
+      "id": "marco-reus",
+      "name": "Marco Reus",
+      "wikidataId": "Q152377",
+      "careerStops": 4
+    },
+    {
+      "id": "hernan-crespo",
+      "name": "Hernán Crespo",
+      "wikidataId": "Q160206",
+      "careerStops": 11
+    },
+    {
+      "id": "edwin-van-der-sar",
+      "name": "Edwin van der Sar",
+      "wikidataId": "Q482955",
+      "careerStops": 5
+    },
+    {
+      "id": "son-heung-min",
+      "name": "Son Heung-min",
+      "wikidataId": "Q439722",
+      "careerStops": 4
+    },
+    {
+      "id": "raphael-varane",
+      "name": "Raphaël Varane",
+      "wikidataId": "Q489039",
+      "careerStops": 5
+    },
+    {
+      "id": "didier-deschamps",
+      "name": "Didier Deschamps",
+      "wikidataId": "Q508711",
+      "careerStops": 9
+    },
+    {
+      "id": "riyad-mahrez",
+      "name": "Riyad Mahrez",
+      "wikidataId": "Q8338725",
+      "careerStops": 7
+    },
+    {
+      "id": "louis-van-gaal",
+      "name": "Louis van Gaal",
+      "wikidataId": "Q207431",
+      "careerStops": 6
+    },
+    {
+      "id": "jordan-henderson",
+      "name": "Jordan Henderson",
+      "wikidataId": "Q273715",
+      "careerStops": 8
+    },
+    {
+      "id": "jurgen-klinsmann",
+      "name": "Jürgen Klinsmann",
+      "wikidataId": "Q57079",
+      "careerStops": 9
+    },
+    {
+      "id": "robinho",
+      "name": "Robinho",
+      "wikidataId": "Q58441",
+      "careerStops": 12
+    },
+    {
+      "id": "wesley-sneijder",
+      "name": "Wesley Sneijder",
+      "wikidataId": "Q124086",
+      "careerStops": 7
+    },
+    {
+      "id": "dennis-bergkamp",
+      "name": "Dennis Bergkamp",
+      "wikidataId": "Q185389",
+      "careerStops": 4
+    },
+    {
+      "id": "mario-gotze",
+      "name": "Mario Götze",
+      "wikidataId": "Q104454",
+      "careerStops": 5
+    },
+    {
+      "id": "n-golo-kante",
+      "name": "N'Golo Kanté",
+      "wikidataId": "Q16665941",
+      "careerStops": 7
+    },
+    {
+      "id": "bastian-schweinsteiger",
+      "name": "Bastian Schweinsteiger",
+      "wikidataId": "Q44298",
+      "careerStops": 4
+    },
+    {
+      "id": "ruud-van-nistelrooy",
+      "name": "Ruud van Nistelrooy",
+      "wikidataId": "Q45626",
+      "careerStops": 8
+    },
+    {
+      "id": "david-silva",
+      "name": "David Silva",
+      "wikidataId": "Q161069",
+      "careerStops": 6
+    },
+    {
+      "id": "zico",
+      "name": "Zico",
+      "wikidataId": "Q47526",
+      "careerStops": 5
+    },
+    {
+      "id": "carlos-tevez",
+      "name": "Carlos Tévez",
+      "wikidataId": "Q50600",
+      "careerStops": 7
+    },
+    {
+      "id": "sami-khedira",
+      "name": "Sami Khedira",
+      "wikidataId": "Q54094",
+      "careerStops": 5
+    },
+    {
+      "id": "diego-godin",
+      "name": "Diego Godín",
+      "wikidataId": "Q214903",
+      "careerStops": 9
+    },
+    {
+      "id": "yaya-toure",
+      "name": "Yaya Touré",
+      "wikidataId": "Q184277",
+      "careerStops": 8
+    },
+    {
+      "id": "mario-mandzukic",
+      "name": "Mario Mandžukić",
+      "wikidataId": "Q187171",
+      "careerStops": 9
+    },
+    {
+      "id": "arturo-vidal",
+      "name": "Arturo Vidal",
+      "wikidataId": "Q192671",
+      "careerStops": 10
+    },
+    {
+      "id": "philippe-coutinho",
+      "name": "Philippe Coutinho",
+      "wikidataId": "Q311872",
+      "careerStops": 13
+    },
+    {
+      "id": "raheem-sterling",
+      "name": "Raheem Sterling",
+      "wikidataId": "Q312157",
+      "careerStops": 6
+    },
+    {
+      "id": "gonzalo-higuain",
+      "name": "Gonzalo Higuaín",
+      "wikidataId": "Q483846",
+      "careerStops": 8
+    },
+    {
+      "id": "pepe",
+      "name": "Pepe",
+      "wikidataId": "Q485697",
+      "careerStops": 6
+    },
+    {
+      "id": "mats-hummels",
+      "name": "Mats Hummels",
+      "wikidataId": "Q110053",
+      "careerStops": 7
+    },
+    {
+      "id": "pepe-reina",
+      "name": "Pepe Reina",
+      "wikidataId": "Q163666",
+      "careerStops": 14
+    },
+    {
+      "id": "ruud-gullit",
+      "name": "Ruud Gullit",
+      "wikidataId": "Q173972",
+      "careerStops": 10
+    },
+    {
+      "id": "petr-cech",
+      "name": "Petr Čech",
+      "wikidataId": "Q483137",
+      "careerStops": 5
+    },
+    {
+      "id": "alan-shearer",
+      "name": "Alan Shearer",
+      "wikidataId": "Q483583",
+      "careerStops": 4
+    },
+    {
+      "id": "javier-mascherano",
+      "name": "Javier Mascherano",
+      "wikidataId": "Q161571",
+      "careerStops": 8
+    },
+    {
+      "id": "juan-manuel-mata",
+      "name": "Juan Manuel Mata",
+      "wikidataId": "Q168740",
+      "careerStops": 8
+    },
+    {
+      "id": "victor-valdes",
+      "name": "Víctor Valdés",
+      "wikidataId": "Q47548",
+      "careerStops": 7
+    },
+    {
+      "id": "virgil-van-dijk",
+      "name": "Virgil van Dijk",
+      "wikidataId": "Q133903",
+      "careerStops": 5
+    },
+    {
+      "id": "lilian-thuram",
+      "name": "Lilian Thuram",
+      "wikidataId": "Q180326",
+      "careerStops": 5
+    },
+    {
+      "id": "alexis-sanchez",
+      "name": "Alexis Sánchez",
+      "wikidataId": "Q180553",
+      "careerStops": 15
+    },
+    {
+      "id": "henrik-mkhitarian",
+      "name": "Henrik Mkhitarian",
+      "wikidataId": "Q196219",
+      "careerStops": 10
+    },
+    {
+      "id": "keisuke-honda",
+      "name": "Keisuke Honda",
+      "wikidataId": "Q202054",
+      "careerStops": 11
+    },
+    {
+      "id": "nani",
+      "name": "Nani",
+      "wikidataId": "Q482947",
+      "careerStops": 13
+    },
+    {
+      "id": "rio-ferdinand",
+      "name": "Rio Ferdinand",
+      "wikidataId": "Q483417",
+      "careerStops": 6
+    },
+    {
+      "id": "alisson-becker",
+      "name": "Alisson Becker",
+      "wikidataId": "Q18237361",
+      "careerStops": 4
+    },
+    {
+      "id": "rodri",
+      "name": "Rodri",
+      "wikidataId": "Q20994118",
+      "careerStops": 6
+    },
+    {
+      "id": "achraf-hakimi",
+      "name": "Achraf Hakimi",
+      "wikidataId": "Q26932598",
+      "careerStops": 5
+    },
+    {
+      "id": "pierre-emerick-aubameyang",
+      "name": "Pierre-Emerick Aubameyang",
+      "wikidataId": "Q44977",
+      "careerStops": 14
+    },
+    {
+      "id": "paul-scholes",
+      "name": "Paul Scholes",
+      "wikidataId": "Q45613",
+      "careerStops": 3
+    },
+    {
+      "id": "kevin-keegan",
+      "name": "Kevin Keegan",
+      "wikidataId": "Q152832",
+      "careerStops": 7
+    },
+    {
+      "id": "thiago-silva",
+      "name": "Thiago Silva",
+      "wikidataId": "Q210453",
+      "careerStops": 14
+    },
+    {
+      "id": "david-luiz",
+      "name": "David Luiz",
+      "wikidataId": "Q193706",
+      "careerStops": 13
+    },
+    {
+      "id": "giorgio-chiellini",
+      "name": "Giorgio Chiellini",
+      "wikidataId": "Q80306",
+      "careerStops": 7
+    },
+    {
+      "id": "diego-costa",
+      "name": "Diego Costa",
+      "wikidataId": "Q459707",
+      "careerStops": 16
+    },
+    {
+      "id": "mario-gomez",
+      "name": "Mario Gómez",
+      "wikidataId": "Q45766",
+      "careerStops": 7
+    },
+    {
+      "id": "patrick-vieira",
+      "name": "Patrick Vieira",
+      "wikidataId": "Q46347",
+      "careerStops": 7
+    },
+    {
+      "id": "hidetoshi-nakata",
+      "name": "Hidetoshi Nakata",
+      "wikidataId": "Q128725",
+      "careerStops": 7
+    },
+    {
+      "id": "ivan-perisic",
+      "name": "Ivan Perišić",
+      "wikidataId": "Q161054",
+      "careerStops": 11
+    },
+    {
+      "id": "harry-maguire",
+      "name": "Harry Maguire",
+      "wikidataId": "Q165772",
+      "careerStops": 6
+    },
+    {
+      "id": "aaron-ramsey",
+      "name": "Aaron Ramsey",
+      "wikidataId": "Q213427",
+      "careerStops": 10
+    },
+    {
+      "id": "javier-zanetti",
+      "name": "Javier Zanetti",
+      "wikidataId": "Q52876",
+      "careerStops": 4
+    },
+    {
+      "id": "ashley-cole",
+      "name": "Ashley Cole",
+      "wikidataId": "Q133556",
+      "careerStops": 7
+    },
+    {
+      "id": "wojciech-szczesny",
+      "name": "Wojciech Szczęsny",
+      "wikidataId": "Q188997",
+      "careerStops": 6
+    },
+    {
+      "id": "arda-turan",
+      "name": "Arda Turan",
+      "wikidataId": "Q487459",
+      "careerStops": 6
+    },
+    {
+      "id": "roberto-firmino",
+      "name": "Roberto Firmino",
+      "wikidataId": "Q602525",
+      "careerStops": 6
+    },
+    {
+      "id": "keylor-navas",
+      "name": "Keylor Navas",
+      "wikidataId": "Q969423",
+      "careerStops": 9
+    },
+    {
+      "id": "diogo-jota",
+      "name": "Diogo Jota",
+      "wikidataId": "Q19518278",
+      "careerStops": 5
+    },
+    {
+      "id": "leonardo-bonucci",
+      "name": "Leonardo Bonucci",
+      "wikidataId": "Q208050",
+      "careerStops": 10
+    },
+    {
+      "id": "andrey-arshavin",
+      "name": "Andrey Arshavin",
+      "wikidataId": "Q47230",
+      "careerStops": 8
+    },
+    {
+      "id": "paolo-rossi",
+      "name": "Paolo Rossi",
+      "wikidataId": "Q178628",
+      "careerStops": 7
+    },
+    {
+      "id": "hristo-stoichkov",
+      "name": "Hristo Stoichkov",
+      "wikidataId": "Q187125",
+      "careerStops": 12
+    },
+    {
+      "id": "alvaro-arbeloa",
+      "name": "Álvaro Arbeloa",
+      "wikidataId": "Q250901",
+      "careerStops": 8
+    },
+    {
+      "id": "xherdan-shaqiri",
+      "name": "Xherdan Shaqiri",
+      "wikidataId": "Q252190",
+      "careerStops": 9
+    },
+    {
+      "id": "emmanuel-adebayor",
+      "name": "Emmanuel Adebayor",
+      "wikidataId": "Q386876",
+      "careerStops": 13
+    },
+    {
+      "id": "pedri",
+      "name": "Pedri",
+      "wikidataId": "Q66606355",
+      "careerStops": 3
+    },
+    {
+      "id": "nicolas-anelka",
+      "name": "Nicolas Anelka",
+      "wikidataId": "Q1939",
+      "careerStops": 14
+    },
+    {
+      "id": "ashley-young",
+      "name": "Ashley Young",
+      "wikidataId": "Q10602",
+      "careerStops": 8
+    },
+    {
+      "id": "klaas-jan-huntelaar",
+      "name": "Klaas-Jan Huntelaar",
+      "wikidataId": "Q26069",
+      "careerStops": 11
+    },
+    {
+      "id": "dani-carvajal",
+      "name": "Dani Carvajal",
+      "wikidataId": "Q127452",
+      "careerStops": 4
+    },
+    {
+      "id": "frank-rijkaard",
+      "name": "Frank Rijkaard",
+      "wikidataId": "Q169098",
+      "careerStops": 6
+    },
+    {
+      "id": "alvaro-borja-morata-martin",
+      "name": "Álvaro Borja Morata Martín",
+      "wikidataId": "Q48770",
+      "careerStops": 13
+    },
+    {
+      "id": "marc-andre-ter-stegen",
+      "name": "Marc-André ter Stegen",
+      "wikidataId": "Q160472",
+      "careerStops": 5
+    },
+    {
+      "id": "mario-kempes",
+      "name": "Mario Kempes",
+      "wikidataId": "Q180649",
+      "careerStops": 12
+    },
+    {
+      "id": "david-trezeguet",
+      "name": "David Trezeguet",
+      "wikidataId": "Q183967",
+      "careerStops": 8
+    },
+    {
+      "id": "michael-laudrup",
+      "name": "Michael Laudrup",
+      "wikidataId": "Q188720",
+      "careerStops": 9
+    },
+    {
+      "id": "deco",
+      "name": "Deco",
+      "wikidataId": "Q659634",
+      "careerStops": 8
+    },
+    {
+      "id": "bruno-fernandes",
+      "name": "Bruno Fernandes",
+      "wikidataId": "Q4979316",
+      "careerStops": 5
+    },
+    {
+      "id": "memphis-depay",
+      "name": "Memphis Depay",
+      "wikidataId": "Q1894",
+      "careerStops": 7
+    },
+    {
+      "id": "patrice-evra",
+      "name": "Patrice Evra",
+      "wikidataId": "Q1916",
+      "careerStops": 8
+    },
+    {
+      "id": "eric-abidal",
+      "name": "Éric Abidal",
+      "wikidataId": "Q1935",
+      "careerStops": 8
+    },
+    {
+      "id": "michael-carrick",
+      "name": "Michael Carrick",
+      "wikidataId": "Q29566",
+      "careerStops": 6
+    },
+    {
+      "id": "javier-hernandez",
+      "name": "Javier Hernández",
+      "wikidataId": "Q165125",
+      "careerStops": 9
+    },
+    {
+      "id": "edin-dzeko",
+      "name": "Edin Džeko",
+      "wikidataId": "Q153786",
+      "careerStops": 12
+    },
+    {
+      "id": "shinji-kagawa",
+      "name": "Shinji Kagawa",
+      "wikidataId": "Q154708",
+      "careerStops": 10
+    },
+    {
+      "id": "gabriel-batistuta",
+      "name": "Gabriel Batistuta",
+      "wikidataId": "Q170376",
+      "careerStops": 7
+    },
+    {
+      "id": "andre-schurrle",
+      "name": "André Schürrle",
+      "wikidataId": "Q58377",
+      "careerStops": 7
+    },
+    {
+      "id": "dunga",
+      "name": "Dunga",
+      "wikidataId": "Q215890",
+      "careerStops": 11
+    },
+    {
+      "id": "mikel-arteta",
+      "name": "Mikel Arteta",
+      "wikidataId": "Q185572",
+      "careerStops": 10
+    },
+    {
+      "id": "ronald-koeman",
+      "name": "Ronald Koeman",
+      "wikidataId": "Q192635",
+      "careerStops": 6
+    },
+    {
+      "id": "christian-eriksen",
+      "name": "Christian Eriksen",
+      "wikidataId": "Q294951",
+      "careerStops": 9
+    },
+    {
+      "id": "raul-albiol",
+      "name": "Raúl Albiol",
+      "wikidataId": "Q4599",
+      "careerStops": 7
+    },
+    {
+      "id": "samuel-umtiti",
+      "name": "Samuel Umtiti",
+      "wikidataId": "Q13308",
+      "careerStops": 5
+    },
+    {
+      "id": "david-alaba",
+      "name": "David Alaba",
+      "wikidataId": "Q31981",
+      "careerStops": 8
+    },
+    {
+      "id": "park-ji-sung",
+      "name": "Park Ji-Sung",
+      "wikidataId": "Q50603",
+      "careerStops": 5
+    },
+    {
+      "id": "dino-zoff",
+      "name": "Dino Zoff",
+      "wikidataId": "Q180661",
+      "careerStops": 4
+    },
+    {
+      "id": "luis-enrique-martinez-garcia",
+      "name": "Luis Enrique Martínez García",
+      "wikidataId": "Q222789",
+      "careerStops": 4
+    },
+    {
+      "id": "shinji-okazaki",
+      "name": "Shinji Okazaki",
+      "wikidataId": "Q310612",
+      "careerStops": 8
+    },
+    {
+      "id": "salvatore-schillaci",
+      "name": "Salvatore Schillaci",
+      "wikidataId": "Q295307",
+      "careerStops": 4
+    },
+    {
+      "id": "vincent-kompany",
+      "name": "Vincent Kompany",
+      "wikidataId": "Q201381",
+      "careerStops": 5
+    },
+    {
+      "id": "ferran-torres",
+      "name": "Ferran Torres",
+      "wikidataId": "Q44297797",
+      "careerStops": 5
+    },
+    {
+      "id": "theo-walcott",
+      "name": "Theo Walcott",
+      "wikidataId": "Q29516",
+      "careerStops": 6
+    },
+    {
+      "id": "filippo-inzaghi",
+      "name": "Filippo Inzaghi",
+      "wikidataId": "Q126503",
+      "careerStops": 6
+    },
+    {
+      "id": "radamel-falcao-garcia",
+      "name": "Radamel Falcao García",
+      "wikidataId": "Q138172",
+      "careerStops": 11
+    },
+    {
+      "id": "rafael-van-der-vaart",
+      "name": "Rafael van der Vaart",
+      "wikidataId": "Q163974",
+      "careerStops": 9
+    },
+    {
+      "id": "makoto-hasebe",
+      "name": "Makoto Hasebe",
+      "wikidataId": "Q164676",
+      "careerStops": 4
+    },
+    {
+      "id": "mikel-john-obi",
+      "name": "Mikel John Obi",
+      "wikidataId": "Q166984",
+      "careerStops": 7
+    },
+    {
+      "id": "jens-lehmann",
+      "name": "Jens Lehmann",
+      "wikidataId": "Q57114",
+      "careerStops": 7
+    },
+    {
+      "id": "yuto-nagatomo",
+      "name": "Yūto Nagatomo",
+      "wikidataId": "Q281734",
+      "careerStops": 7
+    },
+    {
+      "id": "hulk",
+      "name": "Hulk",
+      "wikidataId": "Q62786",
+      "careerStops": 11
+    },
+    {
+      "id": "gheorghe-hagi",
+      "name": "Gheorghe Hagi",
+      "wikidataId": "Q189892",
+      "careerStops": 8
+    },
+    {
+      "id": "giuseppe-meazza",
+      "name": "Giuseppe Meazza",
+      "wikidataId": "Q192131",
+      "careerStops": 6
+    },
+    {
+      "id": "per-mertesacker",
+      "name": "Per Mertesacker",
+      "wikidataId": "Q70550",
+      "careerStops": 3
+    },
+    {
+      "id": "julian-draxler",
+      "name": "Julian Draxler",
+      "wikidataId": "Q315697",
+      "careerStops": 5
+    },
+    {
+      "id": "diego-simeone",
+      "name": "Diego Simeone",
+      "wikidataId": "Q258115",
+      "careerStops": 9
+    },
+    {
+      "id": "dejan-lovren",
+      "name": "Dejan Lovren",
+      "wikidataId": "Q349125",
+      "careerStops": 9
+    },
+    {
+      "id": "takumi-minamino",
+      "name": "Takumi Minamino",
+      "wikidataId": "Q776878",
+      "careerStops": 5
+    },
+    {
+      "id": "jamie-vardy",
+      "name": "Jamie Vardy",
+      "wikidataId": "Q6147586",
+      "careerStops": 7
+    },
+    {
+      "id": "jordan-pickford",
+      "name": "Jordan Pickford",
+      "wikidataId": "Q13014035",
+      "careerStops": 9
+    },
+    {
+      "id": "kai-havertz",
+      "name": "Kai Havertz",
+      "wikidataId": "Q27310755",
+      "careerStops": 3
+    },
+    {
+      "id": "ole-gunnar-solskj-r",
+      "name": "Ole Gunnar Solskjær",
+      "wikidataId": "Q18976",
+      "careerStops": 4
+    },
+    {
+      "id": "alan-dzagoyev",
+      "name": "Alan Dzagoyev",
+      "wikidataId": "Q20469",
+      "careerStops": 6
+    },
+    {
+      "id": "bill-shankly",
+      "name": "Bill Shankly",
+      "wikidataId": "Q207457",
+      "careerStops": 3
+    },
+    {
+      "id": "ilkay-gundogan",
+      "name": "İlkay Gündoğan",
+      "wikidataId": "Q161089",
+      "careerStops": 8
+    },
+    {
+      "id": "takashi-inui",
+      "name": "Takashi Inui",
+      "wikidataId": "Q61886",
+      "careerStops": 13
+    },
+    {
+      "id": "oleg-blokhin",
+      "name": "Oleg Blokhin",
+      "wikidataId": "Q186691",
+      "careerStops": 4
+    },
+    {
+      "id": "davor-suker",
+      "name": "Davor Šuker",
+      "wikidataId": "Q189217",
+      "careerStops": 8
+    },
+    {
+      "id": "dirk-kuyt",
+      "name": "Dirk Kuyt",
+      "wikidataId": "Q294214",
+      "careerStops": 7
+    },
+    {
+      "id": "cesar-azpilicueta",
+      "name": "César Azpilicueta",
+      "wikidataId": "Q294806",
+      "careerStops": 7
+    },
+    {
+      "id": "igor-akinfeyev",
+      "name": "Igor Akinfeyev",
+      "wikidataId": "Q203002",
+      "careerStops": 3
+    },
+    {
+      "id": "isco",
+      "name": "Isco",
+      "wikidataId": "Q80892",
+      "careerStops": 6
+    },
+    {
+      "id": "luke-shaw",
+      "name": "Luke Shaw",
+      "wikidataId": "Q93563",
+      "careerStops": 3
+    },
+    {
+      "id": "antonio-rudiger",
+      "name": "Antonio Rüdiger",
+      "wikidataId": "Q96755",
+      "careerStops": 6
+    },
+    {
+      "id": "guus-hiddink",
+      "name": "Guus Hiddink",
+      "wikidataId": "Q484534",
+      "careerStops": 6
+    },
+    {
+      "id": "clarence-seedorf",
+      "name": "Clarence Seedorf",
+      "wikidataId": "Q484909",
+      "careerStops": 7
+    },
+    {
+      "id": "michael-essien",
+      "name": "Michael Essien",
+      "wikidataId": "Q969520",
+      "careerStops": 8
+    },
+    {
+      "id": "wataru-endo",
+      "name": "Wataru Endō",
+      "wikidataId": "Q10526787",
+      "careerStops": 6
+    },
+    {
+      "id": "federico-valverde",
+      "name": "Federico Valverde",
+      "wikidataId": "Q19509544",
+      "careerStops": 5
+    },
+    {
+      "id": "gianluigi-donnarumma",
+      "name": "Gianluigi Donnarumma",
+      "wikidataId": "Q20830808",
+      "careerStops": 3
+    },
+    {
+      "id": "lautaro-martinez",
+      "name": "Lautaro Martínez",
+      "wikidataId": "Q21484126",
+      "careerStops": 3
+    },
+    {
+      "id": "khvicha-kvaratskhelia",
+      "name": "Khvicha Kvaratskhelia",
+      "wikidataId": "Q61780902",
+      "careerStops": 7
+    },
+    {
+      "id": "samir-nasri",
+      "name": "Samir Nasri",
+      "wikidataId": "Q1920",
+      "careerStops": 8
+    },
+    {
+      "id": "thiago-alcantara",
+      "name": "Thiago Alcântara",
+      "wikidataId": "Q17493",
+      "careerStops": 4
+    },
+    {
+      "id": "mauro-icardi",
+      "name": "Mauro Icardi",
+      "wikidataId": "Q136986",
+      "careerStops": 7
+    },
+    {
+      "id": "karl-heinz-rummenigge",
+      "name": "Karl-Heinz Rummenigge",
+      "wikidataId": "Q152871",
+      "careerStops": 3
+    },
+    {
+      "id": "pavel-nedved",
+      "name": "Pavel Nedvěd",
+      "wikidataId": "Q171295",
+      "careerStops": 5
+    },
+    {
+      "id": "antonio-valencia",
+      "name": "Antonio Valencia",
+      "wikidataId": "Q174486",
+      "careerStops": 9
+    },
+    {
+      "id": "roberto-mancini",
+      "name": "Roberto Mancini",
+      "wikidataId": "Q48330",
+      "careerStops": 4
+    },
+    {
+      "id": "gennaro-gattuso",
+      "name": "Gennaro Gattuso",
+      "wikidataId": "Q116980",
+      "careerStops": 5
+    },
+    {
+      "id": "cafu",
+      "name": "Cafu",
+      "wikidataId": "Q178683",
+      "careerStops": 7
+    },
+    {
+      "id": "branislav-ivanovic",
+      "name": "Branislav Ivanović",
+      "wikidataId": "Q181921",
+      "careerStops": 5
+    },
+    {
+      "id": "peter-schmeichel",
+      "name": "Peter Schmeichel",
+      "wikidataId": "Q182314",
+      "careerStops": 7
+    },
+    {
+      "id": "alberto-gilardino",
+      "name": "Alberto Gilardino",
+      "wikidataId": "Q182451",
+      "careerStops": 13
+    },
+    {
+      "id": "jesus-navas",
+      "name": "Jesús Navas",
+      "wikidataId": "Q185093",
+      "careerStops": 3
+    },
+    {
+      "id": "tim-cahill",
+      "name": "Tim Cahill",
+      "wikidataId": "Q187238",
+      "careerStops": 8
+    },
+    {
+      "id": "ricardo-quaresma",
+      "name": "Ricardo Quaresma",
+      "wikidataId": "Q188241",
+      "careerStops": 12
+    },
+    {
+      "id": "marek-hamsik",
+      "name": "Marek Hamšík",
+      "wikidataId": "Q201825",
+      "careerStops": 6
+    },
+    {
+      "id": "bebeto",
+      "name": "Bebeto",
+      "wikidataId": "Q204825",
+      "careerStops": 15
+    },
+    {
+      "id": "fabio-coentrao",
+      "name": "Fábio Coentrão",
+      "wikidataId": "Q484384",
+      "careerStops": 10
+    },
+    {
+      "id": "nacho",
+      "name": "Nacho",
+      "wikidataId": "Q503137",
+      "careerStops": 3
+    },
+    {
+      "id": "ricardo-carvalho",
+      "name": "Ricardo Carvalho",
+      "wikidataId": "Q570811",
+      "careerStops": 6
+    },
+    {
+      "id": "shkodran-mustafi",
+      "name": "Shkodran Mustafi",
+      "wikidataId": "Q694014",
+      "careerStops": 6
+    },
+    {
+      "id": "divock-origi",
+      "name": "Divock Origi",
+      "wikidataId": "Q4254043",
+      "careerStops": 10
+    },
+    {
+      "id": "dele-alli",
+      "name": "Dele Alli",
+      "wikidataId": "Q10553748",
+      "careerStops": 7
+    },
+    {
+      "id": "declan-rice",
+      "name": "Declan Rice",
+      "wikidataId": "Q30007142",
+      "careerStops": 4
+    },
+    {
+      "id": "julian-alvarez",
+      "name": "Julián Alvarez",
+      "wikidataId": "Q59381180",
+      "careerStops": 5
+    },
+    {
+      "id": "ansu-fati",
+      "name": "Ansu Fati",
+      "wikidataId": "Q66743376",
+      "careerStops": 4
+    },
+    {
+      "id": "cole-palmer",
+      "name": "Cole Palmer",
+      "wikidataId": "Q99760796",
+      "careerStops": 3
+    },
+    {
+      "id": "bacary-sagna",
+      "name": "Bacary Sagna",
+      "wikidataId": "Q1938",
+      "careerStops": 6
+    },
+    {
+      "id": "fredrik-ljungberg",
+      "name": "Fredrik Ljungberg",
+      "wikidataId": "Q10560",
+      "careerStops": 9
+    },
+    {
+      "id": "jakub-b-aszczykowski",
+      "name": "Jakub Błaszczykowski",
+      "wikidataId": "Q151025",
+      "careerStops": 6
+    },
+    {
+      "id": "yasuhito-endo",
+      "name": "Yasuhito Endō",
+      "wikidataId": "Q214859",
+      "careerStops": 5
+    },
+    {
+      "id": "sergio-romero",
+      "name": "Sergio Romero",
+      "wikidataId": "Q215463",
+      "careerStops": 8
+    },
+    {
+      "id": "julio-cesar-soares-espindola",
+      "name": "Júlio César Soares Espíndola",
+      "wikidataId": "Q182459",
+      "careerStops": 8
+    },
+    {
+      "id": "thomas-vermaelen",
+      "name": "Thomas Vermaelen",
+      "wikidataId": "Q184177",
+      "careerStops": 7
+    },
+    {
+      "id": "robbie-keane",
+      "name": "Robbie Keane",
+      "wikidataId": "Q184612",
+      "careerStops": 14
+    },
+    {
+      "id": "santi-cazorla",
+      "name": "Santi Cazorla",
+      "wikidataId": "Q185225",
+      "careerStops": 9
+    },
+    {
+      "id": "joe-hart",
+      "name": "Joe Hart",
+      "wikidataId": "Q187184",
+      "careerStops": 11
+    },
+    {
+      "id": "danny-welbeck",
+      "name": "Danny Welbeck",
+      "wikidataId": "Q188457",
+      "careerStops": 8
+    },
+    {
+      "id": "bruno-alves",
+      "name": "Bruno Alves",
+      "wikidataId": "Q193000",
+      "careerStops": 11
+    },
+    {
+      "id": "kasper-schmeichel",
+      "name": "Kasper Schmeichel",
+      "wikidataId": "Q295797",
+      "careerStops": 13
+    },
+    {
+      "id": "zagallo",
+      "name": "Zagallo",
+      "wikidataId": "Q311511",
+      "careerStops": 5
+    },
+    {
+      "id": "claudio-ranieri",
+      "name": "Claudio Ranieri",
+      "wikidataId": "Q235068",
+      "careerStops": 4
+    }
+  ],
+  "skipped": [
+    {
+      "wikidataId": "Q34670",
+      "label": "Albert Camus",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q7085",
+      "label": "Niels Bohr",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q4573",
+      "label": "Sean Connery",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q20110",
+      "label": "Francesco Totti",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q57641",
+      "label": "Viktor Orbán",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q18391",
+      "label": "Elie Wiesel",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q113704154",
+      "label": "Lamine Yamal",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q107365",
+      "label": "Manuel Neuer",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q169963",
+      "label": "Jason Statham",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q482931",
+      "label": "Ferenc Puskás",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q43744",
+      "label": "Gerd Müller",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q52395487",
+      "label": "Javier Milei",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q10524",
+      "label": "Ryan Giggs",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q167828",
+      "label": "Lev Yashin",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q122003",
+      "label": "Julio Iglesias",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q179908",
+      "label": "Ahmed Ben Bella",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q124138",
+      "label": "Gianni Infantino",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q483027",
+      "label": "Paolo Maldini",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q57775",
+      "label": "Boyko Borisov",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q59306386",
+      "label": "Bukayo Saka",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q152274",
+      "label": "Edvard Beneš",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q13865408",
+      "label": "Joshua Kimmich",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q213504",
+      "label": "Charles Scott Sherrington",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q108111889",
+      "label": "Gavi",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q172211",
+      "label": "Jamie Carragher",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q348857",
+      "label": "Gary Neville",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q30729096",
+      "label": "Phil Foden",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q108159340",
+      "label": "Αrda Güler",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q26580",
+      "label": "Antonio Conte",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    },
+    {
+      "wikidataId": "Q168497",
+      "label": "Daniele De Rossi",
+      "reason": "menos de 3 paradas válidas com datas e coordenadas"
+    }
+  ]
+}

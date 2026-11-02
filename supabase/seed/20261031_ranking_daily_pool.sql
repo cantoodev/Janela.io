@@ -1,0 +1,36 @@
+insert into public.ranking_daily_pool (slot, player_id, fame)
+values
+  (1, 'marcelo-vieira', 0),
+  (2, 'luka-modric', 0.224),
+  (3, 'angel-di-maria', 0.034),
+  (4, 'erling-haaland', 0.129),
+  (5, 'neymar', 0.531),
+  (6, 'lionel-messi', 1),
+  (7, 'mohamed-salah', 0.17),
+  (8, 'david-beckham', 0.401),
+  (9, 'samuel-eto-o', 0.075),
+  (10, 'eden-hazard', 0.088),
+  (11, 'wayne-rooney', 0.143),
+  (12, 'kevin-de-bruyne', 0.088),
+  (13, 'ronaldinho-gaucho', 0.231),
+  (14, 'gerard-pique', 0.082),
+  (15, 'thierry-henry', 0.156),
+  (16, 'gareth-bale', 0.095),
+  (17, 'gianluigi-buffon', 0.218),
+  (18, 'zinedine-zidane', 0.456),
+  (19, 'kaka', 0.136),
+  (20, 'zlatan-ibrahimovic', 0.272),
+  (21, 'karim-benzema', 0.19),
+  (22, 'luis-suarez', 0.231),
+  (23, 'sergio-aguero', 0.068),
+  (24, 'antoine-griezmann', 0.136),
+  (25, 'cristiano-ronaldo', 0.912),
+  (26, 'didier-drogba', 0.082),
+  (27, 'arjen-robben', 0.088),
+  (28, 'kylian-mbappe', 0.361),
+  (29, 'sergio-ramos', 0.075),
+  (30, 'thibaut-courtois', 0.054)
+on conflict (slot) do update
+set
+  player_id = excluded.player_id,
+  fame = excluded.fame;

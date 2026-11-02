@@ -1,9 +1,45 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Trajetória — Agent Instructions
 
-## This is NOT the Next.js you know
+## Project
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+Trajetória is a daily football career guessing game.
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+The player must identify the daily footballer from the geographic route of their club career.
 
-<!-- END:nextjs-agent-rules -->
+The project uses:
+
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- MapLibre GL JS
+- OpenFreeMap
+- Fuse.js
+- Zod
+- Vitest
+- tsx
+- npm
+
+## Package Manager
+
+Use npm only.
+
+Do not use:
+
+- yarn
+- pnpm
+- bun
+
+Never use:
+
+- `--force`
+- `--legacy-peer-deps`
+
+Dependency conflicts must be solved correctly.
+
+## Quality Gate
+
+Every implementation step must finish with:
+
+```bash
+npm run verify

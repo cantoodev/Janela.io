@@ -1,0 +1,567 @@
+[
+  {
+    "wikidataId": "Q142794",
+    "name": "Neymar",
+    "nationality": "Brasil",
+    "position": "wing half",
+    "sitelinks": 158,
+    "career": [
+      {
+        "clubId": "Q80955",
+        "clubName": "Santos Futebol Clube",
+        "stadiumId": "Q741755",
+        "stadiumName": "Estádio Urbano Caldeira",
+        "latitude": -23.951111,
+        "longitude": -46.338889,
+        "start": "2009-01-01T00:00:00Z",
+        "end": "2013-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q2402747",
+        "clubName": "Seleção Brasileira de Futebol Sub-17",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2009-01-01T00:00:00Z",
+        "end": "2009-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q83459",
+        "clubName": "Seleção Brasileira de Futebol",
+        "stadiumId": "Q155174",
+        "stadiumName": "Estádio Jornalista Mário Filho",
+        "latitude": -22.912222222,
+        "longitude": -43.230277777,
+        "start": "2010-01-01T00:00:00Z",
+        "end": "2026-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q2308235",
+        "clubName": "Seleção Brasileira de Futebol Sub-20",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2011-01-01T00:00:00Z",
+        "end": "2011-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q899189",
+        "clubName": "Seleção Brasileira de Futebol Sub-23",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2012-01-01T00:00:00Z",
+        "end": "2016-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q7156",
+        "clubName": "Futbol Club Barcelona",
+        "stadiumId": "Q159848",
+        "stadiumName": "Camp Nou",
+        "latitude": 41.380833333,
+        "longitude": 2.122777777,
+        "start": "2013-01-01T00:00:00Z",
+        "end": "2017-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q483020",
+        "clubName": "Paris Saint-Germain",
+        "stadiumId": "Q193431",
+        "stadiumName": "Parc des Princes",
+        "latitude": 48.84145,
+        "longitude": 2.25305,
+        "start": "2017-01-01T00:00:00Z",
+        "end": "2023-08-15T00:00:00Z"
+      },
+      {
+        "clubId": "Q73965",
+        "clubName": "Al-Hilal",
+        "stadiumId": "Q763077",
+        "stadiumName": "Estádio Internacional Rei Fahd",
+        "latitude": 24.788206,
+        "longitude": 46.839236,
+        "start": "2023-08-15T00:00:00Z",
+        "end": "2025-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q80955",
+        "clubName": "Santos Futebol Clube",
+        "stadiumId": "Q741755",
+        "stadiumName": "Estádio Urbano Caldeira",
+        "latitude": -23.951111,
+        "longitude": -46.338889,
+        "start": "2025-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  {
+    "wikidataId": "Q615",
+    "name": "Lionel Messi",
+    "nationality": "Espanha",
+    "position": "Meio-campista",
+    "sitelinks": 227,
+    "career": [
+      {
+        "clubId": "Q2346842",
+        "clubName": "Futbol Club Barcelona C",
+        "stadiumId": "Q725581",
+        "stadiumName": "Mini Estadi",
+        "latitude": 41.379722,
+        "longitude": 2.118056,
+        "start": "2003-01-01T00:00:00Z",
+        "end": "2004-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q1187790",
+        "clubName": "Seleção Argentina de Futebol Sub-20",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2004-01-01T00:00:00Z",
+        "end": "2005-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q7156",
+        "clubName": "Futbol Club Barcelona",
+        "stadiumId": "Q159848",
+        "stadiumName": "Camp Nou",
+        "latitude": 41.380833333,
+        "longitude": 2.122777777,
+        "start": "2004-01-01T00:00:00Z",
+        "end": "2021-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q10467",
+        "clubName": "Futbol Club Barcelona B",
+        "stadiumId": "Q29043488",
+        "stadiumName": "Estádio Johan Cruyff",
+        "latitude": 41.374224,
+        "longitude": 2.050506,
+        "start": "2004-01-01T00:00:00Z",
+        "end": "2005-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q79800",
+        "clubName": "Seleção Argentina de Futebol",
+        "stadiumId": "Q276354",
+        "stadiumName": "Estádio Mâs Monumental",
+        "latitude": -34.545277777,
+        "longitude": -58.449722222,
+        "start": "2005-01-01T00:00:00Z",
+        "end": "2026-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q2462207",
+        "clubName": "Seleção Argentina de Futebol Sub-23",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2008-01-01T00:00:00Z",
+        "end": "2008-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q483020",
+        "clubName": "Paris Saint-Germain",
+        "stadiumId": "Q193431",
+        "stadiumName": "Parc des Princes",
+        "latitude": 48.84145,
+        "longitude": 2.25305,
+        "start": "2021-08-01T00:00:00Z",
+        "end": "2023-06-30T00:00:00Z"
+      },
+      {
+        "clubId": "Q16844931",
+        "clubName": "Club Internacional de Fútbol Miami",
+        "stadiumId": "Q65240568",
+        "stadiumName": "Chase Stadium",
+        "latitude": 26.193055555,
+        "longitude": -80.161111111,
+        "start": "2023-07-15T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  {
+    "wikidataId": "Q11571",
+    "name": "Cristiano Ronaldo",
+    "nationality": "Portugal",
+    "position": "avançado",
+    "sitelinks": 214,
+    "career": [
+      {
+        "clubId": "Q3590754",
+        "clubName": "Selecção Portuguesa de Futebol sub-17",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2001-01-01T00:00:00Z",
+        "end": "2002-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q21079208",
+        "clubName": "Portugal national under-15 football team",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2001-01-01T00:00:00Z",
+        "end": "2001-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q75729",
+        "clubName": "Sporting Clube de Portugal",
+        "stadiumId": "Q287359",
+        "stadiumName": "Estádio José Alvalade",
+        "latitude": 38.761194444,
+        "longitude": -9.160783333,
+        "start": "2002-01-01T00:00:00Z",
+        "end": "2003-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q1630430",
+        "clubName": "Seleção Portuguesa de Futebol sub-21",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2002-01-01T00:00:00Z",
+        "end": "2003-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q18656",
+        "clubName": "Manchester United Football Club",
+        "stadiumId": "Q83457",
+        "stadiumName": "Estádio Old Trafford",
+        "latitude": 53.463055555,
+        "longitude": -2.291388888,
+        "start": "2003-01-01T00:00:00Z",
+        "end": "2009-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q267245",
+        "clubName": "Seleção Portuguesa de Futebol",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2003-01-01T00:00:00Z",
+        "end": null
+      },
+      {
+        "clubId": "Q1772776",
+        "clubName": "Seleção Portuguesa de Futebol Sub-20",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2003-01-01T00:00:00Z",
+        "end": "2003-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q3590758",
+        "clubName": "Portugal Olympic football team",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2004-01-01T00:00:00Z",
+        "end": "2004-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "stadiumId": "Q164027",
+        "stadiumName": "Estádio Santiago Bernabéu",
+        "latitude": 40.45306,
+        "longitude": -3.68835,
+        "start": "2009-01-01T00:00:00Z",
+        "end": "2018-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q1422",
+        "clubName": "Juventus Football Club",
+        "stadiumId": "Q62149",
+        "stadiumName": "Juventus Stadium",
+        "latitude": 45.109594,
+        "longitude": 7.641247,
+        "start": "2018-01-01T00:00:00Z",
+        "end": "2021-08-26T00:00:00Z"
+      },
+      {
+        "clubId": "Q18656",
+        "clubName": "Manchester United Football Club",
+        "stadiumId": "Q83457",
+        "stadiumName": "Estádio Old Trafford",
+        "latitude": 53.463055555,
+        "longitude": -2.291388888,
+        "start": "2021-08-27T00:00:00Z",
+        "end": "2022-11-22T00:00:00Z"
+      },
+      {
+        "clubId": "Q482764",
+        "clubName": "Al-Nassr",
+        "stadiumId": "Q20421103",
+        "stadiumName": "Estádio Universitário Rei Saud",
+        "latitude": 24.72930556,
+        "longitude": 46.62369444,
+        "start": "2023-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  {
+    "wikidataId": "Q39444",
+    "name": "Ronaldinho Gaúcho",
+    "nationality": "Espanha",
+    "position": "extremo",
+    "sitelinks": 114,
+    "career": [
+      {
+        "clubId": "Q4958687",
+        "clubName": "Seleção Brasileira de Futebol Sub-15",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": null,
+        "end": null
+      },
+      {
+        "clubId": "Q2402747",
+        "clubName": "Seleção Brasileira de Futebol Sub-17",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "1997-09-01T00:00:00Z",
+        "end": "1997-09-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q221695",
+        "clubName": "Grêmio Foot-Ball Porto Alegrense",
+        "stadiumId": "Q655753",
+        "stadiumName": "Arena do Grêmio",
+        "latitude": -29.973444,
+        "longitude": -51.194403,
+        "start": "1998-01-01T00:00:00Z",
+        "end": "2001-06-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q2308235",
+        "clubName": "Seleção Brasileira de Futebol Sub-20",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "1999-04-01T00:00:00Z",
+        "end": "1999-04-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q83459",
+        "clubName": "Seleção Brasileira de Futebol",
+        "stadiumId": "Q155174",
+        "stadiumName": "Estádio Jornalista Mário Filho",
+        "latitude": -22.912222222,
+        "longitude": -43.230277777,
+        "start": "1999-06-01T00:00:00Z",
+        "end": "2013-04-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q899189",
+        "clubName": "Seleção Brasileira de Futebol Sub-23",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2000-01-01T00:00:00Z",
+        "end": "2008-08-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q483020",
+        "clubName": "Paris Saint-Germain",
+        "stadiumId": "Q193431",
+        "stadiumName": "Parc des Princes",
+        "latitude": 48.84145,
+        "longitude": 2.25305,
+        "start": "2001-07-01T00:00:00Z",
+        "end": "2003-07-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q7156",
+        "clubName": "Futbol Club Barcelona",
+        "stadiumId": "Q159848",
+        "stadiumName": "Camp Nou",
+        "latitude": 41.380833333,
+        "longitude": 2.122777777,
+        "start": "2003-07-01T00:00:00Z",
+        "end": "2008-07-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q1543",
+        "clubName": "A.C. Milan",
+        "stadiumId": "Q133566",
+        "stadiumName": "Estádio Giuseppe Meazza",
+        "latitude": 45.478055555,
+        "longitude": 9.123888888,
+        "start": "2008-07-01T00:00:00Z",
+        "end": "2010-12-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q17479",
+        "clubName": "Clube de Regatas do Flamengo",
+        "stadiumId": "Q155174",
+        "stadiumName": "Estádio Jornalista Mário Filho",
+        "latitude": -22.912222222,
+        "longitude": -43.230277777,
+        "start": "2011-01-01T00:00:00Z",
+        "end": "2012-05-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q270995",
+        "clubName": "Clube Atlético Mineiro",
+        "stadiumId": "Q97177489",
+        "stadiumName": "Arena MRV",
+        "latitude": -19.930555555,
+        "longitude": -44.016111111,
+        "start": "2012-06-01T00:00:00Z",
+        "end": "2014-09-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q606210",
+        "clubName": "Querétaro Fútbol Club",
+        "stadiumId": "Q713216",
+        "stadiumName": "Estádio Corregidora de Querétaro",
+        "latitude": 20.577777777,
+        "longitude": -100.366388888,
+        "start": "2014-09-01T00:00:00Z",
+        "end": "2015-07-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q80987",
+        "clubName": "Fluminense Football Club",
+        "stadiumId": "Q155174",
+        "stadiumName": "Estádio Jornalista Mário Filho",
+        "latitude": -22.912222222,
+        "longitude": -43.230277777,
+        "start": "2015-07-01T00:00:00Z",
+        "end": "2015-09-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q1349814",
+        "clubName": "Ravenna Calcio",
+        "stadiumId": "Q1106531",
+        "stadiumName": "Stadio Bruno Benelli",
+        "latitude": 44.406389,
+        "longitude": 12.194722,
+        "start": "2026-01-01T00:00:00Z",
+        "end": null
+      }
+    ]
+  },
+  {
+    "wikidataId": "Q531814",
+    "name": "Kaká",
+    "nationality": "Itália",
+    "position": "extremo",
+    "sitelinks": 100,
+    "career": [
+      {
+        "clubId": "Q2308235",
+        "clubName": "Seleção Brasileira de Futebol Sub-20",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2000-01-01T00:00:00Z",
+        "end": "2001-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q2308235",
+        "clubName": "Seleção Brasileira de Futebol Sub-20",
+        "stadiumId": null,
+        "stadiumName": null,
+        "latitude": null,
+        "longitude": null,
+        "start": "2001-01-01T00:00:00Z",
+        "end": "2001-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q38568",
+        "clubName": "São Paulo Futebol Clube",
+        "stadiumId": "Q821761",
+        "stadiumName": "Estádio do Morumbi",
+        "latitude": -23.600125,
+        "longitude": -46.720155555,
+        "start": "2001-01-01T00:00:00Z",
+        "end": "2003-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q83459",
+        "clubName": "Seleção Brasileira de Futebol",
+        "stadiumId": "Q155174",
+        "stadiumName": "Estádio Jornalista Mário Filho",
+        "latitude": -22.912222222,
+        "longitude": -43.230277777,
+        "start": "2002-01-01T00:00:00Z",
+        "end": "2016-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q1543",
+        "clubName": "A.C. Milan",
+        "stadiumId": "Q133566",
+        "stadiumName": "Estádio Giuseppe Meazza",
+        "latitude": 45.478055555,
+        "longitude": 9.123888888,
+        "start": "2003-01-01T00:00:00Z",
+        "end": "2009-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "stadiumId": "Q164027",
+        "stadiumName": "Estádio Santiago Bernabéu",
+        "latitude": 40.45306,
+        "longitude": -3.68835,
+        "start": "2009-01-01T00:00:00Z",
+        "end": "2013-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q1543",
+        "clubName": "A.C. Milan",
+        "stadiumId": "Q133566",
+        "stadiumName": "Estádio Giuseppe Meazza",
+        "latitude": 45.478055555,
+        "longitude": 9.123888888,
+        "start": "2013-01-01T00:00:00Z",
+        "end": "2014-01-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q15214308",
+        "clubName": "Orlando City Soccer Club",
+        "stadiumId": "Q16846942",
+        "stadiumName": "Inter&Co Stadium",
+        "latitude": 28.5410645,
+        "longitude": -81.389035,
+        "start": "2014-01-01T00:00:00Z",
+        "end": "2017-12-01T00:00:00Z"
+      },
+      {
+        "clubId": "Q38568",
+        "clubName": "São Paulo Futebol Clube",
+        "stadiumId": "Q821761",
+        "stadiumName": "Estádio do Morumbi",
+        "latitude": -23.600125,
+        "longitude": -46.720155555,
+        "start": "2014-01-01T00:00:00Z",
+        "end": "2014-01-01T00:00:00Z"
+      }
+    ]
+  }
+]

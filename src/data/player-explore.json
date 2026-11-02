@@ -1,0 +1,2354 @@
+{
+  "neymar": {
+    "wikidataPlayerId": "Q142794",
+    "wikidataPlaceId": "Q194332",
+    "birthPlace": "Mogi das Cruzes",
+    "birthCountry": "Brasil",
+    "lat": -23.522777777778,
+    "lng": -46.193055555556
+  },
+  "lionel-messi": {
+    "wikidataPlayerId": "Q615",
+    "wikidataPlaceId": "Q52535",
+    "birthPlace": "Rosário",
+    "birthCountry": "Argentina",
+    "lat": -32.9575,
+    "lng": -60.639444444444
+  },
+  "cristiano-ronaldo": {
+    "wikidataPlayerId": "Q11571",
+    "wikidataPlaceId": "Q25444",
+    "birthPlace": "Funchal",
+    "birthCountry": "Portugal",
+    "lat": 32.65,
+    "lng": -16.916666666667
+  },
+  "ronaldinho-gaucho": {
+    "wikidataPlayerId": "Q39444",
+    "wikidataPlaceId": "Q40269",
+    "birthPlace": "Porto Alegre",
+    "birthCountry": "Brasil",
+    "lat": -30.032777777778,
+    "lng": -51.23
+  },
+  "kaka": {
+    "wikidataPlayerId": "Q531814",
+    "wikidataPlaceId": "Q93572",
+    "birthPlace": "Gama",
+    "birthCountry": "Brasil",
+    "lat": -16.019444444444446,
+    "lng": -48.066944444444445
+  },
+  "luka-modric": {
+    "wikidataPlayerId": "Q483837",
+    "wikidataPlaceId": "Q3370",
+    "birthPlace": "Zadar",
+    "birthCountry": "Croácia",
+    "lat": 44.11416666666667,
+    "lng": 15.2275
+  },
+  "karim-benzema": {
+    "wikidataPlayerId": "Q1912",
+    "wikidataPlaceId": "Q456",
+    "birthPlace": "Lyon",
+    "birthCountry": "França",
+    "lat": 45.7675,
+    "lng": 4.835
+  },
+  "thierry-henry": {
+    "wikidataPlayerId": "Q45901",
+    "wikidataPlaceId": "Q216844",
+    "birthPlace": "Les Ulis",
+    "birthCountry": "França",
+    "lat": 48.682222222222,
+    "lng": 2.1675
+  },
+  "wayne-rooney": {
+    "wikidataPlayerId": "Q266613",
+    "wikidataPlaceId": "Q24826",
+    "birthPlace": "Liverpool",
+    "birthCountry": "Reino Unido",
+    "lat": 53.407222222222224,
+    "lng": -2.9916666666666667
+  },
+  "mohamed-salah": {
+    "wikidataPlayerId": "Q1354960",
+    "wikidataPlaceId": "Q55624552",
+    "birthPlace": "Nagrig",
+    "birthCountry": "Egito",
+    "lat": 30.9725,
+    "lng": 30.866944444444446
+  },
+  "zinedine-zidane": {
+    "wikidataPlayerId": "Q1835",
+    "wikidataPlaceId": "Q194401",
+    "birthPlace": "16th arrondissement of Marseille",
+    "birthCountry": "França",
+    "lat": 43.375277777778,
+    "lng": 5.305
+  },
+  "david-beckham": {
+    "wikidataPlayerId": "Q10520",
+    "wikidataPlaceId": "Q7993761",
+    "birthPlace": "Q7993761",
+    "birthCountry": "Reino Unido",
+    "lat": 51.5779,
+    "lng": 0.00197
+  },
+  "zlatan-ibrahimovic": {
+    "wikidataPlayerId": "Q46896",
+    "wikidataPlaceId": "Q10718358",
+    "birthPlace": "Västra Skrävlinge församling",
+    "birthCountry": "Suécia",
+    "lat": 55.578333333333,
+    "lng": 13.054166666667
+  },
+  "kylian-mbappe": {
+    "wikidataPlayerId": "Q21621995",
+    "wikidataPlaceId": "Q90",
+    "birthPlace": "Paris",
+    "birthCountry": "França",
+    "lat": 48.85666666666667,
+    "lng": 2.352222222222222
+  },
+  "erling-haaland": {
+    "wikidataPlayerId": "Q28967995",
+    "wikidataPlaceId": "Q39121",
+    "birthPlace": "Leeds",
+    "birthCountry": "Reino Unido",
+    "lat": 53.7975,
+    "lng": -1.5436111111111113
+  },
+  "antoine-griezmann": {
+    "wikidataPlayerId": "Q455462",
+    "wikidataPlaceId": "Q174247",
+    "birthPlace": "Mâcon",
+    "birthCountry": "França",
+    "lat": 46.306666666667,
+    "lng": 4.8319444444444
+  },
+  "gianluigi-buffon": {
+    "wikidataPlayerId": "Q68060",
+    "wikidataPlaceId": "Q13372",
+    "birthPlace": "Carrara",
+    "birthCountry": "Itália",
+    "lat": 44.083333333333,
+    "lng": 10.1
+  },
+  "angel-di-maria": {
+    "wikidataPlayerId": "Q251683",
+    "wikidataPlaceId": "Q52535",
+    "birthPlace": "Rosário",
+    "birthCountry": "Argentina",
+    "lat": -32.9575,
+    "lng": -60.639444444444
+  },
+  "gareth-bale": {
+    "wikidataPlayerId": "Q184586",
+    "wikidataPlaceId": "Q10690",
+    "birthPlace": "Cardiff",
+    "birthCountry": "Reino Unido",
+    "lat": 51.48166666666667,
+    "lng": -3.1791666666666667
+  },
+  "sergio-ramos": {
+    "wikidataPlayerId": "Q483309",
+    "wikidataPlaceId": "Q752127",
+    "birthPlace": "Camas",
+    "birthCountry": "Espanha",
+    "lat": 37.4020115,
+    "lng": -6.0331571
+  },
+  "kevin-de-bruyne": {
+    "wikidataPlayerId": "Q357984",
+    "wikidataPlaceId": "Q1260195",
+    "birthPlace": "Drongen",
+    "birthCountry": "Bélgica",
+    "lat": 51.0528,
+    "lng": 3.6617
+  },
+  "eden-hazard": {
+    "wikidataPlayerId": "Q214204",
+    "wikidataPlaceId": "Q211572",
+    "birthPlace": "La Louvière",
+    "birthCountry": "Bélgica",
+    "lat": 50.477777777778,
+    "lng": 4.1880555555556
+  },
+  "sergio-aguero": {
+    "wikidataPlayerId": "Q119562",
+    "wikidataPlaceId": "Q1486",
+    "birthPlace": "Buenos Aires",
+    "birthCountry": "Argentina",
+    "lat": -34.599722222222,
+    "lng": -58.381944444444
+  },
+  "didier-drogba": {
+    "wikidataPlayerId": "Q48892",
+    "wikidataPlaceId": "Q1515",
+    "birthPlace": "Abidjan",
+    "birthCountry": "Costa do Marfim",
+    "lat": 5.3363888888889,
+    "lng": -4.0266666666667
+  },
+  "samuel-eto-o": {
+    "wikidataPlayerId": "Q1255625",
+    "wikidataPlaceId": "Q132830",
+    "birthPlace": "Duala",
+    "birthCountry": "Camarões",
+    "lat": 4.05,
+    "lng": 9.7
+  },
+  "gerard-pique": {
+    "wikidataPlayerId": "Q17507",
+    "wikidataPlaceId": "Q1492",
+    "birthPlace": "Barcelona",
+    "birthCountry": "Espanha",
+    "lat": 41.3825,
+    "lng": 2.1769444444444
+  },
+  "thibaut-courtois": {
+    "wikidataPlayerId": "Q73360",
+    "wikidataPlaceId": "Q275863",
+    "birthPlace": "Bree",
+    "birthCountry": "Bélgica",
+    "lat": 51.133333333333,
+    "lng": 5.5833333333333
+  },
+  "arjen-robben": {
+    "wikidataPlayerId": "Q43913",
+    "wikidataPlaceId": "Q461142",
+    "birthPlace": "Bedum",
+    "birthCountry": "Países Baixos",
+    "lat": 53.3,
+    "lng": 6.6
+  },
+  "marcelo-vieira": {
+    "wikidataPlayerId": "Q38136",
+    "wikidataPlaceId": "Q8678",
+    "birthPlace": "Rio de Janeiro",
+    "birthCountry": "Brasil",
+    "lat": -22.91111111111111,
+    "lng": -43.205555555555556
+  },
+  "pele": {
+    "wikidataPlayerId": "Q12897",
+    "wikidataPlaceId": "Q1439211",
+    "birthPlace": "Três Corações",
+    "birthCountry": "Brasil",
+    "lat": -21.694722222222,
+    "lng": -45.255277777778
+  },
+  "diego-maradona": {
+    "wikidataPlayerId": "Q17515",
+    "wikidataPlaceId": "Q1622565",
+    "birthPlace": "Lanús",
+    "birthCountry": "Argentina",
+    "lat": -34.7,
+    "lng": -58.4
+  },
+  "johan-cruijff": {
+    "wikidataPlayerId": "Q17163",
+    "wikidataPlaceId": "Q582916",
+    "birthPlace": "Betondorp",
+    "birthCountry": "Países Baixos",
+    "lat": 52.34027777777778,
+    "lng": 4.943333333333333
+  },
+  "ronaldo-nazario": {
+    "wikidataPlayerId": "Q529207",
+    "wikidataPlaceId": "Q730437",
+    "birthPlace": "Itaguaí",
+    "birthCountry": "Brasil",
+    "lat": -22.851944444444,
+    "lng": -43.775
+  },
+  "franz-beckenbauer": {
+    "wikidataPlayerId": "Q4457",
+    "wikidataPlaceId": "Q1726",
+    "birthPlace": "Munique",
+    "birthCountry": "Alemanha",
+    "lat": 48.1375,
+    "lng": 11.575
+  },
+  "jose-mourinho": {
+    "wikidataPlayerId": "Q79983",
+    "wikidataPlaceId": "Q173699",
+    "birthPlace": "Setúbal",
+    "birthCountry": "Portugal",
+    "lat": 38.52430555555556,
+    "lng": -8.892611111111112
+  },
+  "mesut-ozil": {
+    "wikidataPlayerId": "Q83488",
+    "wikidataPlaceId": "Q2765",
+    "birthPlace": "Gelsenkirchen",
+    "birthCountry": "Alemanha",
+    "lat": 51.51027777777778,
+    "lng": 7.094166666666666
+  },
+  "andres-iniesta": {
+    "wikidataPlayerId": "Q43729",
+    "wikidataPlaceId": "Q23985957",
+    "birthPlace": "Fuentealbilla",
+    "birthCountry": "Espanha",
+    "lat": 39.26773579,
+    "lng": -1.54879364
+  },
+  "robert-lewandowski": {
+    "wikidataPlayerId": "Q151269",
+    "wikidataPlaceId": "Q2578907",
+    "birthPlace": "Leszno",
+    "birthCountry": "Polónia",
+    "lat": 52.25799,
+    "lng": 20.59121
+  },
+  "michel-platini": {
+    "wikidataPlayerId": "Q4261",
+    "wikidataPlaceId": "Q453411",
+    "birthPlace": "Jœuf",
+    "birthCountry": "França",
+    "lat": 49.229722222222,
+    "lng": 6.0088888888889
+  },
+  "frank-lampard": {
+    "wikidataPlayerId": "Q41533",
+    "wikidataPlaceId": "Q1339305",
+    "birthPlace": "Romford",
+    "birthCountry": "Reino Unido",
+    "lat": 51.5768,
+    "lng": 0.1801
+  },
+  "iker-casillas": {
+    "wikidataPlayerId": "Q11584",
+    "wikidataPlaceId": "Q187826",
+    "birthPlace": "Móstoles",
+    "birthCountry": "Espanha",
+    "lat": 40.333333333333,
+    "lng": -3.8666666666667
+  },
+  "miroslav-klose": {
+    "wikidataPlayerId": "Q80471",
+    "wikidataPlaceId": "Q92212",
+    "birthPlace": "Opole",
+    "birthCountry": "Polónia",
+    "lat": 50.666666666666664,
+    "lng": 17.924166666666668
+  },
+  "robin-van-persie": {
+    "wikidataPlayerId": "Q2339",
+    "wikidataPlaceId": "Q34370",
+    "birthPlace": "Roterdão",
+    "birthCountry": "Países Baixos",
+    "lat": 51.92,
+    "lng": 4.48
+  },
+  "harry-kane": {
+    "wikidataPlayerId": "Q969725",
+    "wikidataPlaceId": "Q2321784",
+    "birthPlace": "Walthamstow",
+    "birthCountry": "Reino Unido",
+    "lat": 51.584,
+    "lng": -0.0211
+  },
+  "steven-gerrard": {
+    "wikidataPlayerId": "Q459830",
+    "wikidataPlaceId": "Q1830491",
+    "birthPlace": "Whiston",
+    "birthCountry": "Reino Unido",
+    "lat": 53.413,
+    "lng": -2.798
+  },
+  "xavi": {
+    "wikidataPlayerId": "Q17500",
+    "wikidataPlaceId": "Q13939",
+    "birthPlace": "Terrassa",
+    "birthCountry": "Espanha",
+    "lat": 41.561111111111,
+    "lng": 2.0080555555556
+  },
+  "eusebio": {
+    "wikidataPlayerId": "Q162043",
+    "wikidataPlaceId": "Q3889",
+    "birthPlace": "Maputo",
+    "birthCountry": "Moçambique",
+    "lat": -25.968888888888888,
+    "lng": 32.57333333333333
+  },
+  "josep-guardiola": {
+    "wikidataPlayerId": "Q164038",
+    "wikidataPlaceId": "Q16736",
+    "birthPlace": "Santpedor",
+    "birthCountry": "Espanha",
+    "lat": 41.783611111111,
+    "lng": 1.8391666666667
+  },
+  "thomas-muller": {
+    "wikidataPlayerId": "Q43666",
+    "wikidataPlaceId": "Q535674",
+    "birthPlace": "Weilheim in Oberbayern",
+    "birthCountry": "Alemanha",
+    "lat": 47.833333333333336,
+    "lng": 11.133333333333333
+  },
+  "paul-pogba": {
+    "wikidataPlayerId": "Q129027",
+    "wikidataPlaceId": "Q9155",
+    "birthPlace": "Lagny-sur-Marne",
+    "birthCountry": "França",
+    "lat": 48.878055555556,
+    "lng": 2.7066666666667
+  },
+  "sadio-mane": {
+    "wikidataPlayerId": "Q209942",
+    "wikidataPlaceId": "Q2881751",
+    "birthPlace": "Bambali",
+    "birthCountry": "Senegal",
+    "lat": 12.604166666666666,
+    "lng": -15.661388888888888
+  },
+  "mario-balotelli": {
+    "wikidataPlayerId": "Q129700",
+    "wikidataPlaceId": "Q2656",
+    "birthPlace": "Palermo",
+    "birthCountry": "Itália",
+    "lat": 38.115658055555556,
+    "lng": 13.361261944444445
+  },
+  "fernando-torres": {
+    "wikidataPlayerId": "Q42731",
+    "wikidataPlaceId": "Q54902",
+    "birthPlace": "Fuenlabrada",
+    "birthCountry": "Espanha",
+    "lat": 40.283333333333,
+    "lng": -3.8
+  },
+  "roberto-baggio": {
+    "wikidataPlayerId": "Q67964",
+    "wikidataPlaceId": "Q48011",
+    "birthPlace": "Caldogno",
+    "birthCountry": "Itália",
+    "lat": 45.6118362,
+    "lng": 11.5075805
+  },
+  "james-rodriguez": {
+    "wikidataPlayerId": "Q368441",
+    "wikidataPlaceId": "Q216847",
+    "birthPlace": "Q216847",
+    "birthCountry": "Colômbia",
+    "lat": 7.9075,
+    "lng": -72.504722222222
+  },
+  "alfredo-di-stefano": {
+    "wikidataPlayerId": "Q164546",
+    "wikidataPlaceId": "Q1486",
+    "birthPlace": "Buenos Aires",
+    "birthCountry": "Argentina",
+    "lat": -34.599722222222,
+    "lng": -58.381944444444
+  },
+  "lukas-podolski": {
+    "wikidataPlayerId": "Q134976",
+    "wikidataPlaceId": "Q105084",
+    "birthPlace": "Gliwice",
+    "birthCountry": "Polónia",
+    "lat": 50.29416666666667,
+    "lng": 18.66583333333333
+  },
+  "olivier-giroud": {
+    "wikidataPlayerId": "Q1911",
+    "wikidataPlaceId": "Q165090",
+    "birthPlace": "Chambéry",
+    "birthCountry": "França",
+    "lat": 45.566388888889,
+    "lng": 5.9208333333333
+  },
+  "franck-ribery": {
+    "wikidataPlayerId": "Q1918",
+    "wikidataPlaceId": "Q81997",
+    "birthPlace": "Bolonha-sobre-o-Mar",
+    "birthCountry": "França",
+    "lat": 50.725555555556,
+    "lng": 1.6138888888889
+  },
+  "carlo-ancelotti": {
+    "wikidataPlayerId": "Q174614",
+    "wikidataPlaceId": "Q952",
+    "birthPlace": "Reggiolo",
+    "birthCountry": "Itália",
+    "lat": 44.916666666667,
+    "lng": 10.816666666667
+  },
+  "gary-lineker": {
+    "wikidataPlayerId": "Q47778",
+    "wikidataPlaceId": "Q83065",
+    "birthPlace": "Leicester",
+    "birthCountry": "Reino Unido",
+    "lat": 52.63611111111111,
+    "lng": -1.1330555555555555
+  },
+  "romelu-lukaku": {
+    "wikidataPlayerId": "Q313316",
+    "wikidataPlaceId": "Q12892",
+    "birthPlace": "Antuérpia",
+    "birthCountry": "Bélgica",
+    "lat": 51.221111111111114,
+    "lng": 4.3997222222222225
+  },
+  "marco-van-basten": {
+    "wikidataPlayerId": "Q483629",
+    "wikidataPlaceId": "Q803",
+    "birthPlace": "Utreque",
+    "birthCountry": "Países Baixos",
+    "lat": 52.090833333333336,
+    "lng": 5.121666666666667
+  },
+  "andriy-shevchenko": {
+    "wikidataPlayerId": "Q41244",
+    "wikidataPlaceId": "Q997434",
+    "birthPlace": "Yahotyn",
+    "birthCountry": "Ucrânia",
+    "lat": 50.256944444444,
+    "lng": 31.781666666667
+  },
+  "george-best": {
+    "wikidataPlayerId": "Q164521",
+    "wikidataPlaceId": "Q10686",
+    "birthPlace": "Belfast",
+    "birthCountry": "Reino Unido da Grã-Bretanha e Irlanda",
+    "lat": 54.596666666666664,
+    "lng": -5.93
+  },
+  "jurgen-klopp": {
+    "wikidataPlayerId": "Q83106",
+    "wikidataPlaceId": "Q1022",
+    "birthPlace": "Estugarda",
+    "birthCountry": "Alemanha",
+    "lat": 48.7775,
+    "lng": 9.18
+  },
+  "marcus-rashford": {
+    "wikidataPlayerId": "Q22951255",
+    "wikidataPlaceId": "Q18125",
+    "birthPlace": "Manchester",
+    "birthCountry": "Reino Unido",
+    "lat": 53.47944444444445,
+    "lng": -2.245277777777778
+  },
+  "alessandro-del-piero": {
+    "wikidataPlayerId": "Q624",
+    "wikidataPlaceId": "Q47224",
+    "birthPlace": "Conegliano",
+    "birthCountry": "Itália",
+    "lat": 45.887222222222,
+    "lng": 12.296944444444
+  },
+  "philipp-lahm": {
+    "wikidataPlayerId": "Q43682",
+    "wikidataPlaceId": "Q1726",
+    "birthPlace": "Munique",
+    "birthCountry": "Alemanha",
+    "lat": 48.1375,
+    "lng": 11.575
+  },
+  "xabi-alonso": {
+    "wikidataPlayerId": "Q208104",
+    "wikidataPlaceId": "Q497801",
+    "birthPlace": "Tolosa",
+    "birthCountry": "Espanha",
+    "lat": 43.1386097,
+    "lng": -2.0723558
+  },
+  "diego-forlan": {
+    "wikidataPlayerId": "Q261534",
+    "wikidataPlaceId": "Q1335",
+    "birthPlace": "Montevidéu",
+    "birthCountry": "Uruguai",
+    "lat": -34.90591666666667,
+    "lng": -56.19131111111111
+  },
+  "ousmane-dembele": {
+    "wikidataPlayerId": "Q20851003",
+    "wikidataPlaceId": "Q236736",
+    "birthPlace": "Vernon",
+    "birthCountry": "França",
+    "lat": 49.091666666667,
+    "lng": 1.485
+  },
+  "andrea-pirlo": {
+    "wikidataPlayerId": "Q43926",
+    "wikidataPlaceId": "Q6221",
+    "birthPlace": "Bréscia",
+    "birthCountry": "Itália",
+    "lat": 45.538888888889,
+    "lng": 10.220280555556
+  },
+  "cesc-fabregas": {
+    "wikidataPlayerId": "Q17499",
+    "wikidataPlaceId": "Q12110",
+    "birthPlace": "Arenys de Mar",
+    "birthCountry": "Espanha",
+    "lat": 41.581944444444,
+    "lng": 2.5502777777778
+  },
+  "edinson-cavani": {
+    "wikidataPlayerId": "Q167790",
+    "wikidataPlaceId": "Q335506",
+    "birthPlace": "Salto",
+    "birthCountry": "Uruguai",
+    "lat": -31.388916666666667,
+    "lng": -57.96088611111111
+  },
+  "toni-kroos": {
+    "wikidataPlayerId": "Q131234",
+    "wikidataPlaceId": "Q4098",
+    "birthPlace": "Greifswald",
+    "birthCountry": "Sacro Império Romano-Germânico",
+    "lat": 54.083333333333,
+    "lng": 13.383333333333
+  },
+  "david-villa": {
+    "wikidataPlayerId": "Q83006",
+    "wikidataPlaceId": "Q102312393",
+    "birthPlace": "Langreo",
+    "birthCountry": "Espanha",
+    "lat": 43.29473461,
+    "lng": -5.68337382
+  },
+  "hugo-lloris": {
+    "wikidataPlayerId": "Q1907",
+    "wikidataPlaceId": "Q33959",
+    "birthPlace": "Nice",
+    "birthCountry": "França",
+    "lat": 43.701944444444,
+    "lng": 7.2683333333333
+  },
+  "daniel-alves": {
+    "wikidataPlayerId": "Q172720",
+    "wikidataPlaceId": "Q753044",
+    "birthPlace": "Juazeiro",
+    "birthCountry": "Brasil",
+    "lat": -9.4138888888889,
+    "lng": -40.502777777778
+  },
+  "fabio-cannavaro": {
+    "wikidataPlayerId": "Q102027",
+    "wikidataPlaceId": "Q2634",
+    "birthPlace": "Nápoles",
+    "birthCountry": "Itália",
+    "lat": 40.83583333333333,
+    "lng": 14.248611111111112
+  },
+  "roberto-carlos": {
+    "wikidataPlayerId": "Q429039",
+    "wikidataPlaceId": "Q940614",
+    "birthPlace": "Garça",
+    "birthCountry": "Brasil",
+    "lat": -22.215277777778,
+    "lng": -49.651111111111
+  },
+  "joao-grimaldo": {
+    "wikidataPlayerId": "Q108153171",
+    "wikidataPlaceId": "Q2868",
+    "birthPlace": "Lima",
+    "birthCountry": "Peru",
+    "lat": -12.06,
+    "lng": -77.0375
+  },
+  "raul-gonzalez": {
+    "wikidataPlayerId": "Q11576",
+    "wikidataPlaceId": "Q2807",
+    "birthPlace": "Madrid",
+    "birthCountry": "Espanha",
+    "lat": 40.41694444444445,
+    "lng": -3.703333333333333
+  },
+  "michael-ballack": {
+    "wikidataPlayerId": "Q11948",
+    "wikidataPlaceId": "Q4077",
+    "birthPlace": "Görlitz",
+    "birthCountry": "Alemanha",
+    "lat": 51.1563185,
+    "lng": 14.991018
+  },
+  "bobby-charlton": {
+    "wikidataPlayerId": "Q171583",
+    "wikidataPlaceId": "Q202348",
+    "birthPlace": "Ashington",
+    "birthCountry": "Reino Unido",
+    "lat": 55.181,
+    "lng": -1.568
+  },
+  "oliver-kahn": {
+    "wikidataPlayerId": "Q131261",
+    "wikidataPlaceId": "Q1040",
+    "birthPlace": "Karlsruhe",
+    "birthCountry": "Alemanha",
+    "lat": 49.016666666667,
+    "lng": 8.4
+  },
+  "vinicius-junior": {
+    "wikidataPlayerId": "Q28973866",
+    "wikidataPlaceId": "Q83114",
+    "birthPlace": "São Gonçalo",
+    "birthCountry": "Brasil",
+    "lat": -22.826944444444,
+    "lng": -43.053888888889
+  },
+  "joachim-low": {
+    "wikidataPlayerId": "Q4462",
+    "wikidataPlaceId": "Q61731",
+    "birthPlace": "Schönau im Schwarzwald",
+    "birthCountry": "Alemanha",
+    "lat": 47.786666666667,
+    "lng": 7.8941666666667
+  },
+  "sergio-busquets": {
+    "wikidataPlayerId": "Q49704",
+    "wikidataPlaceId": "Q13913",
+    "birthPlace": "Badia del Vallès",
+    "birthCountry": "Espanha",
+    "lat": 41.508,
+    "lng": 2.114
+  },
+  "david-de-gea": {
+    "wikidataPlayerId": "Q150268",
+    "wikidataPlaceId": "Q2807",
+    "birthPlace": "Madrid",
+    "birthCountry": "Espanha",
+    "lat": 40.41694444444445,
+    "lng": -3.703333333333333
+  },
+  "ivan-rakitic": {
+    "wikidataPlayerId": "Q115453",
+    "wikidataPlaceId": "Q269667",
+    "birthPlace": "Rheinfelden",
+    "birthCountry": "Suíça",
+    "lat": 47.553888888889,
+    "lng": 7.7958333333333
+  },
+  "michael-owen": {
+    "wikidataPlayerId": "Q128829",
+    "wikidataPlaceId": "Q170263",
+    "birthPlace": "Chester",
+    "birthCountry": "Reino Unido",
+    "lat": 53.2,
+    "lng": -2.8833333333333
+  },
+  "paulo-dybala": {
+    "wikidataPlayerId": "Q166317",
+    "wikidataPlaceId": "Q2067858",
+    "birthPlace": "Laguna Larga",
+    "birthCountry": "Argentina",
+    "lat": -31.776388888889,
+    "lng": -63.801111111111
+  },
+  "eric-cantona": {
+    "wikidataPlayerId": "Q170328",
+    "wikidataPlaceId": "Q23482",
+    "birthPlace": "Marselha",
+    "birthCountry": "França",
+    "lat": 43.296666666667,
+    "lng": 5.3763888888889
+  },
+  "romario": {
+    "wikidataPlayerId": "Q178649",
+    "wikidataPlaceId": "Q8678",
+    "birthPlace": "Rio de Janeiro",
+    "birthCountry": "Brasil",
+    "lat": -22.91111111111111,
+    "lng": -43.205555555555556
+  },
+  "jordi-alba": {
+    "wikidataPlayerId": "Q187159",
+    "wikidataPlaceId": "Q15470",
+    "birthPlace": "L'Hospitalet de Llobregat",
+    "birthCountry": "Espanha",
+    "lat": 41.358888888889,
+    "lng": 2.0991666666667
+  },
+  "john-terry": {
+    "wikidataPlayerId": "Q83456",
+    "wikidataPlaceId": "Q377720",
+    "birthPlace": "Barking",
+    "birthCountry": "Reino Unido",
+    "lat": 51.54,
+    "lng": 0.08
+  },
+  "luis-figo": {
+    "wikidataPlayerId": "Q483145",
+    "wikidataPlaceId": "Q328015",
+    "birthPlace": "Almada",
+    "birthCountry": "Portugal",
+    "lat": 38.68027778,
+    "lng": -9.15833333
+  },
+  "casemiro": {
+    "wikidataPlayerId": "Q616664",
+    "wikidataPlaceId": "Q191642",
+    "birthPlace": "São José dos Campos",
+    "birthCountry": "Brasil",
+    "lat": -23.178888888889,
+    "lng": -45.886944444444
+  },
+  "jude-bellingham": {
+    "wikidataPlayerId": "Q66241169",
+    "wikidataPlaceId": "Q661707",
+    "birthPlace": "Stourbridge",
+    "birthCountry": "Reino Unido",
+    "lat": 52.458,
+    "lng": -2.148
+  },
+  "carles-puyol": {
+    "wikidataPlayerId": "Q17158",
+    "wikidataPlaceId": "Q17172",
+    "birthPlace": "La Pobla de Segur",
+    "birthCountry": "Espanha",
+    "lat": 42.2473665,
+    "lng": 0.9672725
+  },
+  "jerome-boateng": {
+    "wikidataPlayerId": "Q151260",
+    "wikidataPlaceId": "Q56036",
+    "birthPlace": "Berlim Ocidental",
+    "birthCountry": "Zonas ocupadas pelos Aliados na Alemanha",
+    "lat": 52.5,
+    "lng": 13.28
+  },
+  "garrincha": {
+    "wikidataPlayerId": "Q180642",
+    "wikidataPlaceId": "Q841218",
+    "birthPlace": "Magé",
+    "birthCountry": "Brasil",
+    "lat": -22.652777777778,
+    "lng": -43.040833333333
+  },
+  "rivaldo": {
+    "wikidataPlayerId": "Q483577",
+    "wikidataPlaceId": "Q48344",
+    "birthPlace": "Recife",
+    "birthCountry": "Brasil",
+    "lat": -8.0538888888889,
+    "lng": -34.880833333333
+  },
+  "nemanja-vidic": {
+    "wikidataPlayerId": "Q163564",
+    "wikidataPlaceId": "Q59473",
+    "birthPlace": "Užice",
+    "birthCountry": "Sérvia",
+    "lat": 43.85,
+    "lng": 19.85
+  },
+  "marco-reus": {
+    "wikidataPlayerId": "Q152377",
+    "wikidataPlaceId": "Q1295",
+    "birthPlace": "Dortmund",
+    "birthCountry": "Alemanha",
+    "lat": 51.513888888889,
+    "lng": 7.4652777777778
+  },
+  "hernan-crespo": {
+    "wikidataPlayerId": "Q160206",
+    "wikidataPlaceId": "Q2255913",
+    "birthPlace": "Florida",
+    "birthCountry": "Argentina",
+    "lat": -34.516666666667,
+    "lng": -58.5
+  },
+  "edwin-van-der-sar": {
+    "wikidataPlayerId": "Q482955",
+    "wikidataPlaceId": "Q923574",
+    "birthPlace": "Voorhout",
+    "birthCountry": "Países Baixos",
+    "lat": 52.223055555556,
+    "lng": 4.4863888888889
+  },
+  "son-heung-min": {
+    "wikidataPlayerId": "Q439722",
+    "wikidataPlaceId": "Q42148",
+    "birthPlace": "Chuncheon",
+    "birthCountry": "Coreia do Sul",
+    "lat": 37.874722222222,
+    "lng": 127.73416666667
+  },
+  "raphael-varane": {
+    "wikidataPlayerId": "Q489039",
+    "wikidataPlaceId": "Q648",
+    "birthPlace": "Lille",
+    "birthCountry": "França",
+    "lat": 50.631944444444,
+    "lng": 3.0575
+  },
+  "didier-deschamps": {
+    "wikidataPlayerId": "Q508711",
+    "wikidataPlaceId": "Q134674",
+    "birthPlace": "Baiona",
+    "birthCountry": "França",
+    "lat": 43.4925,
+    "lng": -1.4763888888889
+  },
+  "riyad-mahrez": {
+    "wikidataPlayerId": "Q8338725",
+    "wikidataPlaceId": "Q201982",
+    "birthPlace": "Clichy",
+    "birthCountry": "França",
+    "lat": 48.903611111111,
+    "lng": 2.3055555555556
+  },
+  "louis-van-gaal": {
+    "wikidataPlayerId": "Q207431",
+    "wikidataPlaceId": "Q727",
+    "birthPlace": "Amesterdão",
+    "birthCountry": "Países Baixos",
+    "lat": 52.36666666666667,
+    "lng": 4.883333333333333
+  },
+  "jordan-henderson": {
+    "wikidataPlayerId": "Q273715",
+    "wikidataPlaceId": "Q188304",
+    "birthPlace": "Sunderland",
+    "birthCountry": "Reino Unido",
+    "lat": 54.904444444444444,
+    "lng": -1.3811111111111112
+  },
+  "jurgen-klinsmann": {
+    "wikidataPlayerId": "Q57079",
+    "wikidataPlaceId": "Q4072",
+    "birthPlace": "Göppingen",
+    "birthCountry": "Alemanha",
+    "lat": 48.7025,
+    "lng": 9.6527777777778
+  },
+  "robinho": {
+    "wikidataPlayerId": "Q58441",
+    "wikidataPlaceId": "Q272254",
+    "birthPlace": "São Vicente",
+    "birthCountry": "Brasil",
+    "lat": -23.9664177,
+    "lng": -46.3861401
+  },
+  "wesley-sneijder": {
+    "wikidataPlayerId": "Q124086",
+    "wikidataPlaceId": "Q39297398",
+    "birthPlace": "Utrecht",
+    "birthCountry": "Países Baixos",
+    "lat": 52.09083,
+    "lng": 5.12222
+  },
+  "dennis-bergkamp": {
+    "wikidataPlayerId": "Q185389",
+    "wikidataPlaceId": "Q727",
+    "birthPlace": "Amesterdão",
+    "birthCountry": "Países Baixos",
+    "lat": 52.36666666666667,
+    "lng": 4.883333333333333
+  },
+  "mario-gotze": {
+    "wikidataPlayerId": "Q104454",
+    "wikidataPlaceId": "Q14825",
+    "birthPlace": "Memmingen",
+    "birthCountry": "Alemanha",
+    "lat": 47.987777777778,
+    "lng": 10.181111111111
+  },
+  "n-golo-kante": {
+    "wikidataPlayerId": "Q16665941",
+    "wikidataPlaceId": "Q90",
+    "birthPlace": "Paris",
+    "birthCountry": "França",
+    "lat": 48.85666666666667,
+    "lng": 2.352222222222222
+  },
+  "bastian-schweinsteiger": {
+    "wikidataPlayerId": "Q44298",
+    "wikidataPlaceId": "Q253445",
+    "birthPlace": "Kolbermoor",
+    "birthCountry": "Alemanha",
+    "lat": 47.85,
+    "lng": 12.066666666666666
+  },
+  "ruud-van-nistelrooy": {
+    "wikidataPlayerId": "Q45626",
+    "wikidataPlaceId": "Q9859",
+    "birthPlace": "Oss",
+    "birthCountry": "Países Baixos",
+    "lat": 51.766666666667,
+    "lng": 5.5166666666667
+  },
+  "david-silva": {
+    "wikidataPlayerId": "Q161069",
+    "wikidataPlaceId": "Q651257",
+    "birthPlace": "Arguineguín",
+    "birthCountry": "Espanha",
+    "lat": 27.762222222222,
+    "lng": -15.683611111111
+  },
+  "zico": {
+    "wikidataPlayerId": "Q47526",
+    "wikidataPlaceId": "Q8678",
+    "birthPlace": "Rio de Janeiro",
+    "birthCountry": "Brasil",
+    "lat": -22.91111111111111,
+    "lng": -43.205555555555556
+  },
+  "carlos-tevez": {
+    "wikidataPlayerId": "Q50600",
+    "wikidataPlaceId": "Q1328458",
+    "birthPlace": "Ciudadela",
+    "birthCountry": "Argentina",
+    "lat": -34.633333333333,
+    "lng": -58.533333333333
+  },
+  "sami-khedira": {
+    "wikidataPlayerId": "Q54094",
+    "wikidataPlaceId": "Q1022",
+    "birthPlace": "Estugarda",
+    "birthCountry": "Alemanha",
+    "lat": 48.7775,
+    "lng": 9.18
+  },
+  "diego-godin": {
+    "wikidataPlayerId": "Q214903",
+    "wikidataPlaceId": "Q1023540",
+    "birthPlace": "Rosario",
+    "birthCountry": "Uruguai",
+    "lat": -34.318928,
+    "lng": -57.352334
+  },
+  "yaya-toure": {
+    "wikidataPlayerId": "Q184277",
+    "wikidataPlaceId": "Q271000",
+    "birthPlace": "Bouaké",
+    "birthCountry": "Costa do Marfim",
+    "lat": 7.68333,
+    "lng": -5.03306
+  },
+  "mario-mandzukic": {
+    "wikidataPlayerId": "Q187171",
+    "wikidataPlaceId": "Q4686",
+    "birthPlace": "Slavonski Brod",
+    "birthCountry": "Croácia",
+    "lat": 45.155277777778,
+    "lng": 18.014444444444
+  },
+  "arturo-vidal": {
+    "wikidataPlayerId": "Q192671",
+    "wikidataPlaceId": "Q2887",
+    "birthPlace": "Santiago",
+    "birthCountry": "Chile",
+    "lat": -33.4375,
+    "lng": -70.65
+  },
+  "philippe-coutinho": {
+    "wikidataPlayerId": "Q311872",
+    "wikidataPlaceId": "Q8678",
+    "birthPlace": "Rio de Janeiro",
+    "birthCountry": "Brasil",
+    "lat": -22.91111111111111,
+    "lng": -43.205555555555556
+  },
+  "raheem-sterling": {
+    "wikidataPlayerId": "Q312157",
+    "wikidataPlaceId": "Q34692",
+    "birthPlace": "Kingston",
+    "birthCountry": "Jamaica",
+    "lat": 17.971388888889,
+    "lng": -76.793055555556
+  },
+  "gonzalo-higuain": {
+    "wikidataPlayerId": "Q483846",
+    "wikidataPlaceId": "Q12193",
+    "birthPlace": "Brest",
+    "birthCountry": "França",
+    "lat": 48.39055555555556,
+    "lng": -4.486111111111111
+  },
+  "pepe": {
+    "wikidataPlayerId": "Q485697",
+    "wikidataPlaceId": "Q168888",
+    "birthPlace": "Maceió",
+    "birthCountry": "Brasil",
+    "lat": -9.6658333333333,
+    "lng": -35.735
+  },
+  "mats-hummels": {
+    "wikidataPlayerId": "Q110053",
+    "wikidataPlaceId": "Q3117",
+    "birthPlace": "Bergisch Gladbach",
+    "birthCountry": "Alemanha",
+    "lat": 50.991666666667,
+    "lng": 7.1366666666667
+  },
+  "pepe-reina": {
+    "wikidataPlayerId": "Q163666",
+    "wikidataPlaceId": "Q2807",
+    "birthPlace": "Madrid",
+    "birthCountry": "Espanha",
+    "lat": 40.41694444444445,
+    "lng": -3.703333333333333
+  },
+  "ruud-gullit": {
+    "wikidataPlayerId": "Q173972",
+    "wikidataPlaceId": "Q727",
+    "birthPlace": "Amesterdão",
+    "birthCountry": "Países Baixos",
+    "lat": 52.36666666666667,
+    "lng": 4.883333333333333
+  },
+  "petr-cech": {
+    "wikidataPlayerId": "Q483137",
+    "wikidataPlaceId": "Q43453",
+    "birthPlace": "Plzeň",
+    "birthCountry": "Chéquia",
+    "lat": 49.741388888889,
+    "lng": 13.3825
+  },
+  "alan-shearer": {
+    "wikidataPlayerId": "Q483583",
+    "wikidataPlaceId": "Q1425428",
+    "birthPlace": "Newcastle upon Tyne",
+    "birthCountry": "Reino Unido",
+    "lat": 54.977777777778,
+    "lng": -1.6133333333333
+  },
+  "javier-mascherano": {
+    "wikidataPlayerId": "Q161571",
+    "wikidataPlaceId": "Q52546",
+    "birthPlace": "San Lorenzo",
+    "birthCountry": "Argentina",
+    "lat": -32.75,
+    "lng": -60.733333333333
+  },
+  "juan-manuel-mata": {
+    "wikidataPlayerId": "Q168740",
+    "wikidataPlaceId": "Q959000",
+    "birthPlace": "Villafranca Montes de Oca",
+    "birthCountry": "Espanha",
+    "lat": 42.386388888889,
+    "lng": -3.3091666666667
+  },
+  "victor-valdes": {
+    "wikidataPlayerId": "Q47548",
+    "wikidataPlaceId": "Q15470",
+    "birthPlace": "L'Hospitalet de Llobregat",
+    "birthCountry": "Espanha",
+    "lat": 41.358888888889,
+    "lng": 2.0991666666667
+  },
+  "virgil-van-dijk": {
+    "wikidataPlayerId": "Q133903",
+    "wikidataPlaceId": "Q40844",
+    "birthPlace": "Breda",
+    "birthCountry": "Países Baixos",
+    "lat": 51.58888888888889,
+    "lng": 4.775833333333333
+  },
+  "lilian-thuram": {
+    "wikidataPlayerId": "Q180326",
+    "wikidataPlaceId": "Q335322",
+    "birthPlace": "Pointe-à-Pitre",
+    "birthCountry": "França",
+    "lat": 16.241111111111,
+    "lng": -61.533055555556
+  },
+  "alexis-sanchez": {
+    "wikidataPlayerId": "Q180553",
+    "wikidataPlaceId": "Q188192",
+    "birthPlace": "Tocopilla",
+    "birthCountry": "Chile",
+    "lat": -22.08888888888889,
+    "lng": -70.19583333333334
+  },
+  "henrik-mkhitarian": {
+    "wikidataPlayerId": "Q196219",
+    "wikidataPlaceId": "Q1953",
+    "birthPlace": "Erevã",
+    "birthCountry": "Arménia",
+    "lat": 40.181388888889,
+    "lng": 44.514444444444
+  },
+  "keisuke-honda": {
+    "wikidataPlayerId": "Q202054",
+    "wikidataPlaceId": "Q643878",
+    "birthPlace": "Settsu",
+    "birthCountry": "Japão",
+    "lat": 34.777277777777776,
+    "lng": 135.56183333333334
+  },
+  "nani": {
+    "wikidataPlayerId": "Q482947",
+    "wikidataPlaceId": "Q3751",
+    "birthPlace": "Praia",
+    "birthCountry": "Cabo Verde",
+    "lat": 14.917719444444,
+    "lng": -23.509155555556
+  },
+  "rio-ferdinand": {
+    "wikidataPlayerId": "Q483417",
+    "wikidataPlaceId": "Q385060",
+    "birthPlace": "Camberwell",
+    "birthCountry": "Reino Unido",
+    "lat": 51.4736,
+    "lng": -0.0912
+  },
+  "alisson-becker": {
+    "wikidataPlayerId": "Q18237361",
+    "wikidataPlaceId": "Q321331",
+    "birthPlace": "Novo Hamburgo",
+    "birthCountry": "Brasil",
+    "lat": -29.677777777778,
+    "lng": -51.130833333333
+  },
+  "rodri": {
+    "wikidataPlayerId": "Q20994118",
+    "wikidataPlaceId": "Q2807",
+    "birthPlace": "Madrid",
+    "birthCountry": "Espanha",
+    "lat": 40.41694444444445,
+    "lng": -3.703333333333333
+  },
+  "achraf-hakimi": {
+    "wikidataPlayerId": "Q26932598",
+    "wikidataPlaceId": "Q2807",
+    "birthPlace": "Madrid",
+    "birthCountry": "Espanha",
+    "lat": 40.41694444444445,
+    "lng": -3.703333333333333
+  },
+  "pierre-emerick-aubameyang": {
+    "wikidataPlayerId": "Q44977",
+    "wikidataPlaceId": "Q184154",
+    "birthPlace": "Laval",
+    "birthCountry": "França",
+    "lat": 48.072777777778,
+    "lng": -0.77
+  },
+  "paul-scholes": {
+    "wikidataPlayerId": "Q45613",
+    "wikidataPlaceId": "Q47952",
+    "birthPlace": "Salford",
+    "birthCountry": "Reino Unido",
+    "lat": 53.482777777778,
+    "lng": -2.2930555555556
+  },
+  "thiago-silva": {
+    "wikidataPlayerId": "Q210453",
+    "wikidataPlaceId": "Q8678",
+    "birthPlace": "Rio de Janeiro",
+    "birthCountry": "Brasil",
+    "lat": -22.91111111111111,
+    "lng": -43.205555555555556
+  },
+  "david-luiz": {
+    "wikidataPlayerId": "Q193706",
+    "wikidataPlaceId": "Q651891",
+    "birthPlace": "Diadema",
+    "birthCountry": "Brasil",
+    "lat": -23.685833333333,
+    "lng": -46.622777777778
+  },
+  "giorgio-chiellini": {
+    "wikidataPlayerId": "Q80306",
+    "wikidataPlaceId": "Q13375",
+    "birthPlace": "Pisa",
+    "birthCountry": "Itália",
+    "lat": 43.716666666667,
+    "lng": 10.4
+  },
+  "diego-costa": {
+    "wikidataPlayerId": "Q459707",
+    "wikidataPlaceId": "Q2288052",
+    "birthPlace": "Lagarto",
+    "birthCountry": "Brasil",
+    "lat": -10.916944444444,
+    "lng": -37.65
+  },
+  "patrick-vieira": {
+    "wikidataPlayerId": "Q46347",
+    "wikidataPlaceId": "Q3718",
+    "birthPlace": "Dacar",
+    "birthCountry": "Senegal",
+    "lat": 14.672555555555556,
+    "lng": -17.432
+  },
+  "hidetoshi-nakata": {
+    "wikidataPlayerId": "Q128725",
+    "wikidataPlaceId": "Q201932",
+    "birthPlace": "Kōfu",
+    "birthCountry": "Japão",
+    "lat": 35.66213888888889,
+    "lng": 138.56822222222223
+  },
+  "ivan-perisic": {
+    "wikidataPlayerId": "Q161054",
+    "wikidataPlaceId": "Q1663",
+    "birthPlace": "Split",
+    "birthCountry": "Croácia",
+    "lat": 43.51,
+    "lng": 16.44
+  },
+  "harry-maguire": {
+    "wikidataPlayerId": "Q165772",
+    "wikidataPlaceId": "Q42448",
+    "birthPlace": "Sheffield",
+    "birthCountry": "Reino Unido",
+    "lat": 53.380833333333335,
+    "lng": -1.4702777777777778
+  },
+  "aaron-ramsey": {
+    "wikidataPlayerId": "Q213427",
+    "wikidataPlaceId": "Q909119",
+    "birthPlace": "Caerphilly",
+    "birthCountry": "Reino Unido",
+    "lat": 51.578,
+    "lng": -3.218
+  },
+  "javier-zanetti": {
+    "wikidataPlayerId": "Q52876",
+    "wikidataPlaceId": "Q1486",
+    "birthPlace": "Buenos Aires",
+    "birthCountry": "Argentina",
+    "lat": -34.599722222222,
+    "lng": -58.381944444444
+  },
+  "ashley-cole": {
+    "wikidataPlayerId": "Q133556",
+    "wikidataPlaceId": "Q123627",
+    "birthPlace": "Stepney",
+    "birthCountry": "Reino Unido",
+    "lat": 51.5152,
+    "lng": -0.0462
+  },
+  "wojciech-szczesny": {
+    "wikidataPlayerId": "Q188997",
+    "wikidataPlaceId": "Q270",
+    "birthPlace": "Varsóvia",
+    "birthCountry": "Polónia",
+    "lat": 52.23,
+    "lng": 21.011111111111113
+  },
+  "arda-turan": {
+    "wikidataPlayerId": "Q487459",
+    "wikidataPlaceId": "Q732923",
+    "birthPlace": "Fatih",
+    "birthCountry": "Turquia",
+    "lat": 41.01138888888889,
+    "lng": 28.950277777777778
+  },
+  "roberto-firmino": {
+    "wikidataPlayerId": "Q602525",
+    "wikidataPlaceId": "Q168888",
+    "birthPlace": "Maceió",
+    "birthCountry": "Brasil",
+    "lat": -9.6658333333333,
+    "lng": -35.735
+  },
+  "keylor-navas": {
+    "wikidataPlayerId": "Q969423",
+    "wikidataPlaceId": "Q30617",
+    "birthPlace": "Cartago",
+    "birthCountry": "Costa Rica",
+    "lat": 9.864291666666666,
+    "lng": -83.92071111111112
+  },
+  "diogo-jota": {
+    "wikidataPlayerId": "Q19518278",
+    "wikidataPlaceId": "Q36433",
+    "birthPlace": "Porto",
+    "birthCountry": "Portugal",
+    "lat": 41.15,
+    "lng": -8.610833333333334
+  },
+  "leonardo-bonucci": {
+    "wikidataPlayerId": "Q208050",
+    "wikidataPlaceId": "Q13395",
+    "birthPlace": "Viterbo",
+    "birthCountry": "Itália",
+    "lat": 42.418611111111,
+    "lng": 12.104166666667
+  },
+  "andrey-arshavin": {
+    "wikidataPlayerId": "Q47230",
+    "wikidataPlaceId": "Q656",
+    "birthPlace": "São Petersburgo",
+    "birthCountry": "Rússia",
+    "lat": 59.95,
+    "lng": 30.316666666667
+  },
+  "paolo-rossi": {
+    "wikidataPlayerId": "Q178628",
+    "wikidataPlaceId": "Q13377",
+    "birthPlace": "Prato",
+    "birthCountry": "Itália",
+    "lat": 43.880813888889,
+    "lng": 11.096561111111
+  },
+  "hristo-stoichkov": {
+    "wikidataPlayerId": "Q187125",
+    "wikidataPlaceId": "Q459",
+    "birthPlace": "Plovdiv",
+    "birthCountry": "Bulgária",
+    "lat": 42.142086,
+    "lng": 24.741454
+  },
+  "alvaro-arbeloa": {
+    "wikidataPlayerId": "Q250901",
+    "wikidataPlaceId": "Q15695",
+    "birthPlace": "Salamanca",
+    "birthCountry": "Espanha",
+    "lat": 40.965,
+    "lng": -5.664166666666667
+  },
+  "xherdan-shaqiri": {
+    "wikidataPlayerId": "Q252190",
+    "wikidataPlaceId": "Q739808",
+    "birthPlace": "Gjilan",
+    "birthCountry": "Kosovo",
+    "lat": 42.466666666667,
+    "lng": 21.466666666667
+  },
+  "emmanuel-adebayor": {
+    "wikidataPlayerId": "Q386876",
+    "wikidataPlaceId": "Q3792",
+    "birthPlace": "Lomé",
+    "birthCountry": "Togo",
+    "lat": 6.13,
+    "lng": 1.2158333333333333
+  },
+  "nicolas-anelka": {
+    "wikidataPlayerId": "Q1939",
+    "wikidataPlaceId": "Q237281",
+    "birthPlace": "Le Chesnay",
+    "birthCountry": "França",
+    "lat": 48.820277777778,
+    "lng": 2.1302777777778
+  },
+  "ashley-young": {
+    "wikidataPlayerId": "Q10602",
+    "wikidataPlaceId": "Q19795",
+    "birthPlace": "Stevenage",
+    "birthCountry": "Reino Unido",
+    "lat": 51.901666666666664,
+    "lng": -0.20194444444444445
+  },
+  "klaas-jan-huntelaar": {
+    "wikidataPlayerId": "Q26069",
+    "wikidataPlaceId": "Q2277137",
+    "birthPlace": "Voor-Drempt",
+    "birthCountry": "Países Baixos",
+    "lat": 52.0072,
+    "lng": 6.1753
+  },
+  "dani-carvajal": {
+    "wikidataPlayerId": "Q127452",
+    "wikidataPlaceId": "Q77433",
+    "birthPlace": "Leganés",
+    "birthCountry": "Espanha",
+    "lat": 40.32825,
+    "lng": -3.7654027777778
+  },
+  "frank-rijkaard": {
+    "wikidataPlayerId": "Q169098",
+    "wikidataPlaceId": "Q727",
+    "birthPlace": "Amesterdão",
+    "birthCountry": "Países Baixos",
+    "lat": 52.36666666666667,
+    "lng": 4.883333333333333
+  },
+  "alvaro-borja-morata-martin": {
+    "wikidataPlayerId": "Q48770",
+    "wikidataPlaceId": "Q2807",
+    "birthPlace": "Madrid",
+    "birthCountry": "Espanha",
+    "lat": 40.41694444444445,
+    "lng": -3.703333333333333
+  },
+  "marc-andre-ter-stegen": {
+    "wikidataPlayerId": "Q160472",
+    "wikidataPlaceId": "Q2758",
+    "birthPlace": "Mönchengladbach",
+    "birthCountry": "Alemanha",
+    "lat": 51.2,
+    "lng": 6.4333333333333
+  },
+  "mario-kempes": {
+    "wikidataPlayerId": "Q180649",
+    "wikidataPlaceId": "Q284308",
+    "birthPlace": "Bell Ville",
+    "birthCountry": "Argentina",
+    "lat": -32.633333333333,
+    "lng": -62.683333333333
+  },
+  "david-trezeguet": {
+    "wikidataPlayerId": "Q183967",
+    "wikidataPlaceId": "Q30974",
+    "birthPlace": "Ruão",
+    "birthCountry": "França",
+    "lat": 49.443055555556,
+    "lng": 1.1025
+  },
+  "michael-laudrup": {
+    "wikidataPlayerId": "Q188720",
+    "wikidataPlaceId": "Q30096",
+    "birthPlace": "Frederiksberg",
+    "birthCountry": "Dinamarca",
+    "lat": 55.6779,
+    "lng": 12.5327
+  },
+  "deco": {
+    "wikidataPlayerId": "Q659634",
+    "wikidataPlaceId": "Q184403",
+    "birthPlace": "São Bernardo do Campo",
+    "birthCountry": "Brasil",
+    "lat": -23.693888888889,
+    "lng": -46.565
+  },
+  "memphis-depay": {
+    "wikidataPlayerId": "Q1894",
+    "wikidataPlaceId": "Q1019303",
+    "birthPlace": "Moordrecht",
+    "birthCountry": "Países Baixos",
+    "lat": 51.9861,
+    "lng": 4.6681
+  },
+  "patrice-evra": {
+    "wikidataPlayerId": "Q1916",
+    "wikidataPlaceId": "Q3718",
+    "birthPlace": "Dacar",
+    "birthCountry": "Senegal",
+    "lat": 14.672555555555556,
+    "lng": -17.432
+  },
+  "eric-abidal": {
+    "wikidataPlayerId": "Q1935",
+    "wikidataPlaceId": "Q910089",
+    "birthPlace": "Saint-Genis-Laval",
+    "birthCountry": "França",
+    "lat": 45.695277777778,
+    "lng": 4.7930555555556
+  },
+  "michael-carrick": {
+    "wikidataPlayerId": "Q29566",
+    "wikidataPlaceId": "Q1248150",
+    "birthPlace": "Wallsend",
+    "birthCountry": "Reino Unido",
+    "lat": 54.991280555556,
+    "lng": -1.5311
+  },
+  "javier-hernandez": {
+    "wikidataPlayerId": "Q165125",
+    "wikidataPlaceId": "Q9022",
+    "birthPlace": "Guadalajara",
+    "birthCountry": "México",
+    "lat": 20.676388888888887,
+    "lng": -103.34222222222222
+  },
+  "edin-dzeko": {
+    "wikidataPlayerId": "Q153786",
+    "wikidataPlaceId": "Q11194",
+    "birthPlace": "Sarajevo",
+    "birthCountry": "Bósnia e Herzegovina",
+    "lat": 43.85638888888889,
+    "lng": 18.413055555555555
+  },
+  "shinji-kagawa": {
+    "wikidataPlayerId": "Q154708",
+    "wikidataPlaceId": "Q48320",
+    "birthPlace": "Kōbe",
+    "birthCountry": "Japão",
+    "lat": 34.69016666666667,
+    "lng": 135.19544444444443
+  },
+  "gabriel-batistuta": {
+    "wikidataPlayerId": "Q170376",
+    "wikidataPlaceId": "Q933165",
+    "birthPlace": "Reconquista",
+    "birthCountry": "Argentina",
+    "lat": -29.1443478,
+    "lng": -59.6437728
+  },
+  "andre-schurrle": {
+    "wikidataPlayerId": "Q58377",
+    "wikidataPlaceId": "Q2910",
+    "birthPlace": "Ludwigshafen am Rhein",
+    "birthCountry": "Alemanha",
+    "lat": 49.481111111111,
+    "lng": 8.4352777777778
+  },
+  "dunga": {
+    "wikidataPlayerId": "Q215890",
+    "wikidataPlaceId": "Q194374",
+    "birthPlace": "Ijuí",
+    "birthCountry": "Brasil",
+    "lat": -28.387777777778,
+    "lng": -53.915
+  },
+  "mikel-arteta": {
+    "wikidataPlayerId": "Q185572",
+    "wikidataPlaceId": "Q10313",
+    "birthPlace": "San Sebastián",
+    "birthCountry": "Espanha",
+    "lat": 43.32,
+    "lng": -1.98
+  },
+  "ronald-koeman": {
+    "wikidataPlayerId": "Q192635",
+    "wikidataPlaceId": "Q211260",
+    "birthPlace": "Zaandam",
+    "birthCountry": "Países Baixos",
+    "lat": 52.441666666667,
+    "lng": 4.8422222222222
+  },
+  "christian-eriksen": {
+    "wikidataPlayerId": "Q294951",
+    "wikidataPlaceId": "Q613441",
+    "birthPlace": "Middelfart",
+    "birthCountry": "Dinamarca",
+    "lat": 55.505833333333335,
+    "lng": 9.730555555555556
+  },
+  "raul-albiol": {
+    "wikidataPlayerId": "Q4599",
+    "wikidataPlaceId": "Q987433",
+    "birthPlace": "Vilamarxant",
+    "birthCountry": "Espanha",
+    "lat": 39.567777777778,
+    "lng": -0.6225
+  },
+  "samuel-umtiti": {
+    "wikidataPlayerId": "Q13308",
+    "wikidataPlaceId": "Q3808",
+    "birthPlace": "Iaundé",
+    "birthCountry": "Camarões",
+    "lat": 3.8577777777778,
+    "lng": 11.518055555556
+  },
+  "david-alaba": {
+    "wikidataPlayerId": "Q31981",
+    "wikidataPlaceId": "Q1741",
+    "birthPlace": "Viena",
+    "birthCountry": "Áustria",
+    "lat": 48.208333333333336,
+    "lng": 16.3725
+  },
+  "park-ji-sung": {
+    "wikidataPlayerId": "Q50603",
+    "wikidataPlaceId": "Q8684",
+    "birthPlace": "Seul",
+    "birthCountry": "Coreia do Sul",
+    "lat": 37.56,
+    "lng": 126.99
+  },
+  "dino-zoff": {
+    "wikidataPlayerId": "Q180661",
+    "wikidataPlaceId": "Q53131",
+    "birthPlace": "Mariano del Friuli",
+    "birthCountry": "Itália",
+    "lat": 45.916666666667,
+    "lng": 13.466666666667
+  },
+  "luis-enrique-martinez-garcia": {
+    "wikidataPlayerId": "Q222789",
+    "wikidataPlaceId": "Q12273",
+    "birthPlace": "Gijón",
+    "birthCountry": "Espanha",
+    "lat": 43.52931,
+    "lng": -5.67732
+  },
+  "shinji-okazaki": {
+    "wikidataPlayerId": "Q310612",
+    "wikidataPlaceId": "Q823967",
+    "birthPlace": "Takarazuka",
+    "birthCountry": "Japão",
+    "lat": 34.8,
+    "lng": 135.36030555555556
+  },
+  "salvatore-schillaci": {
+    "wikidataPlayerId": "Q295307",
+    "wikidataPlaceId": "Q2656",
+    "birthPlace": "Palermo",
+    "birthCountry": "Itália",
+    "lat": 38.115658055555556,
+    "lng": 13.361261944444445
+  },
+  "vincent-kompany": {
+    "wikidataPlayerId": "Q201381",
+    "wikidataPlaceId": "Q203312",
+    "birthPlace": "Uccle",
+    "birthCountry": "Bélgica",
+    "lat": 50.80361111111111,
+    "lng": 4.333888888888889
+  },
+  "ferran-torres": {
+    "wikidataPlayerId": "Q44297797",
+    "wikidataPlaceId": "Q668117",
+    "birthPlace": "Foios",
+    "birthCountry": "Espanha",
+    "lat": 39.538611111111,
+    "lng": -0.35666666666667
+  },
+  "theo-walcott": {
+    "wikidataPlayerId": "Q29516",
+    "wikidataPlaceId": "Q2279685",
+    "birthPlace": "Stanmore",
+    "birthCountry": "Reino Unido",
+    "lat": 51.617,
+    "lng": -0.325
+  },
+  "filippo-inzaghi": {
+    "wikidataPlayerId": "Q126503",
+    "wikidataPlaceId": "Q13329",
+    "birthPlace": "Placência",
+    "birthCountry": "Itália",
+    "lat": 45.05,
+    "lng": 9.7
+  },
+  "radamel-falcao-garcia": {
+    "wikidataPlayerId": "Q138172",
+    "wikidataPlaceId": "Q209016",
+    "birthPlace": "Santa Marta",
+    "birthCountry": "Colômbia",
+    "lat": 11.236111111111,
+    "lng": -74.201666666667
+  },
+  "rafael-van-der-vaart": {
+    "wikidataPlayerId": "Q163974",
+    "wikidataPlaceId": "Q9926",
+    "birthPlace": "Heemskerk",
+    "birthCountry": "Países Baixos",
+    "lat": 52.51083333333333,
+    "lng": 4.672777777777778
+  },
+  "makoto-hasebe": {
+    "wikidataPlayerId": "Q164676",
+    "wikidataPlaceId": "Q734432",
+    "birthPlace": "Fujieda",
+    "birthCountry": "Japão",
+    "lat": 34.867416666666664,
+    "lng": 138.2577222222222
+  },
+  "mikel-john-obi": {
+    "wikidataPlayerId": "Q166984",
+    "wikidataPlaceId": "Q321079",
+    "birthPlace": "Jos",
+    "birthCountry": "Nigéria",
+    "lat": 9.9333333333333,
+    "lng": 8.8833333333333
+  },
+  "jens-lehmann": {
+    "wikidataPlayerId": "Q57114",
+    "wikidataPlaceId": "Q2066",
+    "birthPlace": "Essen",
+    "birthCountry": "Alemanha",
+    "lat": 51.450833333333,
+    "lng": 7.0130555555556
+  },
+  "yuto-nagatomo": {
+    "wikidataPlayerId": "Q281734",
+    "wikidataPlaceId": "Q633945",
+    "birthPlace": "Saijo",
+    "birthCountry": "Japão",
+    "lat": 33.919555555555554,
+    "lng": 133.18116666666666
+  },
+  "hulk": {
+    "wikidataPlayerId": "Q62786",
+    "wikidataPlaceId": "Q193016",
+    "birthPlace": "Campina Grande",
+    "birthCountry": "Brasil",
+    "lat": -7.2305555555556,
+    "lng": -35.881111111111
+  },
+  "gheorghe-hagi": {
+    "wikidataPlayerId": "Q189892",
+    "wikidataPlaceId": "Q10812185",
+    "birthPlace": "Săcele",
+    "birthCountry": "Roménia",
+    "lat": 44.48533,
+    "lng": 28.647834
+  },
+  "giuseppe-meazza": {
+    "wikidataPlayerId": "Q192131",
+    "wikidataPlaceId": "Q490",
+    "birthPlace": "Milão",
+    "birthCountry": "Itália",
+    "lat": 45.466944444444,
+    "lng": 9.19
+  },
+  "per-mertesacker": {
+    "wikidataPlayerId": "Q70550",
+    "wikidataPlaceId": "Q1715",
+    "birthPlace": "Hanôver",
+    "birthCountry": "Alemanha",
+    "lat": 52.374444444444,
+    "lng": 9.7386111111111
+  },
+  "julian-draxler": {
+    "wikidataPlayerId": "Q315697",
+    "wikidataPlaceId": "Q3905",
+    "birthPlace": "Gladbeck",
+    "birthCountry": "Alemanha",
+    "lat": 51.57134,
+    "lng": 6.98267
+  },
+  "diego-simeone": {
+    "wikidataPlayerId": "Q258115",
+    "wikidataPlaceId": "Q1486",
+    "birthPlace": "Buenos Aires",
+    "birthCountry": "Argentina",
+    "lat": -34.599722222222,
+    "lng": -58.381944444444
+  },
+  "dejan-lovren": {
+    "wikidataPlayerId": "Q349125",
+    "wikidataPlaceId": "Q184046",
+    "birthPlace": "Zenica",
+    "birthCountry": "Bósnia e Herzegovina",
+    "lat": 44.201666666667,
+    "lng": 17.903888888889
+  },
+  "takumi-minamino": {
+    "wikidataPlayerId": "Q776878",
+    "wikidataPlaceId": "Q852018",
+    "birthPlace": "Izumisano",
+    "birthCountry": "Japão",
+    "lat": 34.40694444444444,
+    "lng": 135.3275277777778
+  },
+  "jamie-vardy": {
+    "wikidataPlayerId": "Q6147586",
+    "wikidataPlaceId": "Q42448",
+    "birthPlace": "Sheffield",
+    "birthCountry": "Reino Unido",
+    "lat": 53.380833333333335,
+    "lng": -1.4702777777777778
+  },
+  "jordan-pickford": {
+    "wikidataPlayerId": "Q13014035",
+    "wikidataPlaceId": "Q1018448",
+    "birthPlace": "Washington",
+    "birthCountry": "Reino Unido",
+    "lat": 54.9,
+    "lng": -1.52
+  },
+  "kai-havertz": {
+    "wikidataPlayerId": "Q27310755",
+    "wikidataPlaceId": "Q1017",
+    "birthPlace": "Aachen",
+    "birthCountry": "Alemanha",
+    "lat": 50.776207,
+    "lng": 6.083788
+  },
+  "ole-gunnar-solskj-r": {
+    "wikidataPlayerId": "Q18976",
+    "wikidataPlaceId": "Q109483",
+    "birthPlace": "Kristiansund",
+    "birthCountry": "Noruega",
+    "lat": 63.11152,
+    "lng": 7.73198
+  },
+  "alan-dzagoyev": {
+    "wikidataPlayerId": "Q20469",
+    "wikidataPlaceId": "Q105035",
+    "birthPlace": "Beslan",
+    "birthCountry": "Rússia",
+    "lat": 43.183333333333,
+    "lng": 44.533333333333
+  },
+  "bill-shankly": {
+    "wikidataPlayerId": "Q207457",
+    "wikidataPlaceId": "Q5568211",
+    "birthPlace": "Glenbuck",
+    "birthCountry": "Reino Unido",
+    "lat": 55.5333,
+    "lng": -3.98333
+  },
+  "ilkay-gundogan": {
+    "wikidataPlayerId": "Q161089",
+    "wikidataPlaceId": "Q2765",
+    "birthPlace": "Gelsenkirchen",
+    "birthCountry": "Alemanha",
+    "lat": 51.51027777777778,
+    "lng": 7.094166666666666
+  },
+  "takashi-inui": {
+    "wikidataPlayerId": "Q61886",
+    "wikidataPlaceId": "Q385461",
+    "birthPlace": "Omihachiman",
+    "birthCountry": "Japão",
+    "lat": 35.12833333333333,
+    "lng": 136.09805555555556
+  },
+  "oleg-blokhin": {
+    "wikidataPlayerId": "Q186691",
+    "wikidataPlaceId": "Q1899",
+    "birthPlace": "Kiev",
+    "birthCountry": "Principado de Kiev",
+    "lat": 50.45,
+    "lng": 30.523611111111
+  },
+  "davor-suker": {
+    "wikidataPlayerId": "Q189217",
+    "wikidataPlaceId": "Q1640",
+    "birthPlace": "Osijek",
+    "birthCountry": "Croácia",
+    "lat": 45.560277777778,
+    "lng": 18.670277777778
+  },
+  "dirk-kuyt": {
+    "wikidataPlayerId": "Q294214",
+    "wikidataPlaceId": "Q208764",
+    "birthPlace": "Katwijk",
+    "birthCountry": "Países Baixos",
+    "lat": 52.2008,
+    "lng": 4.4153
+  },
+  "cesar-azpilicueta": {
+    "wikidataPlayerId": "Q294806",
+    "wikidataPlaceId": "Q1228466",
+    "birthPlace": "Zizur Mayor-Zizur Nagusia",
+    "birthCountry": "Espanha",
+    "lat": 42.786666666667,
+    "lng": -1.6908333333333
+  },
+  "isco": {
+    "wikidataPlayerId": "Q80892",
+    "wikidataPlaceId": "Q488869",
+    "birthPlace": "Benalmádena",
+    "birthCountry": "Espanha",
+    "lat": 36.5968975,
+    "lng": -4.55350231173
+  },
+  "luke-shaw": {
+    "wikidataPlayerId": "Q93563",
+    "wikidataPlaceId": "Q2321706",
+    "birthPlace": "Kingston-upon-Thames",
+    "birthCountry": "Reino Unido",
+    "lat": 51.4103,
+    "lng": -0.2995
+  },
+  "antonio-rudiger": {
+    "wikidataPlayerId": "Q96755",
+    "wikidataPlaceId": "Q64",
+    "birthPlace": "Berlim",
+    "birthCountry": "Margraviado de Brandeburgo",
+    "lat": 52.516666666667,
+    "lng": 13.383333333333
+  },
+  "guus-hiddink": {
+    "wikidataPlayerId": "Q484534",
+    "wikidataPlaceId": "Q153518",
+    "birthPlace": "Varsseveld",
+    "birthCountry": "Países Baixos",
+    "lat": 51.943333333333,
+    "lng": 6.4594444444444
+  },
+  "clarence-seedorf": {
+    "wikidataPlayerId": "Q484909",
+    "wikidataPlaceId": "Q3001",
+    "birthPlace": "Paramaribo",
+    "birthCountry": "Suriname",
+    "lat": 5.8666666666667,
+    "lng": -55.166666666667
+  },
+  "michael-essien": {
+    "wikidataPlayerId": "Q969520",
+    "wikidataPlaceId": "Q3761",
+    "birthPlace": "Acra",
+    "birthCountry": "Gana",
+    "lat": 5.55602,
+    "lng": -0.1969
+  },
+  "wataru-endo": {
+    "wikidataPlayerId": "Q10526787",
+    "wikidataPlaceId": "Q38283",
+    "birthPlace": "Yokohama",
+    "birthCountry": "Japão",
+    "lat": 35.45033333333333,
+    "lng": 139.63422222222223
+  },
+  "federico-valverde": {
+    "wikidataPlayerId": "Q19509544",
+    "wikidataPlaceId": "Q1335",
+    "birthPlace": "Montevidéu",
+    "birthCountry": "Uruguai",
+    "lat": -34.90591666666667,
+    "lng": -56.19131111111111
+  },
+  "gianluigi-donnarumma": {
+    "wikidataPlayerId": "Q20830808",
+    "wikidataPlaceId": "Q6737",
+    "birthPlace": "Castellammare di Stabia",
+    "birthCountry": "Itália",
+    "lat": 40.694722222222225,
+    "lng": 14.480277777777777
+  },
+  "lautaro-martinez": {
+    "wikidataPlayerId": "Q21484126",
+    "wikidataPlaceId": "Q54108",
+    "birthPlace": "Bahía Blanca",
+    "birthCountry": "Argentina",
+    "lat": -38.71824314043608,
+    "lng": -62.26733891061577
+  },
+  "khvicha-kvaratskhelia": {
+    "wikidataPlayerId": "Q61780902",
+    "wikidataPlaceId": "Q994",
+    "birthPlace": "Tiblíssi",
+    "birthCountry": "Geórgia",
+    "lat": 41.7225,
+    "lng": 44.7925
+  },
+  "samir-nasri": {
+    "wikidataPlayerId": "Q1920",
+    "wikidataPlaceId": "Q23482",
+    "birthPlace": "Marselha",
+    "birthCountry": "França",
+    "lat": 43.296666666667,
+    "lng": 5.3763888888889
+  },
+  "thiago-alcantara": {
+    "wikidataPlayerId": "Q17493",
+    "wikidataPlaceId": "Q51877",
+    "birthPlace": "San Pietro Vernotico",
+    "birthCountry": "Itália",
+    "lat": 40.5115548,
+    "lng": 18.01434415
+  },
+  "mauro-icardi": {
+    "wikidataPlayerId": "Q136986",
+    "wikidataPlaceId": "Q52535",
+    "birthPlace": "Rosário",
+    "birthCountry": "Argentina",
+    "lat": -32.9575,
+    "lng": -60.639444444444
+  },
+  "karl-heinz-rummenigge": {
+    "wikidataPlayerId": "Q152871",
+    "wikidataPlaceId": "Q3943",
+    "birthPlace": "Lippstadt",
+    "birthCountry": "Alemanha",
+    "lat": 51.666666666666664,
+    "lng": 8.35
+  },
+  "pavel-nedved": {
+    "wikidataPlayerId": "Q171295",
+    "wikidataPlaceId": "Q193719",
+    "birthPlace": "Cheb",
+    "birthCountry": "Chéquia",
+    "lat": 50.079759165169,
+    "lng": 12.373995588434
+  },
+  "antonio-valencia": {
+    "wikidataPlayerId": "Q174486",
+    "wikidataPlaceId": "Q683938",
+    "birthPlace": "Nueva Loja",
+    "birthCountry": "Equador",
+    "lat": 0.084444444444444,
+    "lng": -76.891111111111
+  },
+  "roberto-mancini": {
+    "wikidataPlayerId": "Q48330",
+    "wikidataPlaceId": "Q13144",
+    "birthPlace": "Jesi",
+    "birthCountry": "Itália",
+    "lat": 43.523775,
+    "lng": 13.246197
+  },
+  "gennaro-gattuso": {
+    "wikidataPlayerId": "Q116980",
+    "wikidataPlaceId": "Q53870",
+    "birthPlace": "Corigliano Calabro",
+    "birthCountry": "Itália",
+    "lat": 39.6,
+    "lng": 16.516666666667
+  },
+  "cafu": {
+    "wikidataPlayerId": "Q178683",
+    "wikidataPlaceId": "Q174",
+    "birthPlace": "São Paulo",
+    "birthCountry": "Brasil",
+    "lat": -23.550394444444,
+    "lng": -46.633947222222
+  },
+  "branislav-ivanovic": {
+    "wikidataPlayerId": "Q181921",
+    "wikidataPlaceId": "Q242733",
+    "birthPlace": "Sremska Mitrovica",
+    "birthCountry": "Sérvia",
+    "lat": 44.97,
+    "lng": 19.6125
+  },
+  "peter-schmeichel": {
+    "wikidataPlayerId": "Q182314",
+    "wikidataPlaceId": "Q7224828",
+    "birthPlace": "Gladsaxe",
+    "birthCountry": "Dinamarca",
+    "lat": 55.7398,
+    "lng": 12.4738
+  },
+  "alberto-gilardino": {
+    "wikidataPlayerId": "Q182451",
+    "wikidataPlaceId": "Q18021",
+    "birthPlace": "Biella",
+    "birthCountry": "Itália",
+    "lat": 45.566388888889,
+    "lng": 8.0533333333333
+  },
+  "jesus-navas": {
+    "wikidataPlayerId": "Q185093",
+    "wikidataPlaceId": "Q428954",
+    "birthPlace": "Los Palacios y Villafranca",
+    "birthCountry": "Espanha",
+    "lat": 37.16,
+    "lng": -5.9236111111111
+  },
+  "tim-cahill": {
+    "wikidataPlayerId": "Q187238",
+    "wikidataPlaceId": "Q3130",
+    "birthPlace": "Sydney",
+    "birthCountry": "Austrália",
+    "lat": -33.867777777777775,
+    "lng": 151.21
+  },
+  "ricardo-quaresma": {
+    "wikidataPlayerId": "Q188241",
+    "wikidataPlaceId": "Q207199",
+    "birthPlace": "Lisboa",
+    "birthCountry": "Portugal",
+    "lat": 38.7,
+    "lng": -9.1833333333333
+  },
+  "marek-hamsik": {
+    "wikidataPlayerId": "Q201825",
+    "wikidataPlaceId": "Q144983",
+    "birthPlace": "Banská Bystrica",
+    "birthCountry": "Eslováquia",
+    "lat": 48.735277777778,
+    "lng": 19.145277777778
+  },
+  "bebeto": {
+    "wikidataPlayerId": "Q204825",
+    "wikidataPlaceId": "Q36947",
+    "birthPlace": "Salvador",
+    "birthCountry": "Brasil",
+    "lat": -12.983055555555556,
+    "lng": -38.492777777777775
+  },
+  "fabio-coentrao": {
+    "wikidataPlayerId": "Q484384",
+    "wikidataPlaceId": "Q917313",
+    "birthPlace": "Vila do Conde",
+    "birthCountry": "Portugal",
+    "lat": 41.35,
+    "lng": -8.75
+  },
+  "nacho": {
+    "wikidataPlayerId": "Q503137",
+    "wikidataPlaceId": "Q46940",
+    "birthPlace": "Alcalá de Henares",
+    "birthCountry": "Espanha",
+    "lat": 40.481815,
+    "lng": -3.364305
+  },
+  "ricardo-carvalho": {
+    "wikidataPlayerId": "Q570811",
+    "wikidataPlaceId": "Q454875",
+    "birthPlace": "Amarante",
+    "birthCountry": "Portugal",
+    "lat": 41.26902777777778,
+    "lng": -8.07836111111111
+  },
+  "shkodran-mustafi": {
+    "wikidataPlayerId": "Q694014",
+    "wikidataPlaceId": "Q16145",
+    "birthPlace": "Bad Hersfeld",
+    "birthCountry": "Alemanha",
+    "lat": 50.868333333333,
+    "lng": 9.7066666666667
+  },
+  "divock-origi": {
+    "wikidataPlayerId": "Q4254043",
+    "wikidataPlaceId": "Q12996",
+    "birthPlace": "Oostende",
+    "birthCountry": "Bélgica",
+    "lat": 51.225833333333334,
+    "lng": 2.9194444444444443
+  },
+  "dele-alli": {
+    "wikidataPlayerId": "Q10553748",
+    "wikidataPlaceId": "Q204234",
+    "birthPlace": "Milton Keynes",
+    "birthCountry": "Reino Unido",
+    "lat": 52.033333333333,
+    "lng": -0.76666666666667
+  },
+  "declan-rice": {
+    "wikidataPlayerId": "Q30007142",
+    "wikidataPlaceId": "Q2321706",
+    "birthPlace": "Kingston-upon-Thames",
+    "birthCountry": "Reino Unido",
+    "lat": 51.4103,
+    "lng": -0.2995
+  },
+  "julian-alvarez": {
+    "wikidataPlayerId": "Q59381180",
+    "wikidataPlaceId": "Q5739796",
+    "birthPlace": "Calchín",
+    "birthCountry": "Argentina",
+    "lat": -31.666666666667,
+    "lng": -63.2
+  },
+  "ansu-fati": {
+    "wikidataPlayerId": "Q66743376",
+    "wikidataPlaceId": "Q3739",
+    "birthPlace": "Bissau",
+    "birthCountry": "Guiné-Bissau",
+    "lat": 11.86,
+    "lng": -15.583333333333334
+  },
+  "cole-palmer": {
+    "wikidataPlayerId": "Q99760796",
+    "wikidataPlaceId": "Q3570246",
+    "birthPlace": "Wythenshawe",
+    "birthCountry": "Reino Unido",
+    "lat": 53.3923,
+    "lng": -2.264
+  },
+  "bacary-sagna": {
+    "wikidataPlayerId": "Q1938",
+    "wikidataPlaceId": "Q84593903",
+    "birthPlace": "Sens",
+    "birthCountry": "França",
+    "lat": 48.1978,
+    "lng": 3.283
+  },
+  "fredrik-ljungberg": {
+    "wikidataPlayerId": "Q10560",
+    "wikidataPlaceId": "Q2296795",
+    "birthPlace": "Vittsjö",
+    "birthCountry": "Suécia",
+    "lat": 56.33472347153,
+    "lng": 13.659961824494
+  },
+  "jakub-b-aszczykowski": {
+    "wikidataPlayerId": "Q151025",
+    "wikidataPlaceId": "Q1983326",
+    "birthPlace": "Truskolasy",
+    "birthCountry": "Polónia",
+    "lat": 50.86667,
+    "lng": 18.83333
+  },
+  "yasuhito-endo": {
+    "wikidataPlayerId": "Q214859",
+    "wikidataPlaceId": "Q7403212",
+    "birthPlace": "Sakurajima",
+    "birthCountry": "Japão",
+    "lat": 31.619555555555557,
+    "lng": 130.63441666666665
+  },
+  "sergio-romero": {
+    "wikidataPlayerId": "Q215463",
+    "wikidataPlaceId": "Q823073",
+    "birthPlace": "Bernardo de Irigoyen",
+    "birthCountry": "Argentina",
+    "lat": -26.2553165,
+    "lng": -53.6468868
+  },
+  "julio-cesar-soares-espindola": {
+    "wikidataPlayerId": "Q182459",
+    "wikidataPlaceId": "Q193021",
+    "birthPlace": "Duque de Caxias",
+    "birthCountry": "Brasil",
+    "lat": -22.785833333333,
+    "lng": -43.311944444444
+  },
+  "thomas-vermaelen": {
+    "wikidataPlayerId": "Q184177",
+    "wikidataPlaceId": "Q12892",
+    "birthPlace": "Antuérpia",
+    "birthCountry": "Bélgica",
+    "lat": 51.221111111111114,
+    "lng": 4.3997222222222225
+  },
+  "robbie-keane": {
+    "wikidataPlayerId": "Q184612",
+    "wikidataPlaceId": "Q990099",
+    "birthPlace": "Tallaght",
+    "birthCountry": "Irlanda",
+    "lat": 53.2886,
+    "lng": -6.3572
+  },
+  "santi-cazorla": {
+    "wikidataPlayerId": "Q185225",
+    "wikidataPlaceId": "Q987679",
+    "birthPlace": "Lugo de Llanera",
+    "birthCountry": "Espanha",
+    "lat": 43.442223,
+    "lng": -5.81794
+  },
+  "joe-hart": {
+    "wikidataPlayerId": "Q187184",
+    "wikidataPlaceId": "Q201970",
+    "birthPlace": "Shrewsbury",
+    "birthCountry": "Reino da Grã-Bretanha",
+    "lat": 52.708055555556,
+    "lng": -2.7544444444444
+  },
+  "danny-welbeck": {
+    "wikidataPlayerId": "Q188457",
+    "wikidataPlaceId": "Q18125",
+    "birthPlace": "Manchester",
+    "birthCountry": "Reino Unido",
+    "lat": 53.47944444444445,
+    "lng": -2.245277777777778
+  },
+  "bruno-alves": {
+    "wikidataPlayerId": "Q193000",
+    "wikidataPlaceId": "Q200459",
+    "birthPlace": "Póvoa de Varzim",
+    "birthCountry": "Portugal",
+    "lat": 41.39158,
+    "lng": -8.75713
+  },
+  "kasper-schmeichel": {
+    "wikidataPlayerId": "Q295797",
+    "wikidataPlaceId": "Q1748",
+    "birthPlace": "Copenhaga",
+    "birthCountry": "Dinamarca",
+    "lat": 55.676111111111,
+    "lng": 12.568888888889
+  },
+  "zagallo": {
+    "wikidataPlayerId": "Q311511",
+    "wikidataPlaceId": "Q928274",
+    "birthPlace": "Atalaia",
+    "birthCountry": "Brasil",
+    "lat": -9.5019444444444,
+    "lng": -36.022777777778
+  },
+  "claudio-ranieri": {
+    "wikidataPlayerId": "Q235068",
+    "wikidataPlaceId": "Q220",
+    "birthPlace": "Roma",
+    "birthCountry": "Itália",
+    "lat": 41.893055555556,
+    "lng": 12.482777777778
+  },
+  "pablo-aimar": {
+    "wikidataPlayerId": "Q130215",
+    "wikidataPlaceId": "Q983451",
+    "birthPlace": "Río Cuarto",
+    "birthCountry": "Argentina",
+    "lat": -33.1229869,
+    "lng": -64.3477571
+  },
+  "alvaro-recoba": {
+    "wikidataPlayerId": "Q204108",
+    "wikidataPlaceId": "Q1335",
+    "birthPlace": "Montevidéu",
+    "birthCountry": "Uruguai",
+    "lat": -34.90591666666667,
+    "lng": -56.19131111111111
+  }
+}

@@ -1,0 +1,1891 @@
+[
+  {
+    "id": "neymar",
+    "name": "Neymar",
+    "aliases": [
+      "Neymar Jr",
+      "Neymar Junior",
+      "Neymar da Silva Santos Júnior"
+    ],
+    "nationality": "Brasil",
+    "position": "Atacante",
+    "fame": 0.531,
+    "career": [
+      {
+        "clubId": "q80955",
+        "clubName": "Santos Futebol Clube",
+        "lat": -23.951111,
+        "lng": -46.338889,
+        "startYear": 2009,
+        "endYear": 2013
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2013,
+        "endYear": 2017
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2017,
+        "endYear": 2023
+      },
+      {
+        "clubId": "q73965",
+        "clubName": "Al-Hilal",
+        "lat": 24.788206,
+        "lng": 46.839236,
+        "startYear": 2023,
+        "endYear": 2025
+      },
+      {
+        "clubId": "q80955",
+        "clubName": "Santos Futebol Clube",
+        "lat": -23.951111,
+        "lng": -46.338889,
+        "startYear": 2025,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "lionel-messi",
+    "name": "Lionel Messi",
+    "aliases": [
+      "Messi",
+      "Leo Messi",
+      "Lionel Andrés Messi"
+    ],
+    "nationality": "Argentina",
+    "position": "Atacante",
+    "fame": 1,
+    "career": [
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2004,
+        "endYear": 2021
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2021,
+        "endYear": 2023
+      },
+      {
+        "clubId": "q16844931",
+        "clubName": "Club Internacional de Fútbol Miami",
+        "lat": 26.193055555,
+        "lng": -80.161111111,
+        "startYear": 2023,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "aliases": [
+      "Cristiano",
+      "CR7",
+      "Cristiano Ronaldo dos Santos Aveiro"
+    ],
+    "nationality": "Portugal",
+    "position": "Atacante",
+    "fame": 0.912,
+    "career": [
+      {
+        "clubId": "q75729",
+        "clubName": "Sporting Clube de Portugal",
+        "lat": 38.761194444,
+        "lng": -9.160783333,
+        "startYear": 2002,
+        "endYear": 2003
+      },
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 2003,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2009,
+        "endYear": 2018
+      },
+      {
+        "clubId": "q1422",
+        "clubName": "Juventus Football Club",
+        "lat": 45.109594,
+        "lng": 7.641247,
+        "startYear": 2018,
+        "endYear": 2021
+      },
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 2021,
+        "endYear": 2022
+      },
+      {
+        "clubId": "q482764",
+        "clubName": "Al-Nassr",
+        "lat": 24.72930556,
+        "lng": 46.62369444,
+        "startYear": 2023,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "ronaldinho-gaucho",
+    "name": "Ronaldinho Gaúcho",
+    "aliases": [
+      "Ronaldinho",
+      "R10",
+      "Ronaldo de Assis Moreira"
+    ],
+    "nationality": "Brasil",
+    "position": "Meia",
+    "fame": 0.231,
+    "career": [
+      {
+        "clubId": "q221695",
+        "clubName": "Grêmio Foot-Ball Porto Alegrense",
+        "lat": -29.973444,
+        "lng": -51.194403,
+        "startYear": 1998,
+        "endYear": 2001
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2001,
+        "endYear": 2003
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2003,
+        "endYear": 2008
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2008,
+        "endYear": 2010
+      },
+      {
+        "clubId": "q17479",
+        "clubName": "Clube de Regatas do Flamengo",
+        "lat": -22.912222222,
+        "lng": -43.230277777,
+        "startYear": 2011,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q270995",
+        "clubName": "Clube Atlético Mineiro",
+        "lat": -19.930555555,
+        "lng": -44.016111111,
+        "startYear": 2012,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q606210",
+        "clubName": "Querétaro Fútbol Club",
+        "lat": 20.577777777,
+        "lng": -100.366388888,
+        "startYear": 2014,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q80987",
+        "clubName": "Fluminense Football Club",
+        "lat": -22.912222222,
+        "lng": -43.230277777,
+        "startYear": 2015,
+        "endYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "kaka",
+    "name": "Kaká",
+    "aliases": [
+      "Kaka",
+      "Ricardo Kaká",
+      "Ricardo Izecson dos Santos Leite"
+    ],
+    "nationality": "Brasil",
+    "position": "Meia",
+    "fame": 0.136,
+    "career": [
+      {
+        "clubId": "q38568",
+        "clubName": "São Paulo Futebol Clube",
+        "lat": -23.600125,
+        "lng": -46.720155555,
+        "startYear": 2001,
+        "endYear": 2003
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2003,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2009,
+        "endYear": 2013
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2013,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q38568",
+        "clubName": "São Paulo Futebol Clube",
+        "lat": -23.600125,
+        "lng": -46.720155555,
+        "startYear": 2014,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q15214308",
+        "clubName": "Orlando City Soccer Club",
+        "lat": 28.5410645,
+        "lng": -81.389035,
+        "startYear": 2014,
+        "endYear": 2017
+      }
+    ]
+  },
+  {
+    "id": "luka-modric",
+    "name": "Luka Modrić",
+    "aliases": [
+      "Luka Modric",
+      "Modric",
+      "Modrić"
+    ],
+    "nationality": "Croácia",
+    "position": "Meia",
+    "fame": 0.224,
+    "career": [
+      {
+        "clubId": "q399282",
+        "clubName": "HŠK Zrinjski Mostar",
+        "lat": 43.345556,
+        "lng": 17.795278,
+        "startYear": 2003,
+        "endYear": 2004
+      },
+      {
+        "clubId": "q723644",
+        "clubName": "NK Inter Zaprešić",
+        "lat": 45.864722,
+        "lng": 15.799722,
+        "startYear": 2004,
+        "endYear": 2005
+      },
+      {
+        "clubId": "q172803",
+        "clubName": "Dínamo Zagreb",
+        "lat": 45.818858333,
+        "lng": 16.018077777,
+        "startYear": 2005,
+        "endYear": 2008
+      },
+      {
+        "clubId": "q18741",
+        "clubName": "Tottenham Hotspur Football Club",
+        "lat": 51.604444444,
+        "lng": -0.066388888,
+        "startYear": 2008,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2012,
+        "endYear": 2025
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2025,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "luis-suarez",
+    "name": "Luis Suárez",
+    "aliases": [
+      "Luis Suarez",
+      "Suárez",
+      "Suarez",
+      "Luis Alberto Suárez Díaz"
+    ],
+    "nationality": "Uruguai",
+    "position": "Atacante",
+    "fame": 0.231,
+    "career": [
+      {
+        "clubId": "q499616",
+        "clubName": "Club Nacional de Football",
+        "lat": -34.8845,
+        "lng": -56.159,
+        "startYear": 2005,
+        "endYear": 2006
+      },
+      {
+        "clubId": "q24711",
+        "clubName": "FC Groningen",
+        "lat": 53.206111111,
+        "lng": 6.591388888,
+        "startYear": 2006,
+        "endYear": 2007
+      },
+      {
+        "clubId": "q81888",
+        "clubName": "Amsterdamsche Football Club Ajax",
+        "lat": 52.314166666,
+        "lng": 4.941944444,
+        "startYear": 2007,
+        "endYear": 2011
+      },
+      {
+        "clubId": "q1130849",
+        "clubName": "Liverpool Football Club",
+        "lat": 53.430833333,
+        "lng": -2.960833333,
+        "startYear": 2011,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2014,
+        "endYear": 2020
+      },
+      {
+        "clubId": "q8701",
+        "clubName": "Club Atlético de Madrid",
+        "lat": 40.436111,
+        "lng": -3.599444,
+        "startYear": 2020,
+        "endYear": 2022
+      },
+      {
+        "clubId": "q499616",
+        "clubName": "Club Nacional de Football",
+        "lat": -34.8845,
+        "lng": -56.159,
+        "startYear": 2022,
+        "endYear": 2022
+      },
+      {
+        "clubId": "q221695",
+        "clubName": "Grêmio Foot-Ball Porto Alegrense",
+        "lat": -29.973444,
+        "lng": -51.194403,
+        "startYear": 2023,
+        "endYear": 2023
+      },
+      {
+        "clubId": "q16844931",
+        "clubName": "Club Internacional de Fútbol Miami",
+        "lat": 26.193055555,
+        "lng": -80.161111111,
+        "startYear": 2024,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "karim-benzema",
+    "name": "Karim Benzema",
+    "aliases": [
+      "Benzema",
+      "Karim Mostafa Benzema"
+    ],
+    "nationality": "França",
+    "position": "Atacante",
+    "fame": 0.19,
+    "career": [
+      {
+        "clubId": "q704",
+        "clubName": "Olympique Lyonnais",
+        "lat": 45.765224,
+        "lng": 4.982131,
+        "startYear": 2004,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2009,
+        "endYear": 2023
+      },
+      {
+        "clubId": "q309480",
+        "clubName": "Al-Ittihad",
+        "lat": 21.762627,
+        "lng": 39.165096,
+        "startYear": 2023,
+        "endYear": 2026
+      },
+      {
+        "clubId": "q73965",
+        "clubName": "Al-Hilal",
+        "lat": 24.788206,
+        "lng": 46.839236,
+        "startYear": 2026,
+        "endYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "thierry-henry",
+    "name": "Thierry Henry",
+    "aliases": [
+      "Henry",
+      "Thierry Daniel Henry"
+    ],
+    "nationality": "França",
+    "position": "Atacante",
+    "fame": 0.156,
+    "career": [
+      {
+        "clubId": "q180305",
+        "clubName": "Association Sportive de Monaco Football Club",
+        "lat": 43.727778,
+        "lng": 7.415556,
+        "startYear": 1994,
+        "endYear": 1999
+      },
+      {
+        "clubId": "q1422",
+        "clubName": "Juventus Football Club",
+        "lat": 45.109594,
+        "lng": 7.641247,
+        "startYear": 1999,
+        "endYear": 1999
+      },
+      {
+        "clubId": "q9617",
+        "clubName": "Arsenal Football Club",
+        "lat": 51.555,
+        "lng": -0.108333333,
+        "startYear": 1999,
+        "endYear": 2007
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2007,
+        "endYear": 2010
+      },
+      {
+        "clubId": "q204220",
+        "clubName": "Red Bull New York",
+        "lat": 40.813726,
+        "lng": -74.074433,
+        "startYear": 2010,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q9617",
+        "clubName": "Arsenal Football Club",
+        "lat": 51.555,
+        "lng": -0.108333333,
+        "startYear": 2012,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q204220",
+        "clubName": "Red Bull New York",
+        "lat": 40.813726,
+        "lng": -74.074433,
+        "startYear": 2012,
+        "endYear": 2014
+      }
+    ]
+  },
+  {
+    "id": "wayne-rooney",
+    "name": "Wayne Rooney",
+    "aliases": [
+      "Rooney",
+      "Wayne Mark Rooney"
+    ],
+    "nationality": "Inglaterra",
+    "position": "Atacante",
+    "fame": 0.143,
+    "career": [
+      {
+        "clubId": "q5794",
+        "clubName": "Everton Football Club",
+        "lat": 53.425,
+        "lng": -3.002777777,
+        "startYear": 2002,
+        "endYear": 2004
+      },
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 2004,
+        "endYear": 2017
+      },
+      {
+        "clubId": "q5794",
+        "clubName": "Everton Football Club",
+        "lat": 53.425,
+        "lng": -3.002777777,
+        "startYear": 2017,
+        "endYear": 2018
+      },
+      {
+        "clubId": "q238593",
+        "clubName": "D.C. United",
+        "lat": 38.868504,
+        "lng": -77.012935,
+        "startYear": 2018,
+        "endYear": 2019
+      },
+      {
+        "clubId": "q19470",
+        "clubName": "Derby County Football Club",
+        "lat": 52.915,
+        "lng": -1.447222222,
+        "startYear": 2019,
+        "endYear": 2021
+      }
+    ]
+  },
+  {
+    "id": "mohamed-salah",
+    "name": "Mohamed Salah",
+    "aliases": [
+      "Salah",
+      "Mo Salah",
+      "Mohamed Salah Hamed Mahrous Ghaly"
+    ],
+    "nationality": "Egito",
+    "position": "Atacante",
+    "fame": 0.17,
+    "career": [
+      {
+        "clubId": "q2073915",
+        "clubName": "Al-Mokawloon",
+        "lat": 30.0512,
+        "lng": 31.297,
+        "startYear": 2010,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q189671",
+        "clubName": "FC Basel 1893",
+        "lat": 47.541389,
+        "lng": 7.62,
+        "startYear": 2012,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2014,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q2052",
+        "clubName": "ACF Fiorentina",
+        "lat": 43.780822,
+        "lng": 11.282258,
+        "startYear": 2015,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2015,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q2739",
+        "clubName": "Associazione Sportiva Roma",
+        "lat": 41.933888888,
+        "lng": 12.454722222,
+        "startYear": 2015,
+        "endYear": 2017
+      },
+      {
+        "clubId": "q1130849",
+        "clubName": "Liverpool Football Club",
+        "lat": 53.430833333,
+        "lng": -2.960833333,
+        "startYear": 2017,
+        "endYear": 2026
+      },
+      {
+        "clubId": "q192641",
+        "clubName": "Trabzonspor",
+        "lat": 40.9987,
+        "lng": 39.6463,
+        "startYear": 2026,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "zinedine-zidane",
+    "name": "Zinedine Zidane",
+    "aliases": [
+      "Zidane",
+      "Zizou",
+      "Zinedine Yazid Zidane"
+    ],
+    "nationality": "França",
+    "position": "Meia",
+    "fame": 0.456,
+    "career": [
+      {
+        "clubId": "q298267",
+        "clubName": "Association Sportive de Cannes Football",
+        "lat": 43.55083333,
+        "lng": 6.96555556,
+        "startYear": 1989,
+        "endYear": 1992
+      },
+      {
+        "clubId": "q172476",
+        "clubName": "Football Club des Girondins de Bordeaux",
+        "lat": 44.89735,
+        "lng": -0.56128,
+        "startYear": 1992,
+        "endYear": 1996
+      },
+      {
+        "clubId": "q1422",
+        "clubName": "Juventus Football Club",
+        "lat": 45.109594,
+        "lng": 7.641247,
+        "startYear": 1996,
+        "endYear": 2001
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2001,
+        "endYear": 2006
+      }
+    ]
+  },
+  {
+    "id": "david-beckham",
+    "name": "David Beckham",
+    "aliases": [
+      "Beckham",
+      "Becks",
+      "David Robert Joseph Beckham"
+    ],
+    "nationality": "Inglaterra",
+    "position": "Meia",
+    "fame": 0.401,
+    "career": [
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 1992,
+        "endYear": 1994
+      },
+      {
+        "clubId": "q19612",
+        "clubName": "Preston North End Football Club",
+        "lat": 53.772222222,
+        "lng": -2.688055555,
+        "startYear": 1994,
+        "endYear": 1995
+      },
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 1995,
+        "endYear": 2003
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2003,
+        "endYear": 2007
+      },
+      {
+        "clubId": "q204357",
+        "clubName": "Los Angeles Galaxy",
+        "lat": 33.864444444,
+        "lng": -118.261111111,
+        "startYear": 2007,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2009,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q204357",
+        "clubName": "Los Angeles Galaxy",
+        "lat": 33.864444444,
+        "lng": -118.261111111,
+        "startYear": 2009,
+        "endYear": 2010
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2010,
+        "endYear": 2010
+      },
+      {
+        "clubId": "q204357",
+        "clubName": "Los Angeles Galaxy",
+        "lat": 33.864444444,
+        "lng": -118.261111111,
+        "startYear": 2010,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2013,
+        "endYear": 2013
+      }
+    ]
+  },
+  {
+    "id": "zlatan-ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "aliases": [
+      "Zlatan",
+      "Ibrahimovic",
+      "Zlatan Ibrahimovic"
+    ],
+    "nationality": "Suécia",
+    "position": "Atacante",
+    "fame": 0.272,
+    "career": [
+      {
+        "clubId": "q204881",
+        "clubName": "Malmö FF",
+        "lat": 55.583611111,
+        "lng": 12.987777777,
+        "startYear": 1999,
+        "endYear": 2000
+      },
+      {
+        "clubId": "q81888",
+        "clubName": "Amsterdamsche Football Club Ajax",
+        "lat": 52.314166666,
+        "lng": 4.941944444,
+        "startYear": 2000,
+        "endYear": 2004
+      },
+      {
+        "clubId": "q1422",
+        "clubName": "Juventus Football Club",
+        "lat": 45.109594,
+        "lng": 7.641247,
+        "startYear": 2004,
+        "endYear": 2006
+      },
+      {
+        "clubId": "q631",
+        "clubName": "Football Club Internazionale Milano",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2006,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2009,
+        "endYear": 2010
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2010,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2012,
+        "endYear": 2016
+      },
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 2016,
+        "endYear": 2018
+      },
+      {
+        "clubId": "q204357",
+        "clubName": "Los Angeles Galaxy",
+        "lat": 33.864444444,
+        "lng": -118.261111111,
+        "startYear": 2018,
+        "endYear": 2019
+      },
+      {
+        "clubId": "q1543",
+        "clubName": "A.C. Milan",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2020,
+        "endYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "kylian-mbappe",
+    "name": "Kylian Mbappé",
+    "aliases": [
+      "Mbappé",
+      "Mbappe",
+      "Kylian Mbappe",
+      "Kylian Mbappé Lottin"
+    ],
+    "nationality": "França",
+    "position": "Atacante",
+    "fame": 0.361,
+    "career": [
+      {
+        "clubId": "q180305",
+        "clubName": "Association Sportive de Monaco Football Club",
+        "lat": 43.727778,
+        "lng": 7.415556,
+        "startYear": 2015,
+        "endYear": 2017
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2017,
+        "endYear": 2024
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2024,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "erling-haaland",
+    "name": "Erling Haaland",
+    "aliases": [
+      "Haaland",
+      "Erling Braut Haaland",
+      "Erling Braut Håland"
+    ],
+    "nationality": "Noruega",
+    "position": "Atacante",
+    "fame": 0.129,
+    "career": [
+      {
+        "clubId": "q995313",
+        "clubName": "Bryne FK",
+        "lat": 58.729767,
+        "lng": 5.649772,
+        "startYear": 2016,
+        "endYear": 2017
+      },
+      {
+        "clubId": "q208552",
+        "clubName": "Molde FK",
+        "lat": 62.73341,
+        "lng": 7.14813,
+        "startYear": 2017,
+        "endYear": 2019
+      },
+      {
+        "clubId": "q994811",
+        "clubName": "FC Red Bull Salzburg",
+        "lat": 47.81625,
+        "lng": 12.998222222,
+        "startYear": 2019,
+        "endYear": 2020
+      },
+      {
+        "clubId": "q41420",
+        "clubName": "Borussia Dortmund",
+        "lat": 51.4925,
+        "lng": 7.451667,
+        "startYear": 2020,
+        "endYear": 2022
+      },
+      {
+        "clubId": "q50602",
+        "clubName": "Manchester City Football Club",
+        "lat": 53.483055555,
+        "lng": -2.200277777,
+        "startYear": 2022,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "antoine-griezmann",
+    "name": "Antoine Griezmann",
+    "aliases": [
+      "Griezmann",
+      "Antoine Griezmann"
+    ],
+    "nationality": "França",
+    "position": "Atacante",
+    "fame": 0.136,
+    "career": [
+      {
+        "clubId": "q10315",
+        "clubName": "Real Sociedad de Fútbol",
+        "lat": 43.301378,
+        "lng": -1.973617,
+        "startYear": 2009,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q8701",
+        "clubName": "Club Atlético de Madrid",
+        "lat": 40.436111,
+        "lng": -3.599444,
+        "startYear": 2014,
+        "endYear": 2019
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2019,
+        "endYear": 2021
+      },
+      {
+        "clubId": "q8701",
+        "clubName": "Club Atlético de Madrid",
+        "lat": 40.436111,
+        "lng": -3.599444,
+        "startYear": 2021,
+        "endYear": 2026
+      },
+      {
+        "clubId": "q15214308",
+        "clubName": "Orlando City Soccer Club",
+        "lat": 28.5410645,
+        "lng": -81.389035,
+        "startYear": 2026,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "aliases": [
+      "Buffon",
+      "Gigi Buffon",
+      "Gianluigi Buffon"
+    ],
+    "nationality": "Itália",
+    "position": "Goleiro",
+    "fame": 0.218,
+    "career": [
+      {
+        "clubId": "q2693",
+        "clubName": "Parma Calcio 1913",
+        "lat": 44.794916666,
+        "lng": 10.338444444,
+        "startYear": 1995,
+        "endYear": 2001
+      },
+      {
+        "clubId": "q1422",
+        "clubName": "Juventus Football Club",
+        "lat": 45.109594,
+        "lng": 7.641247,
+        "startYear": 2001,
+        "endYear": 2018
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2018,
+        "endYear": 2019
+      },
+      {
+        "clubId": "q1422",
+        "clubName": "Juventus Football Club",
+        "lat": 45.109594,
+        "lng": 7.641247,
+        "startYear": 2019,
+        "endYear": 2021
+      },
+      {
+        "clubId": "q2693",
+        "clubName": "Parma Calcio 1913",
+        "lat": 44.794916666,
+        "lng": 10.338444444,
+        "startYear": 2021,
+        "endYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "angel-di-maria",
+    "name": "Ángel Di María",
+    "aliases": [
+      "Angel Di Maria",
+      "Di María",
+      "Di Maria",
+      "Fideo",
+      "Ángel Fabián Di María"
+    ],
+    "nationality": "Argentina",
+    "position": "Atacante",
+    "fame": 0.034,
+    "career": [
+      {
+        "clubId": "q318307",
+        "clubName": "Club Atlético Rosario Central",
+        "lat": -32.913997,
+        "lng": -60.674567,
+        "startYear": 2005,
+        "endYear": 2007
+      },
+      {
+        "clubId": "q131499",
+        "clubName": "Sport Lisboa e Benfica",
+        "lat": 38.752777777,
+        "lng": -9.184722222,
+        "startYear": 2007,
+        "endYear": 2010
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2010,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 2014,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2015,
+        "endYear": 2022
+      },
+      {
+        "clubId": "q1422",
+        "clubName": "Juventus Football Club",
+        "lat": 45.109594,
+        "lng": 7.641247,
+        "startYear": 2022,
+        "endYear": 2023
+      },
+      {
+        "clubId": "q131499",
+        "clubName": "Sport Lisboa e Benfica",
+        "lat": 38.752777777,
+        "lng": -9.184722222,
+        "startYear": 2023,
+        "endYear": 2025
+      },
+      {
+        "clubId": "q318307",
+        "clubName": "Club Atlético Rosario Central",
+        "lat": -32.913997,
+        "lng": -60.674567,
+        "startYear": 2025,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "gareth-bale",
+    "name": "Gareth Bale",
+    "aliases": [
+      "Bale",
+      "Gareth Frank Bale"
+    ],
+    "nationality": "País de Gales",
+    "position": "Atacante",
+    "fame": 0.095,
+    "career": [
+      {
+        "clubId": "q18732",
+        "clubName": "Southampton Football Club",
+        "lat": 50.90583333,
+        "lng": -1.39111111,
+        "startYear": 2006,
+        "endYear": 2007
+      },
+      {
+        "clubId": "q18741",
+        "clubName": "Tottenham Hotspur Football Club",
+        "lat": 51.604444444,
+        "lng": -0.066388888,
+        "startYear": 2007,
+        "endYear": 2013
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2013,
+        "endYear": 2020
+      },
+      {
+        "clubId": "q18741",
+        "clubName": "Tottenham Hotspur Football Club",
+        "lat": 51.604444444,
+        "lng": -0.066388888,
+        "startYear": 2020,
+        "endYear": 2021
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2021,
+        "endYear": 2022
+      },
+      {
+        "clubId": "q18380286",
+        "clubName": "Los Angeles Football Club",
+        "lat": 34.013,
+        "lng": -118.285,
+        "startYear": 2022,
+        "endYear": 2022
+      }
+    ]
+  },
+  {
+    "id": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "aliases": [
+      "Ramos",
+      "Sergio Ramos García"
+    ],
+    "nationality": "Espanha",
+    "position": "Zagueiro",
+    "fame": 0.075,
+    "career": [
+      {
+        "clubId": "q10329",
+        "clubName": "Sevilla Fútbol Club",
+        "lat": 37.383878,
+        "lng": -5.970467,
+        "startYear": 2004,
+        "endYear": 2005
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2005,
+        "endYear": 2021
+      },
+      {
+        "clubId": "q483020",
+        "clubName": "Paris Saint-Germain",
+        "lat": 48.84145,
+        "lng": 2.25305,
+        "startYear": 2021,
+        "endYear": 2023
+      },
+      {
+        "clubId": "q10329",
+        "clubName": "Sevilla Fútbol Club",
+        "lat": 37.383878,
+        "lng": -5.970467,
+        "startYear": 2023,
+        "endYear": 2024
+      },
+      {
+        "clubId": "q768253",
+        "clubName": "Club de Fútbol Monterrey",
+        "lat": 25.670172,
+        "lng": -100.2437,
+        "startYear": 2025,
+        "endYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "kevin-de-bruyne",
+    "name": "Kevin De Bruyne",
+    "aliases": [
+      "De Bruyne",
+      "KDB",
+      "Kevin DeBruyne"
+    ],
+    "nationality": "Bélgica",
+    "position": "Meia",
+    "fame": 0.088,
+    "career": [
+      {
+        "clubId": "q216032",
+        "clubName": "Koninklijke Racing Club Genk",
+        "lat": 51.005,
+        "lng": 5.533333,
+        "startYear": 2008,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q51976",
+        "clubName": "Werder Bremen",
+        "lat": 53.066389,
+        "lng": 8.8375,
+        "startYear": 2012,
+        "endYear": 2013
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2013,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q101859",
+        "clubName": "VfL Wolfsburg",
+        "lat": 52.431944,
+        "lng": 10.803889,
+        "startYear": 2014,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q50602",
+        "clubName": "Manchester City Football Club",
+        "lat": 53.483055555,
+        "lng": -2.200277777,
+        "startYear": 2015,
+        "endYear": 2025
+      },
+      {
+        "clubId": "q2641",
+        "clubName": "Società Sportiva Calcio Napoli",
+        "lat": 40.827967,
+        "lng": 14.193008,
+        "startYear": 2025,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "eden-hazard",
+    "name": "Eden Hazard",
+    "aliases": [
+      "Hazard",
+      "Eden Michael Hazard"
+    ],
+    "nationality": "Bélgica",
+    "position": "Atacante",
+    "fame": 0.088,
+    "career": [
+      {
+        "clubId": "q19516",
+        "clubName": "Lille Olympique Sporting Club Métropole",
+        "lat": 50.611962,
+        "lng": 3.130631,
+        "startYear": 2007,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2012,
+        "endYear": 2019
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2019,
+        "endYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "sergio-aguero",
+    "name": "Sergio Agüero",
+    "aliases": [
+      "Sergio Aguero",
+      "Agüero",
+      "Aguero",
+      "Kun Agüero",
+      "Kun Aguero"
+    ],
+    "nationality": "Argentina",
+    "position": "Atacante",
+    "fame": 0.068,
+    "career": [
+      {
+        "clubId": "q214978",
+        "clubName": "Club Atlético Independiente",
+        "lat": -34.670267,
+        "lng": -58.370969,
+        "startYear": 2003,
+        "endYear": 2006
+      },
+      {
+        "clubId": "q8701",
+        "clubName": "Club Atlético de Madrid",
+        "lat": 40.436111,
+        "lng": -3.599444,
+        "startYear": 2006,
+        "endYear": 2011
+      },
+      {
+        "clubId": "q50602",
+        "clubName": "Manchester City Football Club",
+        "lat": 53.483055555,
+        "lng": -2.200277777,
+        "startYear": 2011,
+        "endYear": 2021
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2021,
+        "endYear": 2021
+      }
+    ]
+  },
+  {
+    "id": "didier-drogba",
+    "name": "Didier Drogba",
+    "aliases": [
+      "Drogba",
+      "Didier Yves Drogba"
+    ],
+    "nationality": "Costa do Marfim",
+    "position": "Atacante",
+    "fame": 0.082,
+    "career": [
+      {
+        "clubId": "q210864",
+        "clubName": "Le Mans Football Club",
+        "lat": 47.95958,
+        "lng": 0.22129,
+        "startYear": 1998,
+        "endYear": 2002
+      },
+      {
+        "clubId": "q459148",
+        "clubName": "En avant Guingamp",
+        "lat": 48.56516,
+        "lng": -3.16552,
+        "startYear": 2002,
+        "endYear": 2003
+      },
+      {
+        "clubId": "q132885",
+        "clubName": "Olympique de Marseille",
+        "lat": 43.269241,
+        "lng": 5.394907,
+        "startYear": 2003,
+        "endYear": 2004
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2004,
+        "endYear": 2012
+      },
+      {
+        "clubId": "q725367",
+        "clubName": "Shanghai Shenhua",
+        "lat": 31.2733,
+        "lng": 121.4762,
+        "startYear": 2012,
+        "endYear": 2013
+      },
+      {
+        "clubId": "q495299",
+        "clubName": "Galatasaray Spor Kulübü",
+        "lat": 41.103388888,
+        "lng": 28.991,
+        "startYear": 2013,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2014,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q167615",
+        "clubName": "CF Montréal",
+        "lat": 45.563055555,
+        "lng": -73.5525,
+        "startYear": 2015,
+        "endYear": 2016
+      },
+      {
+        "clubId": "q111516",
+        "clubName": "Phoenix FC",
+        "lat": 33.488333,
+        "lng": -111.921111,
+        "startYear": 2017,
+        "endYear": 2018
+      }
+    ]
+  },
+  {
+    "id": "samuel-eto-o",
+    "name": "Samuel Eto'o",
+    "aliases": [
+      "Samuel Eto’o",
+      "Eto'o",
+      "Eto’o",
+      "Samuel Eto'o Fils"
+    ],
+    "nationality": "Camarões",
+    "position": "Atacante",
+    "fame": 0.075,
+    "career": [
+      {
+        "clubId": "q856119",
+        "clubName": "Club Deportivo Leganés",
+        "lat": 40.3404,
+        "lng": -3.7607,
+        "startYear": 1997,
+        "endYear": 1998
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 1998,
+        "endYear": 1999
+      },
+      {
+        "clubId": "q8780",
+        "clubName": "Reial Club Deportiu Espanyol de Barcelona",
+        "lat": 41.347861,
+        "lng": 2.075667,
+        "startYear": 1999,
+        "endYear": 1999
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 1999,
+        "endYear": 2000
+      },
+      {
+        "clubId": "q8835",
+        "clubName": "Real Club Deportivo Mallorca",
+        "lat": 39.59,
+        "lng": 2.63,
+        "startYear": 2000,
+        "endYear": 2000
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2000,
+        "endYear": 2000
+      },
+      {
+        "clubId": "q8835",
+        "clubName": "Real Club Deportivo Mallorca",
+        "lat": 39.59,
+        "lng": 2.63,
+        "startYear": 2000,
+        "endYear": 2004
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2004,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q631",
+        "clubName": "Football Club Internazionale Milano",
+        "lat": 45.478055555,
+        "lng": 9.123888888,
+        "startYear": 2009,
+        "endYear": 2011
+      },
+      {
+        "clubId": "q19353",
+        "clubName": "FC Anji Makhachkala",
+        "lat": 42.907901,
+        "lng": 47.618587,
+        "startYear": 2011,
+        "endYear": 2013
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2013,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q5794",
+        "clubName": "Everton Football Club",
+        "lat": 53.425,
+        "lng": -3.002777777,
+        "startYear": 2014,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q1457",
+        "clubName": "Unione Calcio Sampdoria",
+        "lat": 44.416431,
+        "lng": 8.952428,
+        "startYear": 2015,
+        "endYear": 2015
+      },
+      {
+        "clubId": "q43710",
+        "clubName": "Antalyaspor",
+        "lat": 36.893611111,
+        "lng": 30.646666666,
+        "startYear": 2015,
+        "endYear": 2018
+      },
+      {
+        "clubId": "q513840",
+        "clubName": "Konyaspor Kulübü",
+        "lat": 37.9462,
+        "lng": 32.4881,
+        "startYear": 2018,
+        "endYear": 2018
+      },
+      {
+        "clubId": "q1051203",
+        "clubName": "Qatar Sports Club",
+        "lat": 25.317155,
+        "lng": 51.512366,
+        "startYear": 2018,
+        "endYear": 2019
+      }
+    ]
+  },
+  {
+    "id": "gerard-pique",
+    "name": "Gerard Piqué",
+    "aliases": [
+      "Gerard Pique",
+      "Piqué",
+      "Pique",
+      "Gerard Piqué Bernabeu"
+    ],
+    "nationality": "Espanha",
+    "position": "Zagueiro",
+    "fame": 0.082,
+    "career": [
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 2004,
+        "endYear": 2006
+      },
+      {
+        "clubId": "q10308",
+        "clubName": "Real Zaragoza",
+        "lat": 41.636592,
+        "lng": -0.901822,
+        "startYear": 2006,
+        "endYear": 2007
+      },
+      {
+        "clubId": "q18656",
+        "clubName": "Manchester United Football Club",
+        "lat": 53.463055555,
+        "lng": -2.291388888,
+        "startYear": 2007,
+        "endYear": 2008
+      },
+      {
+        "clubId": "q7156",
+        "clubName": "Futbol Club Barcelona",
+        "lat": 41.380833333,
+        "lng": 2.122777777,
+        "startYear": 2008,
+        "endYear": 2022
+      }
+    ]
+  },
+  {
+    "id": "thibaut-courtois",
+    "name": "Thibaut Courtois",
+    "aliases": [
+      "Courtois",
+      "Thibaut Nicolas Marc Courtois"
+    ],
+    "nationality": "Bélgica",
+    "position": "Goleiro",
+    "fame": 0.054,
+    "career": [
+      {
+        "clubId": "q216032",
+        "clubName": "Koninklijke Racing Club Genk",
+        "lat": 51.005,
+        "lng": 5.533333,
+        "startYear": 2009,
+        "endYear": 2011
+      },
+      {
+        "clubId": "q8701",
+        "clubName": "Club Atlético de Madrid",
+        "lat": 40.436111,
+        "lng": -3.599444,
+        "startYear": 2011,
+        "endYear": 2014
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2014,
+        "endYear": 2018
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2018,
+        "endYear": null
+      }
+    ]
+  },
+  {
+    "id": "arjen-robben",
+    "name": "Arjen Robben",
+    "aliases": [
+      "Robben"
+    ],
+    "nationality": "Países Baixos",
+    "position": "Atacante",
+    "fame": 0.088,
+    "career": [
+      {
+        "clubId": "q24711",
+        "clubName": "FC Groningen",
+        "lat": 53.206111111,
+        "lng": 6.591388888,
+        "startYear": 1996,
+        "endYear": 2002
+      },
+      {
+        "clubId": "q11938",
+        "clubName": "PSV Eindhoven",
+        "lat": 51.4417,
+        "lng": 5.4674,
+        "startYear": 2002,
+        "endYear": 2004
+      },
+      {
+        "clubId": "q9616",
+        "clubName": "Chelsea Football Club",
+        "lat": 51.481666666,
+        "lng": -0.191111111,
+        "startYear": 2004,
+        "endYear": 2007
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2007,
+        "endYear": 2009
+      },
+      {
+        "clubId": "q15789",
+        "clubName": "Bayern de Munique",
+        "lat": 48.218775,
+        "lng": 11.624752777,
+        "startYear": 2009,
+        "endYear": 2019
+      },
+      {
+        "clubId": "q24711",
+        "clubName": "FC Groningen",
+        "lat": 53.206111111,
+        "lng": 6.591388888,
+        "startYear": 2020,
+        "endYear": 2021
+      }
+    ]
+  },
+  {
+    "id": "marcelo-vieira",
+    "name": "Marcelo Vieira",
+    "aliases": [
+      "Marcelo",
+      "Marcelo Vieira da Silva Júnior",
+      "Marcelo Vieira da Silva Junior"
+    ],
+    "nationality": "Brasil",
+    "position": "Lateral",
+    "fame": 0,
+    "career": [
+      {
+        "clubId": "q80987",
+        "clubName": "Fluminense Football Club",
+        "lat": -22.912222222,
+        "lng": -43.230277777,
+        "startYear": 2005,
+        "endYear": 2006
+      },
+      {
+        "clubId": "q8682",
+        "clubName": "Real Madrid Club de Fútbol",
+        "lat": 40.45306,
+        "lng": -3.68835,
+        "startYear": 2007,
+        "endYear": 2022
+      },
+      {
+        "clubId": "q19628",
+        "clubName": "Olympiacos FC",
+        "lat": 37.946169,
+        "lng": 23.664536,
+        "startYear": 2022,
+        "endYear": 2023
+      },
+      {
+        "clubId": "q80987",
+        "clubName": "Fluminense Football Club",
+        "lat": -22.912222222,
+        "lng": -43.230277777,
+        "startYear": 2023,
+        "endYear": 2025
+      }
+    ]
+  }
+]
