@@ -9,7 +9,6 @@ import {
   compareCareers,
 } from "@/lib/game/compare";
 import {
-  getAvailableClues,
   getDebutDecade,
   type AttemptNumber,
 } from "@/lib/game/clues";
@@ -20,6 +19,9 @@ import {
 import {
   getDailySelection,
 } from "@/lib/game/daily";
+import {
+  getDailyAvailableClues,
+} from "@/lib/game/daily-clues";
 import type {
   DailyComparisonStatus,
   DailyGameView,
@@ -288,7 +290,7 @@ function buildDailyGameView(
     );
 
   const availableClues =
-    getAvailableClues(
+    getDailyAvailableClues(
       attempt,
     );
 
