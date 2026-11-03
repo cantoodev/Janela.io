@@ -26,6 +26,9 @@ import {
   AuthenticatedPrimaryNav,
 } from "@/components/navigation/AuthenticatedPrimaryNav";
 import {
+  NotificationBell,
+} from "@/components/notifications/NotificationBell";
+import {
   APP_NAME,
 } from "@/config/app";
 
@@ -38,65 +41,6 @@ type AuthenticatedHeaderClientProps = {
 type IconProps = {
   className?: string;
 };
-
-function CompassIcon({
-  className,
-}: IconProps) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      aria-hidden="true"
-      className={
-        className
-      }
-    >
-      <circle
-        cx="12"
-        cy="12"
-        r="8.25"
-        stroke="currentColor"
-        strokeWidth="1.7"
-      />
-
-      <path
-        d="m14.8 9.2-1.5 4-4 1.5 1.5-4 4-1.5Z"
-        stroke="currentColor"
-        strokeWidth="1.7"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
-function GamepadIcon({
-  className,
-}: IconProps) {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      aria-hidden="true"
-      className={
-        className
-      }
-    >
-      <path
-        d="M7.6 8.7h8.8a4.6 4.6 0 0 1 4.5 5.5l-.5 2.2a2.5 2.5 0 0 1-4.1 1.4l-2-1.7a3.6 3.6 0 0 0-4.6 0l-2 1.7a2.5 2.5 0 0 1-4.1-1.4l-.5-2.2a4.6 4.6 0 0 1 4.5-5.5Z"
-        stroke="currentColor"
-        strokeWidth="1.7"
-        strokeLinejoin="round"
-      />
-
-      <path
-        d="M8.4 11.7v3.2M6.8 13.3H10M15.9 12.1h.01M18.2 14.5h.01"
-        stroke="currentColor"
-        strokeWidth="1.7"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
 
 function MoonIcon({
   className,
@@ -261,58 +205,6 @@ function AccountAvatar({
       }
     </span>
   );
-}
-
-function MobileContextLink({
-  pathname,
-}: {
-  pathname: string;
-}) {
-  const isExplore =
-    pathname ===
-      "/explore" ||
-    pathname.startsWith(
-      "/explore/",
-    );
-
-  const isPlay =
-    pathname ===
-      "/play" ||
-    pathname.startsWith(
-      "/play/",
-    );
-
-  if (
-    isExplore
-  ) {
-    return (
-      <Link
-        href="/play"
-        aria-label="Ir para Jogar"
-        title="Jogar"
-        className="pointer-events-auto grid size-12 place-items-center rounded-2xl border bg-background/95 text-muted-foreground shadow-lg backdrop-blur-xl transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-      >
-        <GamepadIcon className="size-5" />
-      </Link>
-    );
-  }
-
-  if (
-    isPlay
-  ) {
-    return (
-      <Link
-        href="/explore"
-        aria-label="Ir para Explorar"
-        title="Explorar"
-        className="pointer-events-auto grid size-12 place-items-center rounded-2xl border bg-background/95 text-muted-foreground shadow-lg backdrop-blur-xl transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-      >
-        <CompassIcon className="size-5" />
-      </Link>
-    );
-  }
-
-  return null;
 }
 
 type AccountMenuProps = {
@@ -663,6 +555,8 @@ export function AuthenticatedHeaderClient({
               Ranking global
             </Link>
 
+            <NotificationBell />
+
             <button
               type="button"
               onClick={
@@ -690,8 +584,8 @@ export function AuthenticatedHeaderClient({
         </div>
       </header>
 
-      <header className="pointer-events-none fixed inset-x-0 top-0 z-50 flex items-start justify-between p-3 md:hidden">
-        <div className="flex items-center gap-2">
+      <header className="pointer-events-none fixed inset-x-0 top-0 z-50 p-2.5 md:hidden">
+        <div className="pointer-events-auto mx-auto flex h-12 w-full items-center gap-1 rounded-2xl border bg-background/95 px-2 shadow-lg backdrop-blur-xl">
           <Link
             href="/play"
             aria-label={
@@ -700,23 +594,15 @@ export function AuthenticatedHeaderClient({
             title={
               APP_NAME
             }
-            className="pointer-events-auto flex h-12 items-center rounded-2xl border bg-background/95 px-3 shadow-lg backdrop-blur-xl transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="flex min-w-0 flex-1 items-center rounded-xl px-1.5 py-1 transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             <BrandLogo
-              className="h-7 w-24"
+              className="h-6 w-20 shrink-0"
               priority
             />
           </Link>
 
-          <MobileContextLink
-            pathname={
-              pathname
-            }
-          />
-        </div>
-
-        <div className="pointer-events-auto flex h-12 items-center gap-1 rounded-2xl border bg-background/95 px-1.5 shadow-lg backdrop-blur-xl">
-          <span className="px-2 text-xs font-bold">
+          <span className="shrink-0 rounded-full border bg-background px-2 py-1 text-[11px] font-bold">
             #
             {
               challengeNumber
@@ -734,12 +620,14 @@ export function AuthenticatedHeaderClient({
             }
             className={
               rankingActive
-                ? "grid size-9 place-items-center rounded-xl bg-muted text-foreground"
-                : "grid size-9 place-items-center rounded-xl text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+                ? "grid size-8 shrink-0 place-items-center rounded-xl bg-muted text-foreground"
+                : "grid size-8 shrink-0 place-items-center rounded-xl text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             }
           >
             <TrophyIcon className="size-4" />
           </Link>
+
+          <NotificationBell compact />
 
           <button
             type="button"
@@ -748,7 +636,7 @@ export function AuthenticatedHeaderClient({
             }
             aria-label="Alternar tema"
             title="Alternar tema"
-            className="grid size-9 place-items-center rounded-xl text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            className="grid size-8 shrink-0 place-items-center rounded-xl text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             <ThemeIcons />
           </button>
