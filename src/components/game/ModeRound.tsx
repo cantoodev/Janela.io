@@ -8,17 +8,20 @@ import {
 
 import { ClueList } from "@/components/game/ClueList";
 import { GameModeTabs } from "@/components/game/GameModeTabs";
+import { GameFeedback } from "@/components/game/GameFeedback";
 import { GuessHistory } from "@/components/game/GuessHistory";
 import { GuessInput } from "@/components/game/GuessInput";
 import { RouteMapClient } from "@/components/map/RouteMapClient";
 import { Button } from "@/components/ui/button";
 import {
+  type AttemptNumber,
+} from "@/lib/game/clues";
+import {
   MAX_ATTEMPTS,
 } from "@/lib/game/constants";
 import {
-  getAvailableClues,
-  type AttemptNumber,
-} from "@/lib/game/clues";
+  getDailyAvailableClues,
+} from "@/lib/game/daily-clues";
 import type {
   GameMode,
 } from "@/lib/game/modes";
@@ -130,8 +133,18 @@ export function ModeRound({
     );
 
   const availableClues =
-    getAvailableClues(
+    getDailyAvailableClues(
       attempt,
+    );
+
+  const hasClubs =
+    availableClues.includes(
+      "clubs",
+    );
+
+  const hasYears =
+    availableClues.includes(
+      "years",
     );
 
   const availablePlayers =
@@ -144,15 +157,31 @@ export function ModeRound({
 
   const routePoints =
     targetPlayer.career.map(
-      (stop) => ({
-        lat: stop.lat,
-        lng: stop.lng,
-        clubName:
-          stop.clubName,
-        startYear:
-          stop.startYear,
-        endYear:
-          stop.endYear,
+      (
+        stop,
+        index,
+      ) => ({
+        lat:
+          stop.lat,
+        lng:
+          stop.lng,
+        ...(index === 0 ||
+        hasClubs
+          ? {
+              clubName:
+                stop.clubName,
+              crest:
+                stop.crest,
+            }
+          : {}),
+        ...(hasYears
+          ? {
+              startYear:
+                stop.startYear,
+              endYear:
+                stop.endYear,
+            }
+          : {}),
       }),
     );
 
@@ -383,6 +412,30 @@ export function ModeRound({
                     /{MAX_ATTEMPTS}
                   </p>
                 </div>
+              </div>
+
+              <div className="mt-4">
+                <GameFeedback
+                  mode={
+                    activeMode
+                  }
+                  playerId={
+                    targetPlayer.id
+                  }
+                  playerName={
+                    targetPlayer.name
+                  }
+                  won={
+                    status ===
+                    "won"
+                  }
+                  score={
+                    score
+                  }
+                  attemptsUsed={
+                    guesses.length
+                  }
+                />
               </div>
 
               {resultAction !==

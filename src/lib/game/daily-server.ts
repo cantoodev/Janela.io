@@ -374,15 +374,21 @@ function buildDailyGameView(
     },
     routePoints:
       targetPlayer.career.map(
-        (stop) => ({
+        (
+          stop,
+          index,
+        ) => ({
           lat:
             stop.lat,
           lng:
             stop.lng,
-          ...(hasClubs
+          ...(index === 0 ||
+          hasClubs
             ? {
                 clubName:
                   stop.clubName,
+                crest:
+                  stop.crest,
               }
             : {}),
           ...(hasYears

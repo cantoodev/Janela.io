@@ -201,6 +201,8 @@ export function SurvivalBoard({
         roundScore,
         totalScore:
           result.totalScore,
+        dailyScore:
+          result.dailyScore,
         livesRemaining:
           result.livesRemaining,
         runCompleted:
@@ -239,6 +241,8 @@ export function SurvivalBoard({
         roundScore: 0,
         totalScore:
           result.totalScore,
+        dailyScore:
+          result.dailyScore,
         livesRemaining:
           result.livesRemaining,
         runCompleted:
@@ -386,7 +390,7 @@ export function SurvivalBoard({
               : "default",
         },
         {
-          label: `${progress.totalScore} pts`,
+          label: `Hoje: ${progress.dailyScore} pts`,
           tone:
             "success",
         },
@@ -419,7 +423,12 @@ export function SurvivalBoard({
                 {
                   progress.totalScore
                 }{" "}
-                pontos.
+                pontos nesta sequência.
+                Hoje você soma{" "}
+                {
+                  progress.dailyScore
+                }{" "}
+                pontos no Survival.
               </p>
             </div>
           )}

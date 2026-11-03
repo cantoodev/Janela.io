@@ -4,7 +4,6 @@ import {
   useMemo,
   useState,
 } from "react";
-import Fuse from "fuse.js";
 
 import {
   Command,
@@ -15,6 +14,9 @@ import {
 import {
   getPlayerPhotoUrl,
 } from "@/lib/game/player-photos";
+import {
+  createPlayerSearch,
+} from "@/lib/game/player-search";
 import type {
   GuessPlayer,
 } from "@/lib/game/daily-game";
@@ -31,7 +33,7 @@ const MIN_QUERY_LENGTH =
   2;
 
 const MAX_RESULTS =
-  8;
+  10;
 
 function PlayerAvatar({
   player,
@@ -82,29 +84,11 @@ export function GuessInput({
   ] =
     useState("");
 
-  const fuse =
+  const playerSearch =
     useMemo(
       () =>
-        new Fuse(
+        createPlayerSearch(
           players,
-          {
-            keys: [
-              {
-                name: "name",
-                weight: 2,
-              },
-              {
-                name: "aliases",
-                weight: 1,
-              },
-            ],
-            threshold:
-              0.35,
-            ignoreLocation:
-              true,
-            minMatchCharLength:
-              2,
-          },
         ),
       [
         players,
@@ -131,22 +115,14 @@ export function GuessInput({
           return [];
         }
 
-        return fuse
-          .search(
-            normalizedQuery,
-            {
-              limit:
-                MAX_RESULTS,
-            },
-          )
-          .map(
-            (result) =>
-              result.item,
-          );
+        return playerSearch.search(
+          normalizedQuery,
+          MAX_RESULTS,
+        );
       },
       [
-        fuse,
         normalizedQuery,
+        playerSearch,
       ],
     );
 
@@ -208,7 +184,7 @@ export function GuessInput({
           onValueChange={
             handleQueryChange
           }
-          placeholder="Digite o nome do jogador..."
+          placeholder="Digite nome, sobrenome ou apelido..."
           autoComplete="off"
           className="h-12 text-base transition-colors duration-200 motion-reduce:transition-none"
         />

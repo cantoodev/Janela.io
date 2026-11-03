@@ -109,6 +109,12 @@ const existingGuessSchema =
       z.string().min(1),
   });
 
+const dailyScoreSchema =
+  z
+    .number()
+    .int()
+    .nonnegative();
+
 type CasualRun =
   z.infer<
     typeof runSchema
@@ -129,6 +135,7 @@ export type QuickProgress = {
     | "won"
     | "lost";
   score: number;
+  dailyScore: number;
 };
 
 export type SurvivalProgress = {
@@ -143,6 +150,7 @@ export type SurvivalProgress = {
     | "lost";
   roundScore: number;
   totalScore: number;
+  dailyScore: number;
   livesRemaining: number;
   runCompleted: boolean;
 };
@@ -175,6 +183,38 @@ async function getUserId():
   }
 
   return user.id;
+}
+
+async function getCasualDailyScore(
+  mode: CasualMode,
+): Promise<number> {
+  const supabase =
+    createClient();
+
+  const {
+    data,
+    error,
+  } =
+    await supabase.rpc(
+      "get_my_casual_daily_score",
+      {
+        p_mode:
+          mode,
+      },
+    );
+
+  if (error !== null) {
+    throw new Error(
+      "Não foi possível carregar a pontuação de hoje.",
+      {
+        cause: error,
+      },
+    );
+  }
+
+  return dailyScoreSchema.parse(
+    data,
+  );
 }
 
 async function findLatestPlayingRun(
@@ -781,6 +821,19 @@ async function buildQuickProgress(
   run: CasualRun,
   round: CasualRound,
 ): Promise<QuickProgress> {
+  const [
+    guesses,
+    dailyScore,
+  ] =
+    await Promise.all([
+      loadGuesses(
+        round.id,
+      ),
+      getCasualDailyScore(
+        "quick",
+      ),
+    ]);
+
   return {
     runId:
       run.id,
@@ -788,14 +841,12 @@ async function buildQuickProgress(
       round.id,
     targetPlayerId:
       round.target_player_id,
-    guesses:
-      await loadGuesses(
-        round.id,
-      ),
+    guesses,
     status:
       round.status,
     score:
       round.score,
+    dailyScore,
   };
 }
 
@@ -929,7 +980,9 @@ export async function completeQuickProgress({
   won: boolean;
   attemptsUsed: number;
   score: number;
-}): Promise<void> {
+}): Promise<{
+  dailyScore: number;
+}> {
   const userId =
     await getUserId();
 
@@ -1015,6 +1068,13 @@ export async function completeQuickProgress({
       "quick",
     );
   }
+
+  return {
+    dailyScore:
+      await getCasualDailyScore(
+        "quick",
+      ),
+  };
 }
 
 async function buildSurvivalProgress(
@@ -1030,6 +1090,19 @@ async function buildSurvivalProgress(
     );
   }
 
+  const [
+    guesses,
+    dailyScore,
+  ] =
+    await Promise.all([
+      loadGuesses(
+        round.id,
+      ),
+      getCasualDailyScore(
+        "survival",
+      ),
+    ]);
+
   return {
     runId:
       run.id,
@@ -1039,16 +1112,14 @@ async function buildSurvivalProgress(
       round.round_number,
     targetPlayerId:
       round.target_player_id,
-    guesses:
-      await loadGuesses(
-        round.id,
-      ),
+    guesses,
     status:
       round.status,
     roundScore:
       round.score,
     totalScore:
       run.score,
+    dailyScore,
     livesRemaining:
       run.lives_remaining,
     runCompleted:
@@ -1158,6 +1229,7 @@ export async function completeSurvivalRound({
 }): Promise<{
   livesRemaining: number;
   totalScore: number;
+  dailyScore: number;
   runCompleted: boolean;
 }> {
   const userId =
@@ -1292,6 +1364,10 @@ export async function completeSurvivalRound({
   return {
     livesRemaining,
     totalScore,
+    dailyScore:
+      await getCasualDailyScore(
+        "survival",
+      ),
     runCompleted,
   };
 }

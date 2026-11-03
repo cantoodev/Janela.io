@@ -72,6 +72,7 @@ export type RoutePoint = {
   lat: number;
   lng: number;
   clubName?: string;
+  crest?: string;
   startYear?: number;
   endYear?: number | null;
 };
@@ -116,6 +117,10 @@ type MarkerRecord = {
     HTMLButtonElement;
   connector:
     HTMLSpanElement;
+  startClubCard:
+    HTMLDivElement | null;
+  collisionRadius:
+    number;
   index:
     number;
   offsetX:
@@ -644,9 +649,9 @@ function fitRoute(
         isMobile
           ? {
               top: 104,
-              right: 44,
+              right: 112,
               bottom: 334,
-              left: 44,
+              left: 112,
             }
           : {
               top: 120,
@@ -1042,6 +1047,7 @@ function stylePopup(
 
 function createMarkerRecord({
   map,
+  point,
   index,
   total,
   reducedMotion,
@@ -1049,6 +1055,8 @@ function createMarkerRecord({
 }: {
   map:
     maplibregl.Map;
+  point:
+    RoutePoint;
   index:
     number;
   total:
@@ -1149,6 +1157,224 @@ function createMarkerRecord({
       ? "none"
       : "transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1), opacity 180ms ease-out";
 
+  holder.style.overflow =
+    "visible";
+
+  const startClubName =
+    index === 0
+      ? point.clubName ??
+        null
+      : null;
+
+  const startClubCrest =
+    index === 0
+      ? point.crest ??
+        null
+      : null;
+
+  const startClubCard =
+    startClubName !==
+    null
+      ? document.createElement(
+          "div",
+        )
+      : null;
+
+  if (
+    startClubCard !==
+    null &&
+    startClubName !==
+      null
+  ) {
+    startClubCard.title =
+      startClubName;
+
+    startClubCard.style.position =
+      "absolute";
+
+    startClubCard.style.left =
+      "50%";
+
+    startClubCard.style.top =
+      "-14px";
+
+    startClubCard.style.display =
+      "flex";
+
+    startClubCard.style.flexDirection =
+      "column";
+
+    startClubCard.style.gap =
+      "7px";
+
+    startClubCard.style.minWidth =
+      "168px";
+
+    startClubCard.style.maxWidth =
+      "220px";
+
+    startClubCard.style.padding =
+      "10px 12px";
+
+    startClubCard.style.borderRadius =
+      "14px";
+
+    startClubCard.style.fontFamily =
+      "inherit";
+
+    startClubCard.style.lineHeight =
+      "1.1";
+
+    startClubCard.style.whiteSpace =
+      "normal";
+
+    startClubCard.style.overflowWrap =
+      "anywhere";
+
+    startClubCard.style.transform =
+      "translate(-50%, -100%)";
+
+    startClubCard.style.pointerEvents =
+      "none";
+
+    startClubCard.style.zIndex =
+      "1";
+
+    const headerRow =
+      document.createElement(
+        "div",
+      );
+
+    headerRow.style.display =
+      "flex";
+
+    headerRow.style.alignItems =
+      "center";
+
+    headerRow.style.justifyContent =
+      "space-between";
+
+    headerRow.style.gap =
+      "10px";
+
+    const headerText =
+      document.createElement(
+        "span",
+      );
+
+    headerText.textContent =
+      "Primeiro clube";
+
+    headerText.style.fontSize =
+      "11px";
+
+    headerText.style.fontWeight =
+      "800";
+
+    headerText.style.textTransform =
+      "uppercase";
+
+    headerText.style.letterSpacing =
+      "0.08em";
+
+    headerText.style.opacity =
+      "0.78";
+
+    headerText.style.flex =
+      "1";
+
+    headerRow.append(
+      headerText,
+    );
+
+    if (
+      startClubCrest !==
+      null
+    ) {
+      const crestBox =
+        document.createElement(
+          "div",
+        );
+
+      crestBox.style.display =
+        "grid";
+
+      crestBox.style.placeItems =
+        "center";
+
+      crestBox.style.width =
+        "28px";
+
+      crestBox.style.height =
+        "28px";
+
+      crestBox.style.borderRadius =
+        "9999px";
+
+      crestBox.style.overflow =
+        "hidden";
+
+      crestBox.style.flexShrink =
+        "0";
+
+      const crestImage =
+        document.createElement(
+          "img",
+        );
+
+      crestImage.src =
+        startClubCrest;
+
+      crestImage.alt =
+        "";
+
+      crestImage.width =
+        24;
+
+      crestImage.height =
+        24;
+
+      crestImage.style.width =
+        "24px";
+
+      crestImage.style.height =
+        "24px";
+
+      crestImage.style.objectFit =
+        "contain";
+
+      crestBox.append(
+        crestImage,
+      );
+
+      headerRow.append(
+        crestBox,
+      );
+    }
+
+    const clubName =
+      document.createElement(
+        "div",
+      );
+
+    clubName.textContent =
+      startClubName;
+
+    clubName.style.fontSize =
+      "13px";
+
+    clubName.style.fontWeight =
+      "800";
+
+    clubName.style.lineHeight =
+      "1.2";
+
+    startClubCard.append(
+      headerRow,
+      clubName,
+    );
+  }
+
   const badge =
     document.createElement(
       "button",
@@ -1162,13 +1388,20 @@ function createMarkerRecord({
       index + 1,
     );
 
+  const markerLabel =
+    index === 0 &&
+    point.clubName !==
+      undefined
+      ? `Parada 1 de ${total}: ${point.clubName}`
+      : `Parada ${index + 1} de ${total}`;
+
   badge.setAttribute(
     "aria-label",
-    `Parada ${index + 1} de ${total}`,
+    markerLabel,
   );
 
   badge.title =
-    `Parada ${index + 1}`;
+    markerLabel;
 
   badge.style.width =
     "100%";
@@ -1281,6 +1514,15 @@ function createMarkerRecord({
     handleClick,
   );
 
+  if (
+    startClubCard !==
+    null
+  ) {
+    holder.append(
+      startClubCard,
+    );
+  }
+
   holder.append(
     badge,
   );
@@ -1310,6 +1552,25 @@ function createMarkerRecord({
     holder,
     badge,
     connector,
+    startClubCard,
+    collisionRadius:
+      startClubCard ===
+      null
+        ? MARKER_MIN_DISTANCE /
+          2
+        : Math.min(
+            132,
+            Math.max(
+              88,
+              (
+                startClubName
+                  ?.length ??
+                0
+              ) *
+                4.1 +
+                44,
+            ),
+          ),
     index,
     offsetX:
       0,
@@ -1362,6 +1623,62 @@ function styleMarker(
     isDark
       ? "rgba(226, 232, 240, 0.46)"
       : "rgba(15, 23, 42, 0.30)";
+
+  if (
+    record.startClubCard !==
+    null
+  ) {
+    record.startClubCard.style.background =
+      isDark
+        ? "rgba(15, 23, 42, 0.96)"
+        : "rgba(255, 255, 255, 0.98)";
+
+    record.startClubCard.style.color =
+      isDark
+        ? "#f8fafc"
+        : "#0f172a";
+
+    record.startClubCard.style.border =
+      isDark
+        ? "1px solid rgba(203, 213, 225, 0.24)"
+        : "1px solid rgba(15, 23, 42, 0.12)";
+
+    record.startClubCard.style.boxShadow =
+      isDark
+        ? "0 12px 28px rgba(0, 0, 0, 0.34)"
+        : "0 12px 28px rgba(15, 23, 42, 0.14)";
+
+    const [
+      headerRow,
+    ] =
+      Array.from(
+        record.startClubCard
+          .children,
+      );
+
+    if (
+      headerRow instanceof
+      HTMLDivElement
+    ) {
+      const crestBox =
+        headerRow.lastElementChild;
+
+      if (
+        crestBox instanceof
+        HTMLDivElement
+      ) {
+        crestBox.style.background =
+          isDark
+            ? "rgba(255, 255, 255, 0.08)"
+            : "rgba(15, 23, 42, 0.05)";
+
+        crestBox.style.border =
+          isDark
+            ? "1px solid rgba(203, 213, 225, 0.18)"
+            : "1px solid rgba(15, 23, 42, 0.08)";
+      }
+    }
+  }
 }
 
 function applyMarkerTheme(
@@ -1543,6 +1860,8 @@ function reflowMarkerOffsets(
         number;
       y:
         number;
+      radius:
+        number;
     }[] = [];
 
   for (
@@ -1593,7 +1912,8 @@ function reflowMarkerOffsets(
               candidateY -
                 position.y,
             ) <
-            MARKER_MIN_DISTANCE,
+            record.collisionRadius +
+              position.radius,
         );
 
       if (
@@ -1666,6 +1986,8 @@ function reflowMarkerOffsets(
       y:
         base.y +
         selectedY,
+      radius:
+        record.collisionRadius,
     });
 
     renderMarkerPosition(
@@ -1811,6 +2133,7 @@ function rebuildMarkers({
     const record =
       createMarkerRecord({
         map,
+        point,
         index,
         total:
           points.length,

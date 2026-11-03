@@ -342,20 +342,21 @@ export function QuickBoard({
           streak: 1,
         });
 
-      await completeQuickProgress(
-        {
-          runId:
-            progress.runId,
-          roundId:
-            progress.roundId,
-          targetPlayerId:
-            targetPlayer.id,
-          won: true,
-          attemptsUsed:
-            attemptNumber,
-          score,
-        },
-      );
+      const result =
+        await completeQuickProgress(
+          {
+            runId:
+              progress.runId,
+            roundId:
+              progress.roundId,
+            targetPlayerId:
+              targetPlayer.id,
+            won: true,
+            attemptsUsed:
+              attemptNumber,
+            score,
+          },
+        );
 
       setProgress({
         ...progress,
@@ -364,6 +365,8 @@ export function QuickBoard({
         status:
           "won",
         score,
+        dailyScore:
+          result.dailyScore,
       });
 
       return;
@@ -373,20 +376,21 @@ export function QuickBoard({
       attemptNumber >=
       MAX_ATTEMPTS
     ) {
-      await completeQuickProgress(
-        {
-          runId:
-            progress.runId,
-          roundId:
-            progress.roundId,
-          targetPlayerId:
-            targetPlayer.id,
-          won: false,
-          attemptsUsed:
-            attemptNumber,
-          score: 0,
-        },
-      );
+      const result =
+        await completeQuickProgress(
+          {
+            runId:
+              progress.runId,
+            roundId:
+              progress.roundId,
+            targetPlayerId:
+              targetPlayer.id,
+            won: false,
+            attemptsUsed:
+              attemptNumber,
+            score: 0,
+          },
+        );
 
       setProgress({
         ...progress,
@@ -395,6 +399,8 @@ export function QuickBoard({
         status:
           "lost",
         score: 0,
+        dailyScore:
+          result.dailyScore,
       });
 
       return;
@@ -583,6 +589,12 @@ export function QuickBoard({
         {
           label:
             selectedPoolOption.label,
+          tone:
+            "success",
+        },
+        {
+          label:
+            `Hoje: ${progress.dailyScore} pts`,
           tone:
             "success",
         },
