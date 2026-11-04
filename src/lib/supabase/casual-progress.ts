@@ -6,6 +6,11 @@ import {
   SURVIVAL_STARTING_LIVES,
 } from "@/lib/game/constants";
 import {
+  filterPlayersByDifficulty,
+  GAME_DIFFICULTIES,
+  type GameDifficulty,
+} from "@/lib/game/difficulty";
+import {
   getModePlayerIndex,
 } from "@/lib/game/mode-selection";
 import type {
@@ -26,6 +31,12 @@ const runSchema =
       "quick",
       "survival",
     ]),
+    difficulty:
+      z
+        .enum(
+          GAME_DIFFICULTIES,
+        )
+        .nullable(),
     status: z.enum([
       "playing",
       "completed",
@@ -109,12 +120,6 @@ const existingGuessSchema =
       z.string().min(1),
   });
 
-const dailyScoreSchema =
-  z
-    .number()
-    .int()
-    .nonnegative();
-
 type CasualRun =
   z.infer<
     typeof runSchema
@@ -129,13 +134,13 @@ export type QuickProgress = {
   runId: string;
   roundId: string;
   targetPlayerId: string;
+  difficulty: GameDifficulty;
   guesses: string[];
   status:
     | "playing"
     | "won"
     | "lost";
   score: number;
-  dailyScore: number;
 };
 
 export type SurvivalProgress = {
@@ -143,6 +148,7 @@ export type SurvivalProgress = {
   roundId: string;
   roundNumber: number;
   targetPlayerId: string;
+  difficulty: GameDifficulty;
   guesses: string[];
   status:
     | "playing"
@@ -150,7 +156,6 @@ export type SurvivalProgress = {
     | "lost";
   roundScore: number;
   totalScore: number;
-  dailyScore: number;
   livesRemaining: number;
   runCompleted: boolean;
 };
@@ -185,56 +190,24 @@ async function getUserId():
   return user.id;
 }
 
-async function getCasualDailyScore(
-  mode: CasualMode,
-): Promise<number> {
-  const supabase =
-    createClient();
-
-  const {
-    data,
-    error,
-  } =
-    await supabase.rpc(
-      "get_my_casual_daily_score",
-      {
-        p_mode:
-          mode,
-      },
-    );
-
-  if (error !== null) {
-    throw new Error(
-      "Não foi possível carregar a pontuação de hoje.",
-      {
-        cause: error,
-      },
-    );
-  }
-
-  return dailyScoreSchema.parse(
-    data,
-  );
-}
-
 async function findLatestPlayingRun(
   userId: string,
   mode: CasualMode,
+  difficulty:
+    GameDifficulty | null,
 ): Promise<CasualRun | null> {
   const supabase =
     createClient();
 
-  const {
-    data,
-    error,
-  } =
-    await supabase
+  let query =
+    supabase
       .from("game_runs")
       .select(
         [
           "id",
           "user_id",
           "mode",
+          "difficulty",
           "status",
           "lives_remaining",
           "score",
@@ -253,7 +226,24 @@ async function findLatestPlayingRun(
       .eq(
         "status",
         "playing",
-      )
+      );
+
+  if (
+    difficulty !==
+    null
+  ) {
+    query =
+      query.eq(
+        "difficulty",
+        difficulty,
+      );
+  }
+
+  const {
+    data,
+    error,
+  } =
+    await query
       .order(
         "started_at",
         {
@@ -299,6 +289,7 @@ async function findRun(
           "id",
           "user_id",
           "mode",
+          "difficulty",
           "status",
           "lives_remaining",
           "score",
@@ -333,6 +324,8 @@ async function findRun(
 async function createRun(
   userId: string,
   mode: CasualMode,
+  difficulty:
+    GameDifficulty,
 ): Promise<CasualRun> {
   const supabase =
     createClient();
@@ -347,6 +340,7 @@ async function createRun(
         user_id:
           userId,
         mode,
+        difficulty,
         status:
           "playing",
         lives_remaining:
@@ -361,6 +355,7 @@ async function createRun(
           "id",
           "user_id",
           "mode",
+          "difficulty",
           "status",
           "lives_remaining",
           "score",
@@ -821,18 +816,14 @@ async function buildQuickProgress(
   run: CasualRun,
   round: CasualRound,
 ): Promise<QuickProgress> {
-  const [
-    guesses,
-    dailyScore,
-  ] =
-    await Promise.all([
-      loadGuesses(
-        round.id,
-      ),
-      getCasualDailyScore(
-        "quick",
-      ),
-    ]);
+  if (
+    run.difficulty ===
+    null
+  ) {
+    throw new Error(
+      "Partida rápida sem dificuldade configurada.",
+    );
+  }
 
   return {
     runId:
@@ -841,12 +832,16 @@ async function buildQuickProgress(
       round.id,
     targetPlayerId:
       round.target_player_id,
-    guesses,
+    difficulty:
+      run.difficulty,
+    guesses:
+      await loadGuesses(
+        round.id,
+      ),
     status:
       round.status,
     score:
       round.score,
-    dailyScore,
   };
 }
 
@@ -854,11 +849,14 @@ async function createQuickProgressForUser(
   userId: string,
   players:
     readonly Player[],
+  difficulty:
+    GameDifficulty,
 ): Promise<QuickProgress> {
   const run =
     await createRun(
       userId,
       "quick",
+      difficulty,
     );
 
   const round =
@@ -877,6 +875,8 @@ async function createQuickProgressForUser(
 export async function createQuickProgress(
   players:
     readonly Player[],
+  difficulty:
+    GameDifficulty,
 ): Promise<QuickProgress> {
   const userId =
     await getUserId();
@@ -884,12 +884,15 @@ export async function createQuickProgress(
   return createQuickProgressForUser(
     userId,
     players,
+    difficulty,
   );
 }
 
 export async function ensureQuickProgress(
   players:
     readonly Player[],
+  difficulty:
+    GameDifficulty,
 ): Promise<QuickProgress> {
   const userId =
     await getUserId();
@@ -898,12 +901,14 @@ export async function ensureQuickProgress(
     await findLatestPlayingRun(
       userId,
       "quick",
+      difficulty,
     );
 
   if (run === null) {
     return createQuickProgressForUser(
       userId,
       players,
+      difficulty,
     );
   }
 
@@ -957,6 +962,7 @@ export async function ensureQuickProgress(
     return createQuickProgressForUser(
       userId,
       players,
+      difficulty,
     );
   }
 
@@ -980,9 +986,7 @@ export async function completeQuickProgress({
   won: boolean;
   attemptsUsed: number;
   score: number;
-}): Promise<{
-  dailyScore: number;
-}> {
+}): Promise<void> {
   const userId =
     await getUserId();
 
@@ -1068,13 +1072,6 @@ export async function completeQuickProgress({
       "quick",
     );
   }
-
-  return {
-    dailyScore:
-      await getCasualDailyScore(
-        "quick",
-      ),
-  };
 }
 
 async function buildSurvivalProgress(
@@ -1083,25 +1080,14 @@ async function buildSurvivalProgress(
 ): Promise<SurvivalProgress> {
   if (
     run.lives_remaining ===
+    null ||
+    run.difficulty ===
     null
   ) {
     throw new Error(
-      "Partida Survival sem vidas configuradas.",
+      "Partida Survival sem vidas ou dificuldade configuradas.",
     );
   }
-
-  const [
-    guesses,
-    dailyScore,
-  ] =
-    await Promise.all([
-      loadGuesses(
-        round.id,
-      ),
-      getCasualDailyScore(
-        "survival",
-      ),
-    ]);
 
   return {
     runId:
@@ -1112,14 +1098,18 @@ async function buildSurvivalProgress(
       round.round_number,
     targetPlayerId:
       round.target_player_id,
-    guesses,
+    difficulty:
+      run.difficulty,
+    guesses:
+      await loadGuesses(
+        round.id,
+      ),
     status:
       round.status,
     roundScore:
       round.score,
     totalScore:
       run.score,
-    dailyScore,
     livesRemaining:
       run.lives_remaining,
     runCompleted:
@@ -1132,18 +1122,36 @@ async function createSurvivalProgressForUser(
   userId: string,
   players:
     readonly Player[],
+  difficulty:
+    GameDifficulty,
 ): Promise<SurvivalProgress> {
+  const difficultyPlayers =
+    filterPlayersByDifficulty(
+      players,
+      difficulty,
+    );
+
+  if (
+    difficultyPlayers.length ===
+    0
+  ) {
+    throw new Error(
+      "Não há jogadores disponíveis para essa dificuldade.",
+    );
+  }
+
   const run =
     await createRun(
       userId,
       "survival",
+      difficulty,
     );
 
   const round =
     await createRound(
       run.id,
       1,
-      players,
+      difficultyPlayers,
     );
 
   return buildSurvivalProgress(
@@ -1152,23 +1160,10 @@ async function createSurvivalProgressForUser(
   );
 }
 
-export async function createNewSurvivalProgress(
+export async function loadExistingSurvivalProgress(
   players:
     readonly Player[],
-): Promise<SurvivalProgress> {
-  const userId =
-    await getUserId();
-
-  return createSurvivalProgressForUser(
-    userId,
-    players,
-  );
-}
-
-export async function ensureSurvivalProgress(
-  players:
-    readonly Player[],
-): Promise<SurvivalProgress> {
+): Promise<SurvivalProgress | null> {
   const userId =
     await getUserId();
 
@@ -1176,12 +1171,37 @@ export async function ensureSurvivalProgress(
     await findLatestPlayingRun(
       userId,
       "survival",
+      null,
     );
 
-  if (run === null) {
-    return createSurvivalProgressForUser(
-      userId,
+  if (
+    run ===
+    null
+  ) {
+    return null;
+  }
+
+  if (
+    run.difficulty ===
+    null
+  ) {
+    throw new Error(
+      "Partida Survival sem dificuldade configurada.",
+    );
+  }
+
+  const difficultyPlayers =
+    filterPlayersByDifficulty(
       players,
+      run.difficulty,
+    );
+
+  if (
+    difficultyPlayers.length ===
+    0
+  ) {
+    throw new Error(
+      "Pool da dificuldade da partida está vazio.",
     );
   }
 
@@ -1192,23 +1212,69 @@ export async function ensureSurvivalProgress(
 
   let round =
     rounds[
-      rounds.length - 1
+      rounds.length -
+      1
     ];
 
   if (
-    round === undefined
+    round ===
+    undefined
   ) {
     round =
       await createRound(
         run.id,
         1,
-        players,
+        difficultyPlayers,
       );
   }
 
   return buildSurvivalProgress(
     run,
     round,
+  );
+}
+
+export async function createNewSurvivalProgress(
+  players:
+    readonly Player[],
+  difficulty:
+    GameDifficulty,
+): Promise<SurvivalProgress> {
+  const userId =
+    await getUserId();
+
+  return createSurvivalProgressForUser(
+    userId,
+    players,
+    difficulty,
+  );
+}
+
+export async function ensureSurvivalProgress(
+  players:
+    readonly Player[],
+  difficulty:
+    GameDifficulty,
+): Promise<SurvivalProgress> {
+  const existing =
+    await loadExistingSurvivalProgress(
+      players,
+    );
+
+  if (
+    existing !==
+    null
+  ) {
+    return existing;
+  }
+
+  const userId =
+    await getUserId();
+
+  return createSurvivalProgressForUser(
+    userId,
+    players,
+    difficulty,
   );
 }
 
@@ -1229,7 +1295,6 @@ export async function completeSurvivalRound({
 }): Promise<{
   livesRemaining: number;
   totalScore: number;
-  dailyScore: number;
   runCompleted: boolean;
 }> {
   const userId =
@@ -1364,10 +1429,6 @@ export async function completeSurvivalRound({
   return {
     livesRemaining,
     totalScore,
-    dailyScore:
-      await getCasualDailyScore(
-        "survival",
-      ),
     runCompleted,
   };
 }
@@ -1376,11 +1437,14 @@ export async function startNextSurvivalRound({
   runId,
   roundNumber,
   players,
+  difficulty,
 }: {
   runId: string;
   roundNumber: number;
   players:
     readonly Player[];
+  difficulty:
+    GameDifficulty;
 }): Promise<SurvivalProgress> {
   const run =
     await findRun(
@@ -1392,10 +1456,27 @@ export async function startNextSurvivalRound({
     run.mode !==
       "survival" ||
     run.status !==
-      "playing"
+      "playing" ||
+    run.difficulty !==
+      difficulty
   ) {
     throw new Error(
       "A partida Survival não pode continuar.",
+    );
+  }
+
+  const difficultyPlayers =
+    filterPlayersByDifficulty(
+      players,
+      difficulty,
+    );
+
+  if (
+    difficultyPlayers.length ===
+    0
+  ) {
+    throw new Error(
+      "Pool da dificuldade da partida está vazio.",
     );
   }
 
@@ -1403,7 +1484,7 @@ export async function startNextSurvivalRound({
     await createRound(
       run.id,
       roundNumber,
-      players,
+      difficultyPlayers,
     );
 
   return buildSurvivalProgress(
@@ -1411,3 +1492,4 @@ export async function startNextSurvivalRound({
     round,
   );
 }
+

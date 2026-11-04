@@ -123,7 +123,7 @@ function RankAvatar({
   return (
     <span
       aria-hidden="true"
-      className={`${sizeClass} grid shrink-0 place-items-center rounded-full border bg-foreground font-black text-background shadow-sm`}
+      className={`${sizeClass} grid shrink-0 place-items-center rounded-full border bg-foreground font-semibold text-background shadow-sm`}
     >
       {
         initial
@@ -194,7 +194,7 @@ function PodiumCard({
               {" lugar"}
             </p>
 
-            <h2 className="mt-1 truncate text-xl font-black tracking-[-0.03em]">
+            <h2 className="mt-1 truncate text-xl font-semibold tracking-[-0.03em]">
               {
                 player.row
                   .display_name
@@ -215,7 +215,7 @@ function PodiumCard({
           </div>
         </div>
 
-        <span className="text-3xl font-black tracking-[-0.05em] text-emerald-600 dark:text-emerald-400">
+        <span className="text-3xl font-semibold tracking-[-0.05em] text-emerald-600 dark:text-emerald-400">
           {
             position
           }
@@ -224,7 +224,7 @@ function PodiumCard({
 
       <div className="mt-5 grid grid-cols-3 gap-3 border-t pt-4">
         <div>
-          <p className="text-lg font-black">
+          <p className="text-lg font-semibold">
             {player.row
               .total_score
               .toLocaleString(
@@ -238,7 +238,7 @@ function PodiumCard({
         </div>
 
         <div>
-          <p className="text-lg font-black">
+          <p className="text-lg font-semibold">
             {
               player.row
                 .wins
@@ -251,7 +251,7 @@ function PodiumCard({
         </div>
 
         <div>
-          <p className="text-lg font-black">
+          <p className="text-lg font-semibold">
             {
               player.row
                 .best_score
@@ -434,7 +434,7 @@ export default async function RankingPage() {
               Ranking global mensal
             </p>
 
-            <h1 className="mt-2 text-3xl font-black tracking-[-0.045em] sm:text-4xl">
+            <h1 className="mt-2 text-3xl font-semibold tracking-[-0.045em] sm:text-4xl">
               {
                 month.label
               }
@@ -454,7 +454,7 @@ export default async function RankingPage() {
               Participantes com pontos
             </p>
 
-            <p className="mt-1 text-2xl font-black">
+            <p className="mt-1 text-2xl font-semibold">
               {
                 rankedPlayers.length
               }
@@ -478,11 +478,11 @@ export default async function RankingPage() {
                 />
 
                 <div className="min-w-0">
-                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground">
+                  <p className="text-xs font-regular uppercase tracking-[0.14em] text-muted-foreground">
                     Sua temporada
                   </p>
 
-                  <p className="mt-1 truncate text-lg font-black">
+                  <p className="mt-1 truncate text-lg font-semibold">
                     {
                       myRank.display_name
                     }
@@ -496,7 +496,7 @@ export default async function RankingPage() {
                     Posição
                   </p>
 
-                  <p className="mt-1 text-xl font-black">
+                  <p className="mt-1 text-xl font-semibold">
                     {myRank.position ===
                     null
                       ? "—"
@@ -509,7 +509,7 @@ export default async function RankingPage() {
                     Pontos
                   </p>
 
-                  <p className="mt-1 text-xl font-black">
+                  <p className="mt-1 text-xl font-semibold">
                     {myRank.total_score.toLocaleString(
                       "pt-BR",
                     )}
@@ -521,7 +521,7 @@ export default async function RankingPage() {
                     Vitórias
                   </p>
 
-                  <p className="mt-1 text-xl font-black">
+                  <p className="mt-1 text-xl font-semibold">
                     {
                       myRank.wins
                     }
@@ -533,7 +533,7 @@ export default async function RankingPage() {
                     Aproveitamento
                   </p>
 
-                  <p className="mt-1 text-xl font-black">
+                  <p className="mt-1 text-xl font-semibold">
                     {
                       myWinRate
                     }
@@ -568,7 +568,7 @@ export default async function RankingPage() {
               0 && (
               <section className="mt-5 overflow-hidden rounded-3xl border bg-background shadow-sm">
                 <div className="border-b px-5 py-4 sm:px-6">
-                  <h2 className="text-lg font-black tracking-[-0.025em]">
+                  <h2 className="text-lg font-semibold tracking-[-0.025em]">
                     Classificação completa
                   </h2>
 
@@ -587,7 +587,7 @@ export default async function RankingPage() {
                         }
                         className="grid grid-cols-[44px_minmax(0,1fr)] items-center gap-3 px-4 py-3 sm:grid-cols-[56px_minmax(0,1fr)_110px_88px_88px] sm:px-6"
                       >
-                        <span className="text-center text-sm font-black text-muted-foreground">
+                        <span className="text-center text-sm font-semibold text-muted-foreground">
                           #
                           {
                             player.row
@@ -640,7 +640,7 @@ export default async function RankingPage() {
                         </div>
 
                         <div className="hidden text-right sm:block">
-                          <p className="text-sm font-black">
+                          <p className="text-sm font-semibold">
                             {player.row
                               .total_score
                               .toLocaleString(
@@ -684,7 +684,7 @@ export default async function RankingPage() {
           </>
         ) : (
           <section className="mt-5 rounded-3xl border bg-background p-8 text-center shadow-sm">
-            <p className="text-lg font-black">
+            <p className="text-lg font-semibold">
               O ranking deste mês ainda está vazio.
             </p>
 

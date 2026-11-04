@@ -239,7 +239,7 @@ export default async function ProfilePage() {
     );
 
   return (
-    <main className="min-h-dvh bg-muted/20 pb-28 pt-24 text-foreground md:pb-10 md:pt-24">
+    <main className="min-h-dvh bg-muted/10 pb-28 pt-24 text-foreground md:pb-12 md:pt-24">
       <AuthenticatedHeader
         nickname={
           nickname
@@ -251,15 +251,19 @@ export default async function ProfilePage() {
       />
 
       <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
-        <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground">
+            <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-muted-foreground">
               Conta
             </p>
 
-            <h2 className="mt-1 text-2xl font-black tracking-[-0.035em]">
+            <h2 className="mt-1.5 text-2xl font-semibold tracking-[-0.025em]">
               Perfil do jogador
             </h2>
+
+            <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+              Gerencie suas informações e acompanhe seu desempenho mensal.
+            </p>
           </div>
         </div>
 
@@ -284,21 +288,21 @@ export default async function ProfilePage() {
           }
         />
 
-        <section className="mt-5 rounded-3xl border bg-background p-5 shadow-sm sm:p-6">
-          <div className="flex flex-wrap items-end justify-between gap-3">
+        <section className="mt-5 rounded-[1.75rem] border bg-background p-5 shadow-sm sm:p-6">
+          <div className="flex flex-wrap items-end justify-between gap-3 border-b pb-5">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-600 dark:text-emerald-400">
+              <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-emerald-600 dark:text-emerald-400">
                 Ranking global mensal
               </p>
 
-              <h3 className="mt-1 text-xl font-black tracking-[-0.03em]">
+              <h3 className="mt-1.5 text-xl font-semibold tracking-[-0.025em]">
                 {
                   month.label
                 }
               </h3>
             </div>
 
-            <p className="text-xs text-muted-foreground">
+            <p className="rounded-full bg-muted/50 px-3 py-1.5 text-xs text-muted-foreground">
               Novo ciclo em{" "}
               {
                 month.nextResetLabel
@@ -307,12 +311,12 @@ export default async function ProfilePage() {
           </div>
 
           <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            <article className="rounded-2xl border bg-muted/20 p-4">
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            <article className="rounded-2xl border bg-muted/15 p-4 transition-colors hover:bg-muted/25">
+              <p className="text-[11px] font-medium uppercase tracking-[0.1em] text-muted-foreground">
                 Posição
               </p>
 
-              <p className="mt-2 text-3xl font-black">
+              <p className="mt-2.5 text-3xl font-semibold tracking-[-0.03em]">
                 {monthlyRank
                   ?.position ===
                   null ||
@@ -323,12 +327,12 @@ export default async function ProfilePage() {
               </p>
             </article>
 
-            <article className="rounded-2xl border bg-muted/20 p-4">
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            <article className="rounded-2xl border bg-muted/15 p-4 transition-colors hover:bg-muted/25">
+              <p className="text-[11px] font-medium uppercase tracking-[0.1em] text-muted-foreground">
                 Pontos no mês
               </p>
 
-              <p className="mt-2 text-3xl font-black">
+              <p className="mt-2.5 text-3xl font-semibold tracking-[-0.03em]">
                 {(monthlyRank
                   ?.total_score ??
                   0)
@@ -338,18 +342,18 @@ export default async function ProfilePage() {
               </p>
             </article>
 
-            <article className="rounded-2xl border bg-muted/20 p-4">
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            <article className="rounded-2xl border bg-muted/15 p-4 transition-colors hover:bg-muted/25">
+              <p className="text-[11px] font-medium uppercase tracking-[0.1em] text-muted-foreground">
                 Vitórias
               </p>
 
-              <p className="mt-2 text-3xl font-black">
+              <p className="mt-2.5 text-3xl font-semibold tracking-[-0.03em]">
                 {
                   wins
                 }
               </p>
 
-              <p className="mt-1 text-xs text-muted-foreground">
+              <p className="mt-1.5 text-xs text-muted-foreground">
                 {
                   winRate
                 }
@@ -357,12 +361,12 @@ export default async function ProfilePage() {
               </p>
             </article>
 
-            <article className="rounded-2xl border bg-muted/20 p-4">
-              <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            <article className="rounded-2xl border bg-muted/15 p-4 transition-colors hover:bg-muted/25">
+              <p className="text-[11px] font-medium uppercase tracking-[0.1em] text-muted-foreground">
                 Melhor score
               </p>
 
-              <p className="mt-2 text-3xl font-black">
+              <p className="mt-2.5 text-3xl font-semibold tracking-[-0.03em]">
                 {monthlyRank
                   ?.best_score ??
                   0}
@@ -370,22 +374,22 @@ export default async function ProfilePage() {
             </article>
           </div>
 
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border bg-muted/20 px-4 py-3">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border bg-muted/15 px-4 py-3.5 sm:px-5">
             <div>
-              <p className="text-sm font-semibold">
+              <p className="text-sm font-medium">
                 Dailies disputados no mês
               </p>
 
-              <p className="mt-0.5 text-xs text-muted-foreground">
+              <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
                 Só scores validados no servidor entram no ranking global.
               </p>
             </div>
 
-            <strong className="text-xl">
+            <span className="rounded-xl border bg-background px-3 py-1.5 text-lg font-semibold tabular-nums">
               {
                 games
               }
-            </strong>
+            </span>
           </div>
         </section>
       </div>

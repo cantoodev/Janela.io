@@ -42,6 +42,65 @@ type IconProps = {
   className?: string;
 };
 
+function CompassIcon({
+  className,
+}: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className={
+        className
+      }
+    >
+      <circle
+        cx="12"
+        cy="12"
+        r="8.25"
+        stroke="currentColor"
+        strokeWidth="1.7"
+      />
+
+      <path
+        d="m14.8 9.2-1.5 4-4 1.5 1.5-4 4-1.5Z"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function GamepadIcon({
+  className,
+}: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className={
+        className
+      }
+    >
+      <path
+        d="M7.6 8.7h8.8a4.6 4.6 0 0 1 4.5 5.5l-.5 2.2a2.5 2.5 0 0 1-4.1 1.4l-2-1.7a3.6 3.6 0 0 0-4.6 0l-2 1.7a2.5 2.5 0 0 1-4.1-1.4l-.5-2.2a4.6 4.6 0 0 1 4.5-5.5Z"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+      />
+
+      <path
+        d="M8.4 11.7v3.2M6.8 13.3H10M15.9 12.1h.01M18.2 14.5h.01"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
 function MoonIcon({
   className,
 }: IconProps) {
@@ -207,6 +266,58 @@ function AccountAvatar({
   );
 }
 
+function MobileContextLink({
+  pathname,
+}: {
+  pathname: string;
+}) {
+  const isExplore =
+    pathname ===
+      "/explore" ||
+    pathname.startsWith(
+      "/explore/",
+    );
+
+  const isPlay =
+    pathname ===
+      "/play" ||
+    pathname.startsWith(
+      "/play/",
+    );
+
+  if (
+    isExplore
+  ) {
+    return (
+      <Link
+        href="/play"
+        aria-label="Ir para Jogar"
+        title="Jogar"
+        className="grid size-8 shrink-0 place-items-center rounded-xl text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      >
+        <GamepadIcon className="size-4" />
+      </Link>
+    );
+  }
+
+  if (
+    isPlay
+  ) {
+    return (
+      <Link
+        href="/explore"
+        aria-label="Ir para Explorar"
+        title="Explorar"
+        className="grid size-8 shrink-0 place-items-center rounded-xl text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      >
+        <CompassIcon className="size-4" />
+      </Link>
+    );
+  }
+
+  return null;
+}
+
 type AccountMenuProps = {
   nickname: string;
   accountInitial: string;
@@ -327,7 +438,7 @@ function AccountMenu({
         }
         className={
           compact
-            ? "grid size-9 place-items-center rounded-full transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            ? "grid size-8 place-items-center rounded-full transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             : "flex items-center gap-2 rounded-full px-1.5 py-1 transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         }
       >
@@ -341,11 +452,7 @@ function AccountMenu({
           avatarUrl={
             avatarUrl
           }
-          size={
-            compact
-              ? "medium"
-              : "small"
-          }
+          size="small"
         />
 
         {!compact && (
@@ -532,7 +639,7 @@ export function AuthenticatedHeaderClient({
           </div>
 
           <div className="flex items-center gap-1">
-            <span className="rounded-full border bg-background px-3 py-1.5 text-xs font-semibold">
+            <span className="rounded-full border border-red-500/30 bg-red-500/10 px-3 py-1.5 text-xs font-semibold text-red-600 dark:text-red-400">
               Desafio #
               {
                 challengeNumber
@@ -585,7 +692,7 @@ export function AuthenticatedHeaderClient({
       </header>
 
       <header className="pointer-events-none fixed inset-x-0 top-0 z-50 p-2.5 md:hidden">
-        <div className="pointer-events-auto mx-auto flex h-12 w-full items-center gap-1 rounded-2xl border bg-background/95 px-2 shadow-lg backdrop-blur-xl">
+        <div className="pointer-events-auto mx-auto flex h-12 w-full items-center gap-0.5 rounded-2xl border bg-background/95 px-1.5 shadow-lg backdrop-blur-xl min-[360px]:gap-1 min-[360px]:px-2">
           <Link
             href="/play"
             aria-label={
@@ -597,12 +704,18 @@ export function AuthenticatedHeaderClient({
             className="flex min-w-0 flex-1 items-center rounded-xl px-1.5 py-1 transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             <BrandLogo
-              className="h-6 w-20 shrink-0"
+              className="h-6 w-[4.5rem] shrink-0 min-[360px]:w-20"
               priority
             />
           </Link>
 
-          <span className="shrink-0 rounded-full border bg-background px-2 py-1 text-[11px] font-bold">
+          <MobileContextLink
+            pathname={
+              pathname
+            }
+          />
+
+          <span className="shrink-0 rounded-full border border-red-500/30 bg-red-500/10 px-1.5 py-1 text-[10px] font-bold text-red-600 dark:text-red-400 min-[360px]:px-2 min-[360px]:text-[11px]">
             #
             {
               challengeNumber

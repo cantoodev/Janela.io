@@ -8,7 +8,6 @@ import {
 
 import { ClueList } from "@/components/game/ClueList";
 import { GameModeTabs } from "@/components/game/GameModeTabs";
-import { GameFeedback } from "@/components/game/GameFeedback";
 import { GuessHistory } from "@/components/game/GuessHistory";
 import { GuessInput } from "@/components/game/GuessInput";
 import { RouteMapClient } from "@/components/map/RouteMapClient";
@@ -20,8 +19,10 @@ import {
   MAX_ATTEMPTS,
 } from "@/lib/game/constants";
 import {
-  getDailyAvailableClues,
-} from "@/lib/game/daily-clues";
+  getAvailableCluesForDifficulty,
+  shouldRevealClubOnMap,
+  type GameDifficulty,
+} from "@/lib/game/difficulty";
 import type {
   GameMode,
 } from "@/lib/game/modes";
@@ -52,6 +53,7 @@ type ModeRoundProps = {
   guesses: string[];
   status: RoundStatus;
   score: number;
+  difficulty: GameDifficulty;
   badges?: StatusBadge[];
   headerAction?: ReactNode;
   resultAction?: ReactNode;
@@ -112,6 +114,7 @@ export function ModeRound({
   guesses,
   status,
   score,
+  difficulty,
   badges = [],
   headerAction,
   resultAction,
@@ -133,9 +136,10 @@ export function ModeRound({
     );
 
   const availableClues =
-    getDailyAvailableClues(
+    getAvailableCluesForDifficulty({
+      difficulty,
       attempt,
-    );
+    });
 
   const hasClubs =
     availableClues.includes(
@@ -165,13 +169,14 @@ export function ModeRound({
           stop.lat,
         lng:
           stop.lng,
-        ...(index === 0 ||
-        hasClubs
+        ...(shouldRevealClubOnMap({
+          difficulty,
+          index,
+          hasClubs,
+        })
           ? {
               clubName:
                 stop.clubName,
-              crest:
-                stop.crest,
             }
           : {}),
         ...(hasYears
@@ -412,30 +417,6 @@ export function ModeRound({
                     /{MAX_ATTEMPTS}
                   </p>
                 </div>
-              </div>
-
-              <div className="mt-4">
-                <GameFeedback
-                  mode={
-                    activeMode
-                  }
-                  playerId={
-                    targetPlayer.id
-                  }
-                  playerName={
-                    targetPlayer.name
-                  }
-                  won={
-                    status ===
-                    "won"
-                  }
-                  score={
-                    score
-                  }
-                  attemptsUsed={
-                    guesses.length
-                  }
-                />
               </div>
 
               {resultAction !==

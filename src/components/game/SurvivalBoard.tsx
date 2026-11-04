@@ -2,17 +2,35 @@
 
 import {
   useEffect,
+  useMemo,
   useState,
 } from "react";
 
-import { ModeRound } from "@/components/game/ModeRound";
-import { Button } from "@/components/ui/button";
+import {
+  DifficultySelector,
+} from "@/components/game/DifficultySelector";
+import {
+  GameModeTabs,
+} from "@/components/game/GameModeTabs";
+import {
+  ModeRound,
+} from "@/components/game/ModeRound";
+import {
+  Button,
+} from "@/components/ui/button";
 import {
   MAX_ATTEMPTS,
 } from "@/lib/game/constants";
 import type {
   AttemptNumber,
 } from "@/lib/game/clues";
+import {
+  applyDifficultyScore,
+  DEFAULT_GAME_DIFFICULTY,
+  filterPlayersByDifficulty,
+  getGameDifficultyOption,
+  type GameDifficulty,
+} from "@/lib/game/difficulty";
 import {
   calculateScore,
 } from "@/lib/game/scoring";
@@ -23,6 +41,7 @@ import {
   completeSurvivalRound,
   createNewSurvivalProgress,
   ensureSurvivalProgress,
+  loadExistingSurvivalProgress,
   saveCasualGuess,
   startNextSurvivalRound,
   type SurvivalProgress,
@@ -35,6 +54,14 @@ type SurvivalBoardProps = {
 export function SurvivalBoard({
   players,
 }: SurvivalBoardProps) {
+  const [
+    selectedDifficulty,
+    setSelectedDifficulty,
+  ] =
+    useState<GameDifficulty>(
+      DEFAULT_GAME_DIFFICULTY,
+    );
+
   const [
     progress,
     setProgress,
@@ -63,16 +90,43 @@ export function SurvivalBoard({
       null,
     );
 
+  const difficultyPlayers =
+    useMemo(
+      () =>
+        filterPlayersByDifficulty(
+          players,
+          selectedDifficulty,
+        ),
+      [
+        players,
+        selectedDifficulty,
+      ],
+    );
+
+  const difficultyOption =
+    getGameDifficultyOption(
+      selectedDifficulty,
+    );
+
+  const targetPlayer =
+    progress === null
+      ? undefined
+      : players.find(
+          (player) =>
+            player.id ===
+            progress.targetPlayerId,
+        );
+
   useEffect(
     () => {
       let cancelled =
         false;
 
-      async function load():
+      async function resume():
         Promise<void> {
         try {
-          const next =
-            await ensureSurvivalProgress(
+          const existing =
+            await loadExistingSurvivalProgress(
               players,
             );
 
@@ -82,23 +136,30 @@ export function SurvivalBoard({
             return;
           }
 
-          setProgress(
-            next,
-          );
+          if (
+            existing !==
+            null
+          ) {
+            setSelectedDifficulty(
+              existing.difficulty,
+            );
+
+            setProgress(
+              existing,
+            );
+          }
 
           setErrorMessage(
             null,
           );
         } catch {
           if (
-            cancelled
+            !cancelled
           ) {
-            return;
+            setErrorMessage(
+              "Não foi possível restaurar a sequência de Sobrevivência.",
+            );
           }
-
-          setErrorMessage(
-            "Não foi possível carregar o modo Sobrevivência.",
-          );
         } finally {
           if (
             !cancelled
@@ -110,7 +171,7 @@ export function SurvivalBoard({
         }
       }
 
-      void load();
+      void resume();
 
       return () => {
         cancelled =
@@ -122,14 +183,51 @@ export function SurvivalBoard({
     ],
   );
 
-  const targetPlayer =
-    progress === null
-      ? undefined
-      : players.find(
-          (player) =>
-            player.id ===
-            progress.targetPlayerId,
+  async function handleStart():
+    Promise<void> {
+    if (
+      difficultyPlayers.length ===
+      0
+    ) {
+      setErrorMessage(
+        "Não há jogadores disponíveis para essa dificuldade.",
+      );
+
+      return;
+    }
+
+    setIsLoading(
+      true,
+    );
+
+    setErrorMessage(
+      null,
+    );
+
+    try {
+      const next =
+        await ensureSurvivalProgress(
+          players,
+          selectedDifficulty,
         );
+
+      setSelectedDifficulty(
+        next.difficulty,
+      );
+
+      setProgress(
+        next,
+      );
+    } catch {
+      setErrorMessage(
+        "Não foi possível carregar o modo Sobrevivência.",
+      );
+    } finally {
+      setIsLoading(
+        false,
+      );
+    }
+  }
 
   async function handleGuess(
     playerId: string,
@@ -166,7 +264,7 @@ export function SurvivalBoard({
       const successfulAttempt =
         attemptNumber as AttemptNumber;
 
-      const roundScore =
+      const baseScore =
         calculateScore({
           attempt:
             successfulAttempt,
@@ -174,6 +272,12 @@ export function SurvivalBoard({
             targetPlayer.fame,
           streak: 1,
         });
+
+      const roundScore =
+        applyDifficultyScore(
+          baseScore,
+          progress.difficulty,
+        );
 
       const result =
         await completeSurvivalRound(
@@ -201,8 +305,6 @@ export function SurvivalBoard({
         roundScore,
         totalScore:
           result.totalScore,
-        dailyScore:
-          result.dailyScore,
         livesRemaining:
           result.livesRemaining,
         runCompleted:
@@ -241,8 +343,6 @@ export function SurvivalBoard({
         roundScore: 0,
         totalScore:
           result.totalScore,
-        dailyScore:
-          result.dailyScore,
         livesRemaining:
           result.livesRemaining,
         runCompleted:
@@ -276,6 +376,7 @@ export function SurvivalBoard({
         progress.runCompleted
           ? await createNewSurvivalProgress(
               players,
+              selectedDifficulty,
             )
           : await startNextSurvivalRound(
               {
@@ -285,6 +386,8 @@ export function SurvivalBoard({
                   progress.roundNumber +
                   1,
                 players,
+                difficulty:
+                  selectedDifficulty,
               },
             );
 
@@ -306,52 +409,161 @@ export function SurvivalBoard({
     }
   }
 
-  if (isLoading) {
+  function handleChangeDifficulty():
+    void {
+    if (
+      progress !==
+        null &&
+      !progress.runCompleted
+    ) {
+      return;
+    }
+
+    setProgress(
+      null,
+    );
+
+    setErrorMessage(
+      null,
+    );
+  }
+
+  if (
+    isLoading
+  ) {
     return (
       <div className="p-6 text-sm text-muted-foreground">
-        Carregando
-        Sobrevivência…
+        Verificando sequência
+        de Sobrevivência…
       </div>
     );
   }
 
   if (
-    errorMessage !==
-      null &&
-    progress === null
+    progress ===
+    null
+  ) {
+    return (
+      <div className="flex flex-col">
+        <header className="border-b px-4 pb-4 pt-4 sm:px-5 md:px-6 md:pb-5 md:pt-6">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-emerald-600 dark:text-emerald-400">
+            Modo sobrevivência
+          </p>
+
+          <h1 className="mt-1 text-2xl font-semibold tracking-tight sm:text-3xl">
+            Escolha a dificuldade
+          </h1>
+
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            A dificuldade fica travada durante toda a sequência de três vidas.
+          </p>
+
+          <div className="mt-4">
+            <GameModeTabs
+              activeMode="survival"
+            />
+          </div>
+        </header>
+
+        {errorMessage !==
+          null && (
+          <div className="border-b border-red-500/20 bg-red-500/10 px-4 py-3 text-sm text-red-700 dark:text-red-400 sm:px-5">
+            {
+              errorMessage
+            }
+          </div>
+        )}
+
+        <DifficultySelector
+          value={
+            selectedDifficulty
+          }
+          onChange={
+            setSelectedDifficulty
+          }
+          disabled={
+            isLoading
+          }
+        />
+
+        <div className="p-4 sm:p-5">
+          <div className="rounded-2xl border bg-muted/15 p-4">
+            <div className="flex items-center justify-between gap-4">
+              <div>
+                <p className="text-sm font-semibold">
+                  {
+                    difficultyOption
+                      .label
+                  }
+                </p>
+
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                  {
+                    difficultyPlayers
+                      .length
+                  } jogadores no pool · pontuação {
+                    difficultyOption
+                      .scoreMultiplier >
+                    1
+                      ? "aumentada"
+                      : difficultyOption
+                            .scoreMultiplier <
+                          1
+                        ? "reduzida"
+                        : "padrão"
+                  }.
+                </p>
+              </div>
+
+              <span className="shrink-0 rounded-full border bg-background px-3 py-1.5 text-xs font-semibold">
+                ×
+                {
+                  difficultyOption
+                    .scoreMultiplier
+                }
+              </span>
+            </div>
+          </div>
+
+          <Button
+            type="button"
+            size="lg"
+            disabled={
+              isLoading
+            }
+            onClick={() => {
+              void handleStart();
+            }}
+            className="mt-3 min-h-12 w-full font-semibold"
+          >
+            {isLoading
+              ? "Preparando..."
+              : `Começar no ${difficultyOption.label}`}
+          </Button>
+        </div>
+      </div>
+    );
+  }
+
+  if (
+    targetPlayer ===
+      undefined
   ) {
     return (
       <div className="flex flex-col gap-3 p-6">
         <p className="font-semibold">
-          Não foi possível
-          carregar a partida.
-        </p>
-
-        <p className="text-sm text-muted-foreground">
-          {errorMessage}
+          Jogador da rodada
+          não encontrado.
         </p>
 
         <Button
           type="button"
           onClick={
-            handleContinue
+            handleChangeDifficulty
           }
         >
-          Tentar novamente
+          Voltar
         </Button>
-      </div>
-    );
-  }
-
-  if (
-    progress === null ||
-    targetPlayer ===
-      undefined
-  ) {
-    return (
-      <div className="p-6">
-        Jogador da rodada
-        não encontrado.
       </div>
     );
   }
@@ -361,7 +573,7 @@ export function SurvivalBoard({
       activeMode="survival"
       eyebrow="Modo sobrevivência"
       title="Até onde você consegue chegar?"
-      description="Você começa com três vidas. Descubra os jogadores em sequência e tente sobreviver pelo maior número de rodadas."
+      description="Você começa com três vidas. A dificuldade escolhida permanece até o fim da sequência."
       players={
         players
       }
@@ -377,7 +589,16 @@ export function SurvivalBoard({
       score={
         progress.roundScore
       }
+      difficulty={
+        progress.difficulty
+      }
       badges={[
+        {
+          label:
+            getGameDifficultyOption(
+              progress.difficulty,
+            ).label,
+        },
         {
           label: `Rodada ${progress.roundNumber}`,
         },
@@ -390,7 +611,7 @@ export function SurvivalBoard({
               : "default",
         },
         {
-          label: `Hoje: ${progress.dailyScore} pts`,
+          label: `${progress.totalScore} pts`,
           tone:
             "success",
         },
@@ -423,12 +644,12 @@ export function SurvivalBoard({
                 {
                   progress.totalScore
                 }{" "}
-                pontos nesta sequência.
-                Hoje você soma{" "}
+                pontos no nível{" "}
                 {
-                  progress.dailyScore
-                }{" "}
-                pontos no Survival.
+                  getGameDifficultyOption(
+                    progress.difficulty,
+                  ).label
+                }.
               </p>
             </div>
           )}
@@ -450,6 +671,23 @@ export function SurvivalBoard({
                 ? "Novo Survival"
                 : "Próxima rodada"}
           </Button>
+
+          {progress.runCompleted && (
+            <Button
+              type="button"
+              size="lg"
+              variant="outline"
+              disabled={
+                isChangingRound
+              }
+              className="min-h-12 w-full font-semibold"
+              onClick={
+                handleChangeDifficulty
+              }
+            >
+              Trocar dificuldade
+            </Button>
+          )}
         </div>
       }
     />

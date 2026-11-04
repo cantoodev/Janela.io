@@ -280,11 +280,7 @@ export function ProfileEditor({
           </div>
 
           <div className="min-w-0 flex-1">
-            <p className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-600 dark:text-emerald-400">
-              Seu perfil
-            </p>
-
-            <h1 className="mt-1 truncate text-3xl font-black tracking-[-0.04em]">
+            <h1 className="mt-1 truncate text-3xl font-semibold tracking-[-0.04em]">
               {
                 displayName
               }

@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     ),
   title: {
     default:
-      APP_NAME,
+      `${APP_NAME} - Descubra o jogador pela carreira`,
     template:
       `%s | ${APP_NAME}`,
   },
